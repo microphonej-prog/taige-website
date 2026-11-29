@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>衣料副資材は航空か海上か：ISO 14083 で炭素をどう数えるか</title>
+<meta name="description" content="ISO 14083 は副資材の輸送を監査可能な数字に変えます。トンキロ、容積重量、膜厚 µm、そして航空便に値する二つの副資材。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23d99a2b'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%2316222e' font-family='Arial' font-weight='800'>T</text></svg>">
+<link rel="stylesheet" href="../../css/style.css?v=10">
+<link rel="canonical" href="https://taigetag.com/ja/blog/trim-freight-carbon-iso-14083-guide.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://taigetag.com/blog/trim-freight-carbon-iso-14083-guide.html">
+<link rel="alternate" hreflang="en" href="https://taigetag.com/en/blog/trim-freight-carbon-iso-14083-guide.html">
+<link rel="alternate" hreflang="fr" href="https://taigetag.com/fr/blog/trim-freight-carbon-iso-14083-guide.html">
+<link rel="alternate" hreflang="es" href="https://taigetag.com/es/blog/trim-freight-carbon-iso-14083-guide.html">
+<link rel="alternate" hreflang="ja" href="https://taigetag.com/ja/blog/trim-freight-carbon-iso-14083-guide.html">
+<link rel="alternate" hreflang="ko" href="https://taigetag.com/ko/blog/trim-freight-carbon-iso-14083-guide.html">
+<link rel="alternate" hreflang="x-default" href="https://taigetag.com/blog/trim-freight-carbon-iso-14083-guide.html">
+
+
+
+
+<style>
+/* 文章排版（跟随全站设计系统：墨蓝+琥珀金+纸白） */
+.article-body{padding:56px 0 72px}
+.article-body .post-head{margin-bottom:36px}
+.article-body .post-head .post-meta{font-size:13px;color:var(--text-muted);letter-spacing:.5px;margin-bottom:18px}
+.article-body h2{color:var(--ink);font-size:clamp(20px,2.4vw,26px);margin:40px 0 14px;padding-left:12px;border-left:4px solid var(--amber)}
+.article-body h3{color:var(--ink-2);font-size:17px;margin:24px 0 10px}
+.article-body p{font-size:15.5px;color:var(--text);margin-bottom:12px}
+.article-body ul,.article-body ol{padding-left:22px;margin-bottom:18px}
+.article-body li{font-size:15px;color:var(--text);margin-bottom:8px;list-style:disc}
+.article-body ol li{list-style:decimal}
+.article-body table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px;background:var(--white);border-radius:8px;overflow:hidden;box-shadow:var(--shadow)}
+.article-body th,.article-body td{border:1px solid var(--line);padding:10px 12px;text-align:left}
+.article-body th{background:var(--ink);color:#fff;font-weight:600}
+.article-body .callout{background:var(--amber-soft);border-left:4px solid var(--amber);padding:16px 18px;margin:22px 0;border-radius:0 8px 8px 0;font-size:15px;color:var(--text)}
+.article-body .cta-box{margin-top:36px;padding:28px;background:var(--ink);border-radius:var(--radius);text-align:center}
+.article-body .cta-box p{color:#c9d2db;margin-bottom:18px}
+.article-body .cta-btn{display:inline-block;padding:13px 32px;background:var(--amber);color:var(--ink);border-radius:999px;font-weight:600;font-size:15px;transition:.25s}
+.article-body .cta-btn:hover{background:#c78a1f;transform:translateY(-2px);box-shadow:0 8px 20px rgba(217,154,43,.35)}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@id": "https://taigetag.com/#organization",
+   "@type": "Organization",
+   "name": "東莞市泰閣包装製品有限公司 (Dongguan Tage Packaging Products Co., Ltd.)",
+   "alternateName": "TAGE Packaging",
+   "url": "https://taigetag.com/",
+   "logo": "https://taigetag.com/images/hero-bg.jpg",
+   "email": "sales@taigetag.com",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "虎門鎮連升路143號連升廣場2棟1042室",
+    "addressLocality": "東莞市",
+    "addressRegion": "廣東省",
+    "addressCountry": "CN"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://taigetag.com/"},
+    {"@type": "ListItem", "position": 2, "name": "輔料 FAQ", "item": "https://taigetag.com/blog/index.html"},
+    {"@type": "ListItem", "position": 3, "name": "輔料走空運還是海運：ISO 14083 下的碳帳怎麼算", "item": "https://taigetag.com/blog/trim-freight-carbon-iso-14083-guide.html"}
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "輔料走空運還是海運：ISO 14083 下的碳帳怎麼算",
+   "url": "https://taigetag.com/blog/trim-freight-carbon-iso-14083-guide.html",
+   "inLanguage": ["zh-Hant", "en", "fr", "es", "ja", "ko"],
+   "publisher": {"@id": "https://taigetag.com/#organization"},
+   "author": {"@id": "https://taigetag.com/#organization"},
+   "mainEntityOfPage": "https://taigetag.com/blog/trim-freight-carbon-iso-14083-guide.html"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">T</span>
+      <span class="brand-name">
+        <strong>泰閣包装</strong>
+        <small>DONGGUAN TAGE PACKAGING</small>
+      </span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="../index.html">ホーム</a>
+      <a href="../products.html">製品紹介</a>
+      <a href="../about.html">会社概要</a>
+      <a href="index.html">副資材 FAQ</a>
+      <a href="../contact.html">お問い合わせ</a>
+      <div class="lang-switch" id="langSwitch">
+        <button class="lang-flag" data-lang="zh" title="繁體中文" type="button"><svg viewBox="0 0 30 20" width="20" height="14" aria-hidden="true"><rect width="30" height="20" fill="#DE2910"/><polygon points="5,1.8 5.76,3.95 8.04,4.01 6.24,5.4 6.88,7.59 5,6.3 3.12,7.59 3.76,5.4 1.96,4.01 4.24,3.95" fill="#FFDE00"/><polygon points="11.2,2 11.6,3.2 12.9,3.2 11.85,4 12.2,5.2 11.2,4.5 10.2,5.2 10.55,4 9.5,3.2 10.8,3.2" fill="#FFDE00"/><polygon points="13.2,5.4 13.55,6.5 14.7,6.55 13.8,7.3 14.1,8.4 13.2,7.75 12.3,8.4 12.6,7.3 11.7,6.55 12.85,6.5" fill="#FFDE00"/><polygon points="10.6,7.6 11,8.7 12.15,8.75 11.25,9.5 11.55,10.6 10.6,9.95 9.65,10.6 9.95,9.5 9.05,8.75 10.2,8.7" fill="#FFDE00"/><polygon points="7.6,8.4 7.95,9.5 9.1,9.55 8.2,10.3 8.5,11.4 7.6,10.75 6.7,11.4 7,10.3 6.1,9.55 7.25,9.5" fill="#FFDE00"/></svg></button>
+        <button class="lang-flag" data-lang="en" title="English" type="button"><svg viewBox="0 0 30 20" width="20" height="14" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0,0 L30,20 M30,0 L0,20" stroke="#FFFFFF" stroke-width="6"/><path d="M0,0 L30,20 M30,0 L0,20" stroke="#C8102E" stroke-width="2.5"/><path d="M15,0 V20 M0,10 H30" stroke="#FFFFFF" stroke-width="6"/><path d="M15,0 V20 M0,10 H30" stroke="#C8102E" stroke-width="2.5"/></svg></button><button class="lang-flag active" data-lang="ja" title="日本語" type="button"><svg viewBox="0 0 30 20" width="20" height="14" aria-hidden="true"><rect width="30" height="20" fill="#FFFFFF"/><circle cx="15" cy="10" r="5.6" fill="#BC002D"/><rect x="0.5" y="0.5" width="29" height="19" fill="none" stroke="rgba(0,0,0,.18)"/></svg></button><button class="lang-flag" data-lang="ko" title="한국어" type="button"><svg viewBox="0 0 30 20" width="20" height="14" aria-hidden="true"><rect width="30" height="20" fill="#FFFFFF"/><circle cx="15" cy="10" r="4" fill="#0047A0"/><path d="M11 10a4 4 0 0 1 8 0 2 2 0 0 1-4 0 2 2 0 0 0-4 0z" fill="#CD2E3A"/><g stroke="#111" stroke-width="1.1" stroke-linecap="round"><path d="M5.6 4.4 8.3 2.8"/><path d="M6.3 5.6 9 4"/><path d="M21 15.6 23.7 17.2"/><path d="M21.7 16.8 24.4 18.4"/><path d="M21 2.8 23.7 4.4"/><path d="M20.3 4 23 5.6"/><path d="M5.6 15.6 8.3 17.2"/><path d="M6.3 14.4 9 16"/></g><rect x="0.5" y="0.5" width="29" height="19" fill="none" stroke="rgba(0,0,0,.18)"/></svg></button>
+        <button class="lang-flag" data-lang="fr" title="Français" type="button"><svg viewBox="0 0 30 20" width="20" height="14" aria-hidden="true"><rect width="10" height="20" fill="#0055A4"/><rect x="10" width="10" height="20" fill="#FFFFFF"/><rect x="20" width="10" height="20" fill="#EF4135"/></svg></button>
+        <button class="lang-flag" data-lang="es" title="Español" type="button"><svg viewBox="0 0 30 20" width="20" height="14" aria-hidden="true"><rect width="30" height="20" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/></svg></button>
+      </div>
+    </nav>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero banner-products random-bg" data-bg="../../images/hero-bg-user1.jpg,../../images/hero-bg-user2.jpg,../../images/hero-bg-user3.jpg,../../images/hero-bg-user4.jpg,../../images/hero-bg-user5.jpg,../../images/hero-bg-user6.jpg,../../images/banner-products.jpg">
+    <div class="container">
+      <div class="crumb"><a href="../index.html">ホーム</a> / <a href="index.html">副資材 FAQ</a> / <span>認証と炭素</span></div>
+      <h1>衣料副資材は航空か海上か：ISO 14083 で炭素をどう数えるか</h1>
+      <p>泰閣包装 · 2026年11月29日更新</p>
+    </div>
+  </section>
+
+  <section class="article-body">
+    <div class="container">
+
+      <p>衣料 1 着あたりの副資材は数百グラムにすぎませんが、ブランドの炭素インベントリで最も突かれやすい行です。必ず国境を越え、発売日に間に合わせるために航空便を使うことも多いからです。サステナビリティ報告が求めるのはトンキロと排出原単位であり、「できるだけ船を使います」という約束ではありません。ISO 14083 はこの計算を標準化しました。同じ貨物でも、航空と海上の差は数パーセントではなく、およそ四十倍です。</p>
+
+      <h2>1. この輸送は誰の排出量になるのか</h2>
+
+      <p>答えは運賃を払う人が誰かではなく、インコタームズで決まります。FOB なら主輸送は通常バイヤーの上流輸送（スコープ3 カテゴリ4）に入ります。DAP や DDP ならサプライヤーが倉庫まで届けるため、その区間がサプライヤーのカテゴリ4として計上され、ブランドが上流側で集計します。同じ貨物でもインコタームズが変われば数字の持ち主が変わります。仕様書と同じページにインコタームズを書かないと、炭素データは意味を持ちません。</p>
+
+      <h2>2. ISO 14083 が標準化したもの</h2>
+
+      <p>2023 年に発行された ISO 14083 は、輸送チェーン全体の温室効果ガス排出量の算定と報告を扱います。これまで異なる境界で作られていた数字を一つの枠組みに揃えます。分母はトンキロ、タンク・トゥ・ホイールとウェル・トゥ・タンクを明示的に分けること、デフォルト値と一次データの使い分けの条件、GLEC フレームワークとの整合です。排出量を減らしてはくれませんが、二社が言う「副資材 1 kg あたり 1.2 kg CO2e」を比較可能にします。双方が範囲とデータ品質を明記している場合に限ります。</p>
+
+      <h2>3. 輸送モード別の排出原単位</h2>
+
+      <p>下表は業界で公表されている目安の範囲（グラム CO2e / トンキロ、ウェル・トゥ・ホイール）で、桁を判断するためのものです。実際に報告する数値は、ISO 14083 に基づく運送事業者の証明書か、整合した GLEC 値でなければなりません。表そのものは証拠になりません。</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>輸送モード</th>
+            <th>目安の原単位 g CO2e / トンキロ（WtW）</th>
+            <th>いつ合理的か</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>航空</td>
+            <td>約 500–700</td>
+            <td>発売日、欠品補充、単価の高い品目に限る</td>
+          </tr>
+          <tr>
+            <td>トラック</td>
+            <td>約 80–120</td>
+            <td>越境陸送、内陸配送</td>
+          </tr>
+          <tr>
+            <td>鉄道</td>
+            <td>約 20–35</td>
+            <td>中欧班列。海上より速く、航空より一桁低い</td>
+          </tr>
+          <tr>
+            <td>海上（コンテナ）</td>
+            <td>約 10–20</td>
+            <td>4〜6 週の余裕がある副資材はここが既定</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>4. 軽いが小さくはない：請求は容積重量で決まる</h2>
+
+      <p>航空便も速達便も容積重量で請求されます。多くの場合 1 m³ = 167 kg（IATA 1:6000）、速達では 1:5000 です。60 × 40 × 40 cm の吊り札の箱は実重量 12 kg でも 16 kg として請求され得ます。重量を削ることと体積を削ることは、炭素でも運賃でも同じ行為です。副資材ではとくに効きます。紙の坪量とフィルムの膜厚は、価格だけでなく請求キロ数を決めるからです。</p>
+
+      <h3>試算 1：吊り札 50 万枚、紙を 350 g/m² から 300 g/m² へ</h3>
+
+      <p>50 × 90 mm の吊り札は面積 0.0045 m²。350 g/m² なら 1 枚 1.58 g、50 万枚で約 788 kg、300 g/m² なら約 675 kg で 113 kg 減ります。これを 9,000 km 航空輸送し、550 g CO2e/トンキロで計算すると約 0.56 トン CO2e の差になります。吊り札の製造段階の排出から見れば無視できない量です。ただし 50 g/m² 下げるには、裏透けと折り筋の割れを先に試験する必要があります。環境の加点ではなく、品質との取引です。</p>
+
+      <h3>試算 2：包装袋 10 万枚、膜厚 50 µm を 40 µm へ</h3>
+
+      <p>30 × 40 cm の袋はフィルム面積 0.24 m²、PE 密度 0.92 g/cm³ とすると 50 µm で約 11 g、40 µm で約 8.8 g です。10 万枚なら 220 kg の差、9,000 km の空輸で約 1.1 トン CO2e になります。ただし 40 µm の袋は耐突き刺し性とシール強度が落ちます。そのために内袋や二層構成が必要になれば、炭素の計算は一瞬で逆転します。薄肉化を語る前に、用途と積み上げ高さを確認してください。</p>
+
+      <h2>5. モードを変える前に、コンテナを満たす</h2>
+
+      <p>副資材の発注は 1 m³ に満たないことが多く、LCL は W/M（重量トンと容積トンの大きい方）で請求されます。そこで重量を削っても安くならず、体積を削ると効きます。有効なのは三つです。吊り札やヘッダーカードを立てずに平置きする、ギフトボックスを折り畳んで出荷する、内袋を圧縮・真空包装に変える。一方、モードの切り替えは包装最適化よりはるかに大きなレバーです。同じ貨物を航空から海上に変えれば一桁下がりますが、4〜6 週早い発注が必要です。持続可能性と納期計画は、副資材調達では同じ意思決定です。</p>
+
+      <h2>6. サプライヤーに求める五つのデータ</h2>
+
+      <ul>
+        <li>外箱寸法（cm）と総重量（kg）。この二つがないと容積重量は算出できません</li>
+        <li>輸送モード、港の組み合わせ、内陸区間の有無</li>
+        <li>ISO 14083 に基づく運送事業者の排出証明、または整合した GLEC 値</li>
+        <li>インコタームズと受渡地点。誰の排出量になるかが決まります</li>
+        <li>削減案として提示できる三つの選択肢（海上、混載、薄肉化・坪量低減）と納期への影響</li>
+      </ul>
+
+      <div class="callout">四つのレバーを効果順に並べます。モード（航空→海上で約 40 倍）、積載率（部分積みから満載で最大 2〜3 倍）、体積（化粧箱をやめ平置きで 10〜30 %）、重量（坪量・膜厚の低減で約 10 %）。ブランドの質問票はたいてい一つ目しか聞きません。合意しやすく、運賃も下がるのは二つ目です。</div>
+
+      <h2>7. 各市場の報告義務</h2>
+
+      <p>EU の CSRD では ESRS E1 がエネルギーと排出量の開示を求め、輸送区間は比較可能な方法で算定する必要があります。ISO 14083 はその方法の土台です。フランスの Bilan GES と AGEC 法は、包装と輸送のデータをより早い段階で問います。スペインの Ley 7/2022 は包装の申告とプラスチック税を結び付け、輸送データも同じ様式に載ります。日本の省エネ法は荷主に貨物輸送のエネルギー報告を求めるため、事実上トンキロの把握が前提になります。韓国は 온실가스·에너지 목표관리제 と 배출권거래제 で排出を管理し、輸送もその一部です。中国の双炭政策は輸出企業にスコープ3 の算定を求め、その質問票は最終的に副資材工場の机に届きます。輸送段の削減を「カーボンニュートラル配送」と称する場合は、景品表示法上の優良誤認を避けるため、算定範囲と方法を明記する必要があります。</p>
+
+      <h2>関連記事</h2>
+      <ul>
+        <li><a href="index.html">副資材 FAQ の全記事</a></li>
+        <li><a href="trims-carbon-footprint-guide.html">副資材の製品炭素足跡：表が求める数値</a></li>
+        <li><a href="garment-trims-freight-mode-guide.html">副資材の輸送モード選び：航空・海上・鉄道のコストと納期</a></li>
+        <li><a href="poly-bag-thickness-guide.html">包装袋の厚み：µm の裏にある重量・強度・申告</a></li>
+      </ul>
+
+      <div class="cta-box">
+        <p>仕向港、希望納期、外箱寸法をお送りください。三つの輸送案を、コスト・トンキロ・納期の欄付きで比較してお返しします。</p>
+        <a class="cta-btn" href="../contact.html">輸送案の比較を依頼</a>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>泰閣包装</h4>
+        <p>中国東莞にある衣料副資材・包装・印刷の専門メーカーです。</p>
+      </div>
+      <div>
+        <h4>製品</h4>
+        <ul>
+          <li><a href="../products.html#hangtags">衣料用タグ</a></li>
+          <li><a href="../products.html#wovenlabels">織りラベル / メインラベル</a></li>
+          <li><a href="../products.html#carelabels">洗濯表示ラベル</a></li>
+          <li><a href="../products.html#bags">包装袋</a></li>
+          <li><a href="../products.html#paperbags">エコ紙袋</a></li>
+          <li><a href="../products.html#brochures">パンフレット</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>クイックリンク</h4>
+        <ul>
+          <li><a href="../about.html">会社概要</a></li>
+          <li><a href="../contact.html">お問い合わせ</a></li>
+          <li><a href="../contact.html">お見積り依頼</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>お問い合わせ</h4>
+        <p class="cl"><span class="ico">📧</span><a href="mailto:sales@taigetag.com">sales@taigetag.com</a></p>
+        <p class="cl"><span class="ico">💚</span><span>WhatsApp:<br><a href="https://wa.me/8613128118931" target="_blank" rel="noopener">chat with us →</a></span></p>
+        <p class="cl"><span class="ico">📍</span><span>中国広東省東莞市虎門鎮</span></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 東莞市泰閣包装製品有限公司</span>
+    </div>
+  </div>
+</footer>
+
+<!-- TAGE Assist 悬浮提问窗口 -->
+<button class="assist-fab" id="assistFab" type="button" aria-label="提問">💬<span class="assist-badge"></span></button>
+<div class="assist-panel" id="assistPanel">
+  <div class="assist-head">TAGE Assist <span class="assist-dot"></span><span class="st" id="assistStatus">在線</span><button class="assist-close" id="assistClose" type="button" aria-label="Close">✕</button></div>
+  <div class="assist-body" id="assistBody"></div>
+  <div class="assist-quick" id="assistQuick"></div>
+  <div class="assist-foot">
+    <input id="assistInput" type="text" autocomplete="off">
+    <button id="assistSend" type="button">發送</button>
+  </div>
+</div>
+
+<script src="../../js/main.js?v=67"></script>
+<script src="../../js/assist.js?v=52"></script>
+</body>
+</html>
