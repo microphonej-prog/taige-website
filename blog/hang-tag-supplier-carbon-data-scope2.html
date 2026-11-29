@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-zh="吊牌供應商的碳數據：綠電、Scope 2 與問卷上那三個數字" data-en="Carbon Data From a Custom Hang Tag Supplier: Scope 2 and Green Power" data-fr="Données carbone d'un fournisseur d'étiquettes : Scope 2 et électricité verte" data-es="Datos de carbono de un proveedor de etiquetas: Scope 2 y electricidad verde" data-ja="下げ札サプライヤーの炭素データ：Scope 2 と再エネ電力の示し方" data-ko="행택 공급사의 탄소 데이터: Scope 2와 재생에너지 전력 표기">吊牌供應商的碳數據：綠電、Scope 2 與問卷上那三個數字</title>
+<meta name="description" data-zh="一張吊牌訂單產生的是電費單，不是碳數字。印刷廠能量到什麼、Scope 2 兩種算法差在哪、問卷該填哪五份證據，一次講清。" data-en="A hang tag order produces an electricity bill, not a carbon number. What a printing plant can measure, the two Scope 2 methods, and the five documents to send." data-fr="Une commande d'étiquettes produit une facture d'électricité, pas un chiffre carbone. Ce que l'usine peut mesurer, les deux méthodes Scope 2 et les cinq pièces à envoyer." data-es="Un pedido de etiquetas produce una factura eléctrica, no una cifra de carbono. Qué puede medir la fábrica, los dos métodos Scope 2 y los cinco documentos que enviar." data-ja="下げ札の注文が生むのは電気料金であり、炭素の数値ではありません。工場が測れる範囲、Scope 2 の二つの算定方式、提出する五つの資料を整理します。" data-ko="행택 주문이 만들어 내는 것은 전기요금이지 탄소 수치가 아닙니다. 공장이 측정할 수 있는 범위, 두 가지 Scope 2 산정 방식, 제출할 다섯 가지 자료를 정리합니다." content="一張吊牌訂單產生的是電費單，不是碳數字。印刷廠能量到什麼、Scope 2 兩種算法差在哪、問卷該填哪五份證據，一次講清。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23d99a2b'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%2316222e' font-family='Arial' font-weight='800'>T</text></svg>">
+<link rel="stylesheet" href="../css/style.css?v=10">
+<link rel="canonical" href="https://taigetag.com/blog/hang-tag-supplier-carbon-data-scope2.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://taigetag.com/blog/hang-tag-supplier-carbon-data-scope2.html">
+<link rel="alternate" hreflang="en" href="https://taigetag.com/en/blog/hang-tag-supplier-carbon-data-scope2.html">
+<link rel="alternate" hreflang="fr" href="https://taigetag.com/fr/blog/hang-tag-supplier-carbon-data-scope2.html">
+<link rel="alternate" hreflang="es" href="https://taigetag.com/es/blog/hang-tag-supplier-carbon-data-scope2.html">
+<link rel="alternate" hreflang="ja" href="https://taigetag.com/ja/blog/hang-tag-supplier-carbon-data-scope2.html">
+<link rel="alternate" hreflang="ko" href="https://taigetag.com/ko/blog/hang-tag-supplier-carbon-data-scope2.html">
+<link rel="alternate" hreflang="x-default" href="https://taigetag.com/blog/hang-tag-supplier-carbon-data-scope2.html">
+<style>
+/* 文章排版（跟随全站设计系统：墨蓝+琥珀金+纸白） */
+.article-body{padding:56px 0 72px}
+.article-body .post-head{margin-bottom:36px}
+.article-body .post-head .post-meta{font-size:13px;color:var(--text-muted);letter-spacing:.5px;margin-bottom:18px}
+.article-body h2{color:var(--ink);font-size:clamp(20px,2.4vw,26px);margin:40px 0 14px;padding-left:12px;border-left:4px solid var(--amber)}
+.article-body h3{color:var(--ink-2);font-size:17px;margin:24px 0 10px}
+.article-body p{font-size:15.5px;color:var(--text);margin-bottom:12px}
+.article-body ul,.article-body ol{padding-left:22px;margin-bottom:18px}
+.article-body li{font-size:15px;color:var(--text);margin-bottom:8px;list-style:disc}
+.article-body ol li{list-style:decimal}
+.article-body table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px;background:var(--white);border-radius:8px;overflow:hidden;box-shadow:var(--shadow)}
+.article-body th,.article-body td{border:1px solid var(--line);padding:10px 12px;text-align:left}
+.article-body th{background:var(--ink);color:#fff;font-weight:600}
+.article-body .callout{background:var(--amber-soft);border-left:4px solid var(--amber);padding:16px 18px;margin:22px 0;border-radius:0 8px 8px 0;font-size:15px;color:var(--text)}
+.article-body .cta-box{margin-top:36px;padding:28px;background:var(--ink);border-radius:var(--radius);text-align:center}
+.article-body .cta-box p{color:#c9d2db;margin-bottom:18px}
+.article-body .cta-btn{display:inline-block;padding:13px 32px;background:var(--amber);color:var(--ink);border-radius:999px;font-weight:600;font-size:15px;transition:.25s}
+.article-body .cta-btn:hover{background:#c78a1f;transform:translateY(-2px);box-shadow:0 8px 20px rgba(217,154,43,.35)}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@id": "https://taigetag.com/#organization",
+   "@type": "Organization",
+   "name": "東莞市泰閣包装製品有限公司 (Dongguan Tage Packaging Products Co., Ltd.)",
+   "alternateName": "TAGE Packaging",
+   "url": "https://taigetag.com/",
+   "logo": "https://taigetag.com/images/hero-bg.jpg",
+   "email": "sales@taigetag.com",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "虎門鎮連升路143號連升廣場2棟1042室",
+    "addressLocality": "東莞市",
+    "addressRegion": "廣東省",
+    "addressCountry": "CN"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://taigetag.com/"},
+    {"@type": "ListItem", "position": 2, "name": "輔料 FAQ", "item": "https://taigetag.com/blog/index.html"},
+    {"@type": "ListItem", "position": 3, "name": "吊牌供應商的碳數據：綠電、Scope 2 與問卷上那三個數字", "item": "https://taigetag.com/blog/hang-tag-supplier-carbon-data-scope2.html"}
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "吊牌供應商的碳數據：綠電、Scope 2 與問卷上那三個數字",
+   "url": "https://taigetag.com/blog/hang-tag-supplier-carbon-data-scope2.html",
+   "inLanguage": ["zh-Hant", "en", "fr", "es", "ja", "ko"],
+   "publisher": {"@id": "https://taigetag.com/#organization"},
+   "author": {"@id": "https://taigetag.com/#organization"},
+   "mainEntityOfPage": "https://taigetag.com/blog/hang-tag-supplier-carbon-data-scope2.html"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">T</span>
+      <span class="brand-name">
+        <strong data-zh="泰閣包裝" data-fr="TAGE Emballages" data-es="TAGE Embalajes" data-en="TAGE" data-ja="泰閣包装" data-ko="TAGE 패키징">泰閣包裝</strong>
+        <small data-zh="DONGGUAN TAGE PACKAGING" data-en="DONGGUAN TAGE PACKAGING" data-fr="DONGGUAN TAGE PACKAGING" data-es="DONGGUAN TAGE PACKAGING" data-ja="DONGGUAN TAGE PACKAGING" data-ko="DONGGUAN TAGE PACKAGING">DONGGUAN TAGE PACKAGING</small>
+      </span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="../index.html" data-zh="首頁" data-fr="Accueil" data-es="Inicio" data-en="Home" data-ja="ホーム" data-ko="홈">首頁</a>
+      <a href="../products.html" data-zh="產品介紹" data-fr="Produits" data-es="Productos" data-en="Products" data-ja="製品紹介" data-ko="제품 소개">產品介紹</a>
+      <a href="../about.html" data-zh="關於我們" data-fr="À propos" data-es="Nosotros" data-en="About Us" data-ja="会社概要" data-ko="회사 소개">關於我們</a>
+      <a href="index.html" data-zh="輔料 FAQ" data-fr="FAQ Accessoires" data-es="FAQ Accesorios" data-en="Trims FAQ" data-ja="副資材 FAQ" data-ko="부자재 FAQ">輔料 FAQ</a>
+      <a href="../contact.html" data-zh="聯繫方式" data-fr="Contact" data-es="Contacto" data-en="Contact" data-ja="お問い合わせ" data-ko="문의하기">聯繫方式</a>
+      <div class="lang-switch" id="langSwitch">
+        <button class="lang-flag active" data-lang="zh" title="繁體中文" type="button"><svg viewBox="0 0 30 20" width="20" height="14" aria-hidden="true"><rect width="30" height="20" fill="#DE2910"/><polygon points="5,1.8 5.76,3.95 8.04,4.01 6.24,5.4 6.88,7.59 5,6.3 3.12,7.59 3.76,5.4 1.96,4.01 4.24,3.95" fill="#FFDE00"/><polygon points="11.2,2 11.6,3.2 12.9,3.2 11.85,4 12.2,5.2 11.2,4.5 10.2,5.2 10.55,4 9.5,3.2 10.8,3.2" fill="#FFDE00"/><polygon points="13.2,5.4 13.55,6.5 14.7,6.55 13.8,7.3 14.1,8.4 13.2,7.75 12.3,8.4 12.6,7.3 11.7,6.55 12.85,6.5" fill="#FFDE00"/><polygon points="10.6,7.6 11,8.7 12.15,8.75 11.25,9.5 11.55,10.6 10.6,9.95 9.65,10.6 9.95,9.5 9.05,8.75 10.2,8.7" fill="#FFDE00"/><polygon points="7.6,8.4 7.95,9.5 9.1,9.55 8.2,10.3 8.5,11.4 7.6,10.75 6.7,11.4 7,10.3 6.1,9.55 7.25,9.5" fill="#FFDE00"/></svg></button>
+        <button class="lang-flag" data-lang="en" title="English" type="button"><svg viewBox="0 0 30 20" width="20" height="14" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0,0 L30,20 M30,0 L0,20" stroke="#FFFFFF" stroke-width="6"/><path d="M0,0 L30,20 M30,0 L0,20" stroke="#C8102E" stroke-width="2.5"/><path d="M15,0 V20 M0,10 H30" stroke="#FFFFFF" stroke-width="6"/><path d="M15,0 V20 M0,10 H30" stroke="#C8102E" stroke-width="2.5"/></svg></button><button class="lang-flag" data-lang="ja" title="日本語" type="button"><svg viewBox="0 0 30 20" width="20" height="14" aria-hidden="true"><rect width="30" height="20" fill="#FFFFFF"/><circle cx="15" cy="10" r="5.6" fill="#BC002D"/><rect x="0.5" y="0.5" width="29" height="19" fill="none" stroke="rgba(0,0,0,.18)"/></svg></button><button class="lang-flag" data-lang="ko" title="한국어" type="button"><svg viewBox="0 0 30 20" width="20" height="14" aria-hidden="true"><rect width="30" height="20" fill="#FFFFFF"/><circle cx="15" cy="10" r="4" fill="#0047A0"/><path d="M11 10a4 4 0 0 1 8 0 2 2 0 0 1-4 0 2 2 0 0 0-4 0z" fill="#CD2E3A"/><g stroke="#111" stroke-width="1.1" stroke-linecap="round"><path d="M5.6 4.4 8.3 2.8"/><path d="M6.3 5.6 9 4"/><path d="M21 15.6 23.7 17.2"/><path d="M21.7 16.8 24.4 18.4"/><path d="M21 2.8 23.7 4.4"/><path d="M20.3 4 23 5.6"/><path d="M5.6 15.6 8.3 17.2"/><path d="M6.3 14.4 9 16"/></g><rect x="0.5" y="0.5" width="29" height="19" fill="none" stroke="rgba(0,0,0,.18)"/></svg></button>
+        <button class="lang-flag" data-lang="fr" title="Français" type="button"><svg viewBox="0 0 30 20" width="20" height="14" aria-hidden="true"><rect width="10" height="20" fill="#0055A4"/><rect x="10" width="10" height="20" fill="#FFFFFF"/><rect x="20" width="10" height="20" fill="#EF4135"/></svg></button>
+        <button class="lang-flag" data-lang="es" title="Español" type="button"><svg viewBox="0 0 30 20" width="20" height="14" aria-hidden="true"><rect width="30" height="20" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/></svg></button>
+      </div>
+    </nav>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero banner-products random-bg" data-bg="../images/hero-bg-user1.jpg,../images/hero-bg-user2.jpg,../images/hero-bg-user3.jpg,../images/hero-bg-user4.jpg,../images/hero-bg-user5.jpg,../images/hero-bg-user6.jpg,../images/banner-products.jpg">
+    <div class="container">
+      <div class="crumb"><a href="../index.html" data-zh="首頁" data-fr="Accueil" data-es="Inicio" data-en="Home" data-ja="ホーム" data-ko="홈">首頁</a> / <a href="index.html" data-zh="輔料 FAQ" data-fr="FAQ Accessoires" data-es="FAQ Accesorios" data-en="Trims FAQ" data-ja="副資材 FAQ" data-ko="부자재 FAQ">輔料 FAQ</a> / <span data-zh="認證與碳足跡" data-en="Certification &amp; Carbon" data-fr="Certification et carbone" data-es="Certificación y carbono" data-ja="認証と炭素" data-ko="인증과 탄소">認證與碳足跡</span></div>
+      <h1 data-zh="吊牌供應商能交出的碳數據，比客戶想像的少，也比多數工廠願意交的多" data-en="The Carbon Data a Hang Tag Supplier Can Actually Hand Over" data-fr="Les données carbone qu'un fournisseur d'étiquettes peut réellement remettre" data-es="Los datos de carbono que un proveedor de etiquetas puede entregar de verdad" data-ja="下げ札サプライヤーが実際に提出できる炭素データ" data-ko="행택 공급사가 실제로 넘길 수 있는 탄소 데이터">吊牌供應商能交出的碳數據，比客戶想像的少，也比多數工廠願意交的多</h1>
+      <p data-zh="泰閣包裝 · 更新於 2026年11月29日" data-en="By TAGE Packaging · Updated November 29, 2026" data-fr="Par TAGE Packaging · Mis à jour le 29 novembre 2026" data-es="Por TAGE Packaging · Actualizado el 29 de noviembre de 2026" data-ja="泰閣包装 · 2026年11月29日更新" data-ko="TAGE 패키징 · 2026년 11월 29일 업데이트">泰閣包裝 · 更新於 2026年11月29日</p>
+    </div>
+  </section>
+
+  <section class="article-body">
+    <div class="container">
+
+      <p data-zh="客戶寄來的 ESG 問卷上，吊牌那一欄通常只問三件事：工廠一年用多少電、電從哪裡來、有沒有再生能源憑證。回「我們用環保紙」不算回答。客製吊牌與紙袋的碳排大頭不在紙，而在印刷與後道用掉的電——一張 5 cm × 9 cm 的吊牌要過印刷、上光、燙金、模切、穿繩，每一道都在耗電。能填進問卷的不是形容詞，是電錶讀數除以產量。" data-en="An ESG questionnaire usually asks three things about the hang tag line: how much electricity the plant runs on in a year, where that electricity comes from, and whether renewable certificates sit behind it. Answering that you use eco paper is not an answer. For custom hang tags and paper bags the carbon sits less in the paper than in the electricity spent printing and finishing: a 5 cm × 9 cm tag passes through printing, varnishing, foiling, die-cutting and stringing, and every step draws power. What fills the form is a meter reading divided by output, not an adjective." data-fr="Un questionnaire ESG pose en général trois questions sur la ligne des étiquettes : quelle électricité l'usine consomme sur l'année, d'où elle vient, et si des certificats d'énergie renouvelable la couvrent. Répondre que l'on utilise du papier écologique n'est pas une réponse. Pour des étiquettes personnalisées et des sacs en papier, le carbone se trouve moins dans le papier que dans l'électricité dépensée à imprimer et à finir : une étiquette de 5 cm × 9 cm passe par l'impression, le vernissage, la dorure, la découpe et le montage du fil, et chaque étape consomme du courant. Ce qui remplit le formulaire, c'est un relevé de compteur divisé par la production." data-es="Un cuestionario ESG suele hacer tres preguntas sobre la línea de etiquetas: cuánta electricidad consume la planta al año, de dónde viene y si hay certificados de energía renovable detrás. Responder que se usa papel ecológico no es una respuesta. En etiquetas personalizadas y bolsas de papel el carbono está menos en el papel que en la electricidad gastada en imprimir y acabar: una etiqueta de 5 cm × 9 cm pasa por impresión, barnizado, estampado, troquelado y enhebrado, y cada paso consume corriente. Lo que rellena el formulario es una lectura de contador dividida por la producción." data-ja="ESG 質問票が下げ札について聞くのは、たいてい三つです。工場が年間どれだけ電力を使用するか、その電気がどこから来るか、再エネ証書が付いているか。「環境配慮紙を使っています」と答えても回答にはなりません。オーダーメイドの下げ札や紙袋では、炭素の大半は紙ではなく、印刷と後加工で使う電力から出ます。5 cm × 9 cm の下げ札は印刷、ニス、箔押し、型抜き、紐通しを通り、どの工程も電力を消費します。質問票を埋めるのは形容詞ではなく、電力量計の読みを生産量で割った数値です。" data-ko="ESG 설문지는 행택 항목에서 보통 세 가지를 묻습니다. 공장이 1년에 전력을 얼마나 쓰는지, 그 전력이 어디서 오는지, 재생에너지 인증서가 붙어 있는지입니다. 친환경 종이를 쓴다는 답은 답이 되지 않습니다. 맞춤 행택과 종이백은 탄소의 대부분이 종이가 아니라 인쇄와 후가공에 쓰는 전력에서 나옵니다. 5 cm × 9 cm 행택 하나가 인쇄, 바니시, 박, 타발, 끈 통과를 거치고 모든 공정이 전력을 씁니다. 설문지를 채우는 것은 형용사가 아니라 계량기 눈금을 생산량으로 나눈 값입니다.">客戶寄來的 ESG 問卷上，吊牌那一欄通常只問三件事：工廠一年用多少電、電從哪裡來、有沒有再生能源憑證。回「我們用環保紙」不算回答。客製吊牌與紙袋的碳排大頭不在紙，而在印刷與後道用掉的電——一張 5 cm × 9 cm 的吊牌要過印刷、上光、燙金、模切、穿繩，每一道都在耗電。能填進問卷的不是形容詞，是電錶讀數除以產量。</p>
+      <h2 data-zh="一、問卷真正在問的是 Scope 的分界" data-en="1. What the questionnaire is really asking: the Scope boundary" data-fr="1. Ce que le questionnaire demande vraiment : la frontière des Scope" data-es="1. Lo que el cuestionario pregunta de verdad: el límite de los Scope" data-ja="1. 質問票が本当に聞いているのは Scope の境界" data-ko="1. 설문지가 실제로 묻는 것은 Scope 경계">一、問卷真正在問的是 Scope 的分界</h2>
+      <p data-zh="Scope 1 是廠內燒掉的燃料——鍋爐、叉車、廠車；Scope 2 是買進來的電與蒸汽；Scope 3 才是上游的紙、油墨、運輸與下游客戶。吊牌廠的 Scope 1 通常很小，Scope 2 是主戰場，因為印刷、上光、模切全靠電。依溫室氣體盤查議定書（GHG Protocol）企業準則與 2015 年的 Scope 2 指引，電力要報兩套：地區基準與市場基準。少報一套，客戶的顧問會退回。" data-en="Scope 1 is fuel burned on site — boiler, forklift, plant vehicle. Scope 2 is purchased electricity and steam. Scope 3 covers the paper, the ink, the freight and the customer downstream. In a hang tag plant Scope 1 is usually small and Scope 2 is the main line, because printing, coating and die-cutting all run on electricity. Under the GHG Protocol Corporate Standard and its 2015 Scope 2 Guidance, electricity is reported twice: location-based and market-based. Report only one and the buyer's consultant sends it back." data-fr="Le Scope 1, c'est le combustible brûlé sur site : chaudière, chariot élévateur, véhicule d'usine. Le Scope 2, ce sont l'électricité et la vapeur achetées. Le Scope 3 couvre le papier, l'encre, le transport et le client en aval. Dans une usine d'étiquettes, le Scope 1 est faible et le Scope 2 constitue l'essentiel, car l'impression, le vernissage et la découpe fonctionnent à l'électricité. Selon le GHG Protocol Corporate Standard et sa Scope 2 Guidance de 2015, l'électricité se déclare deux fois : en méthode location-based et en méthode market-based. N'en déclarer qu'une et le consultant de l'acheteur renvoie le dossier." data-es="El Scope 1 es el combustible quemado en planta: caldera, carretilla, vehículo de la fábrica. El Scope 2 es la electricidad y el vapor comprados. El Scope 3 cubre el papel, la tinta, el transporte y el cliente aguas abajo. En una planta de etiquetas el Scope 1 es pequeño y el Scope 2 es la línea principal, porque impresión, barnizado y troquelado funcionan con electricidad. Según el GHG Protocol Corporate Standard y su Scope 2 Guidance de 2015, la electricidad se declara dos veces: con método location-based y con método market-based. Si se declara solo una, el consultor del comprador devuelve el expediente." data-ja="Scope 1 は敷地内で燃やした燃料（ボイラー、フォークリフト、構内車両）です。Scope 2 は購入した電力と蒸気、Scope 3 が上流の紙・インク・輸送と下流の顧客になります。下げ札工場では Scope 1 はたいてい小さく、Scope 2 が本体です。印刷、ニス、型抜きがすべて電力で動くからです。GHG プロトコルの企業基準と 2015 年の Scope 2 ガイダンスでは、電力を二通りで報告します。ロケーション基準とマーケット基準です。片方だけでは、買い手のコンサルタントが差し戻します。" data-ko="Scope 1은 사업장에서 태운 연료입니다. 보일러, 지게차, 구내 차량이 여기 들어갑니다. Scope 2는 구매한 전력과 스팀, Scope 3는 상류의 종이·잉크·운송과 하류 고객입니다. 행택 공장은 Scope 1이 대개 작고 Scope 2가 본체입니다. 인쇄, 바니시, 타발이 모두 전력으로 돌아가기 때문입니다. GHG 프로토콜 기업 기준과 2015년 Scope 2 가이던스에 따라 전력은 두 가지로 보고합니다. 지역 기준과 시장 기준입니다. 하나만 내면 구매자의 컨설턴트가 되돌려 보냅니다.">Scope 1 是廠內燒掉的燃料——鍋爐、叉車、廠車；Scope 2 是買進來的電與蒸汽；Scope 3 才是上游的紙、油墨、運輸與下游客戶。吊牌廠的 Scope 1 通常很小，Scope 2 是主戰場，因為印刷、上光、模切全靠電。依溫室氣體盤查議定書（GHG Protocol）企業準則與 2015 年的 Scope 2 指引，電力要報兩套：地區基準與市場基準。少報一套，客戶的顧問會退回。</p>
+      <h2 data-zh="二、同一個 kWh 的兩種算法" data-en="2. Two ways to count the same kilowatt-hour" data-fr="2. Deux façons de compter le même kilowattheure" data-es="2. Dos formas de contar el mismo kilovatio-hora" data-ja="2. 同じ 1 kWh を二通りに数える" data-ko="2. 같은 1 kWh를 두 가지로 계산하기">二、同一個 kWh 的兩種算法</h2>
+      <p data-zh="地區基準用電網平均排放係數，中國採用生態環境部公布的全国电网平均排放因子；市場基準用你實際買到的電與憑證。兩者可以差一個數量級：有綠證全覆蓋的那個月，市場基準接近零，地區基準照樣落在每度零點幾公斤二氧化碳當量的量級。ISO 14064-1 對組織層級的量化和報告要求寫明方法、邊界與排放係數來源，這一條比任何形容詞都更能在稽核裡站住。" data-en="Location-based uses the grid average emission factor — in China the national grid average published by the Ministry of Ecology and Environment. Market-based uses the electricity and the certificates you actually contracted. The gap can be an order of magnitude: in a month fully covered by certificates the market-based figure approaches zero while the location-based one still sits in the tenths of a kilogram of CO₂e per kWh. ISO 14064-1 asks for the method, the boundary and the source of the emission factors at organisation level, and that is what holds up in an audit." data-fr="La méthode location-based utilise le facteur d'émission moyen du réseau, en Chine la moyenne nationale publiée par le ministère de l'Écologie et de l'Environnement. La méthode market-based utilise l'électricité et les certificats réellement contractés. L'écart peut atteindre un ordre de grandeur : sur un mois intégralement couvert par des certificats, le chiffre market-based tend vers zéro alors que le location-based reste de l'ordre de quelques dixièmes de kilogramme d'équivalent CO₂ par kWh. L'ISO 14064-1 exige la méthode, le périmètre et la source des facteurs d'émission au niveau de l'organisation : c'est ce qui tient devant un auditeur." data-es="El método location-based usa el factor de emisión medio de la red; en China, la media nacional publicada por el Ministerio de Ecología y Medio Ambiente. El método market-based usa la electricidad y los certificados realmente contratados. La diferencia puede ser de un orden de magnitud: en un mes cubierto por certificados, la cifra market-based tiende a cero mientras la location-based sigue en el orden de unas décimas de kilogramo de CO₂ equivalente por kWh. La ISO 14064-1 exige método, límite y origen de los factores de emisión a nivel de organización, y eso es lo que aguanta una auditoría." data-ja="ロケーション基準は系統平均の排出係数を使います。中国では生態環境部が公表する全国電力網の平均排出係数です。マーケット基準は実際に契約した電力と証書を使います。差は一桁になることがあります。証書で全量を賄った月はマーケット基準がゼロに近づく一方、ロケーション基準は 1 kWh あたり 0.数 kg の CO₂ 換算にとどまります。ISO 14064-1 は組織レベルの算定・報告について、算定方式、境界、排出係数の出所の明示を求めます。監査で耐えるのはこの部分です。" data-ko="지역 기준은 계통 평균 배출계수를 씁니다. 중국에서는 생태환경부가 공표하는 전국 전력망 평균 배출계수입니다. 시장 기준은 실제로 계약한 전력과 인증서를 씁니다. 차이는 한 자릿수까지 벌어집니다. 인증서로 전량을 덮은 달에는 시장 기준이 0에 가까워지지만 지역 기준은 1 kWh당 0.몇 kg CO₂ 환산에 머뭅니다. ISO 14064-1은 조직 차원의 산정·보고에서 산정 방식, 경계, 배출계수 출처를 밝히도록 요구합니다. 감사에서 버티는 것은 이 부분입니다.">地區基準用電網平均排放係數，中國採用生態環境部公布的全国电网平均排放因子；市場基準用你實際買到的電與憑證。兩者可以差一個數量級：有綠證全覆蓋的那個月，市場基準接近零，地區基準照樣落在每度零點幾公斤二氧化碳當量的量級。ISO 14064-1 對組織層級的量化和報告要求寫明方法、邊界與排放係數來源，這一條比任何形容詞都更能在稽核裡站住。</p>
+      <h2 data-zh="三、綠電憑證要對得上序號" data-en="3. Green certificates have to reconcile by serial number" data-fr="3. Les certificats verts doivent se réconcilier par numéro de série" data-es="3. Los certificados verdes tienen que cuadrar por número de serie" data-ja="3. 再エネ証書はシリアル番号で突き合わせる" data-ko="3. 재생에너지 인증서는 일련번호로 맞춰야 한다">三、綠電憑證要對得上序號</h2>
+      <table>
+        <thead>
+          <tr>
+            <th data-zh="欄位" data-en="Field" data-fr="Champ" data-es="Campo" data-ja="項目" data-ko="항목">欄位</th>
+            <th data-zh="市場上常見的做法" data-en="What the market usually does" data-fr="Ce que fait le marché" data-es="Lo que suele hacer el mercado" data-ja="市場でよくある対応" data-ko="시장에서 흔한 방식">市場上常見的做法</th>
+            <th data-zh="稽核會看什麼" data-en="What an auditor checks" data-fr="Ce que vérifie l'auditeur" data-es="Lo que revisa el auditor" data-ja="監査が見る点" data-ko="감사가 보는 점">稽核會看什麼</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-zh="憑證種類" data-en="Certificate type" data-fr="Type de certificat" data-es="Tipo de certificado" data-ja="証書の種類" data-ko="인증서 종류">憑證種類</td>
+            <td data-zh="中國綠證（GEC）、歐洲 GO、美國 REC、I-REC" data-en="China GEC, European GO, US REC, I-REC" data-fr="GEC chinois, GO européen, REC américain, I-REC" data-es="GEC chino, GO europeo, REC estadounidense, I-REC" data-ja="中国 GEC、欧州 GO、米国 REC、I-REC" data-ko="중국 GEC, 유럽 GO, 미국 REC, I-REC">中國綠證（GEC）、歐洲 GO、美國 REC、I-REC</td>
+            <td data-zh="是否屬於該市場認可的憑證類型" data-en="whether the type is recognised in that market" data-fr="si le type est reconnu sur ce marché" data-es="si el tipo está reconocido en ese mercado" data-ja="その市場で認められた種類か" data-ko="해당 시장에서 인정되는 종류인지">是否屬於該市場認可的憑證類型</td>
+          </tr>
+          <tr>
+            <td data-zh="對應電量" data-en="Volume covered" data-fr="Volume couvert" data-es="Volumen cubierto" data-ja="対応する電力量" data-ko="대응 전력량">對應電量</td>
+            <td data-zh="憑證張數乘以 1 MWh" data-en="number of certificates times 1 MWh" data-fr="nombre de certificats multiplié par 1 MWh" data-es="número de certificados por 1 MWh" data-ja="証書枚数 × 1 MWh" data-ko="인증서 매수 × 1 MWh">憑證張數乘以 1 MWh</td>
+            <td data-zh="是否覆蓋申報期的用電" data-en="whether it covers the reporting period" data-fr="s'il couvre la période déclarée" data-es="si cubre el periodo declarado" data-ja="報告期間の使用電力を覆うか" data-ko="보고 기간 전력을 덮는지">是否覆蓋申報期的用電</td>
+          </tr>
+          <tr>
+            <td data-zh="發電年份與類型" data-en="Generation year and source" data-fr="Année et source de production" data-es="Año y fuente de generación" data-ja="発電年と電源種別" data-ko="발전 연도와 전원">發電年份與類型</td>
+            <td data-zh="風、光、水，憑證年份落在哪一年" data-en="wind, solar or hydro, and which vintage" data-fr="éolien, solaire ou hydraulique, et quelle année" data-es="eólica, solar o hidráulica, y de qué año" data-ja="風力・太陽光・水力の別と発行年" data-ko="풍력·태양광·수력 구분과 발급 연도">風、光、水，憑證年份落在哪一年</td>
+            <td data-zh="年份是否在申報期內" data-en="whether the vintage falls inside the period" data-fr="si l'année tombe dans la période" data-es="si el año cae dentro del periodo" data-ja="発行年が報告期間内か" data-ko="발급 연도가 보고 기간 안인지">年份是否在申報期內</td>
+          </tr>
+          <tr>
+            <td data-zh="註銷證明" data-en="Cancellation proof" data-fr="Preuve d'annulation" data-es="Prueba de cancelación" data-ja="失効（償却）の証明" data-ko="상쇄 증명">註銷證明</td>
+            <td data-zh="平台或核發單位的註銷記錄" data-en="a retirement record from the registry" data-fr="un enregistrement d'annulation du registre" data-es="un registro de cancelación del registro" data-ja="登録簿の失効記録" data-ko="등록부의 상쇄 기록">平台或核發單位的註銷記錄</td>
+            <td data-zh="有沒有被重複使用" data-en="whether it was used twice" data-fr="s'il a servi deux fois" data-es="si se usó dos veces" data-ja="二重使用がないか" data-ko="이중 사용이 없는지">有沒有被重複使用</td>
+          </tr>
+          <tr>
+            <td data-zh="所有權" data-en="Ownership" data-fr="Propriété" data-es="Propiedad" data-ja="帰属" data-ko="소유권">所有權</td>
+            <td data-zh="是否已轉讓給客戶" data-en="whether it has been transferred to the buyer" data-fr="s'il a été transféré à l'acheteur" data-es="si se ha transferido al comprador" data-ja="買い手へ移転済みか" data-ko="구매자에게 이전되었는지">是否已轉讓給客戶</td>
+            <td data-zh="工廠與客戶不能同時聲稱同一度電" data-en="plant and buyer cannot both claim the same kilowatt-hour" data-fr="l'usine et l'acheteur ne peuvent pas revendiquer le même kilowattheure" data-es="planta y comprador no pueden reclamar el mismo kilovatio-hora" data-ja="工場と買い手が同じ 1 kWh を二重に主張できないこと" data-ko="공장과 구매자가 같은 1 kWh를 함께 주장할 수 없다는 점">工廠與客戶不能同時聲稱同一度電</td>
+          </tr>
+        </tbody>
+      </table>
+      <h2 data-zh="四、工廠真的交得出來的五份東西" data-en="4. Five documents a factory can actually hand over" data-fr="4. Cinq pièces qu'une usine peut réellement remettre" data-es="4. Cinco documentos que una fábrica puede entregar de verdad" data-ja="4. 工場が実際に提出できる五つの資料" data-ko="4. 공장이 실제로 넘길 수 있는 다섯 가지 자료">四、工廠真的交得出來的五份東西</h2>
+      <ul>
+        <li data-zh="電錶讀數與電費單，帳期要和產量對得上——不能拿一整年的平均去回答一批貨。" data-en="Meter readings and the electricity invoice, with billing periods that match output; an annual average cannot answer for one shipment." data-fr="Relevés de compteur et facture d'électricité, avec des périodes qui correspondent à la production : une moyenne annuelle ne répond pas pour une expédition." data-es="Lecturas de contador y factura eléctrica, con periodos que cuadren con la producción; una media anual no responde por un envío." data-ja="電力量計の読みと電気料金請求書。請求期間と生産量が対応していること。年間平均では一つの出荷に答えられません。" data-ko="계량기 눈금과 전기요금 청구서. 청구 기간이 생산량과 맞아야 합니다. 연간 평균으로는 한 선적을 설명할 수 없습니다.">電錶讀數與電費單，帳期要和產量對得上——不能拿一整年的平均去回答一批貨。</li>
+        <li data-zh="每 1,000 張吊牌的用電量，按工序拆開：印刷、上光、模切、穿繩各佔多少。" data-en="Kilowatt-hours per 1,000 tags, split by process: printing, coating, die-cutting, stringing." data-fr="Kilowattheures pour 1 000 étiquettes, ventilés par opération : impression, vernissage, découpe, montage du fil." data-es="Kilovatios-hora por 1.000 etiquetas, desglosados por operación: impresión, barnizado, troquelado, enhebrado." data-ja="下げ札 1,000 枚あたりの電力量を工程別に分解した数値（印刷、ニス、型抜き、紐通し）。" data-ko="행택 1,000장당 전력량을 공정별로 쪼갠 값. 인쇄, 바니시, 타발, 끈 통과입니다.">每 1,000 張吊牌的用電量，按工序拆開：印刷、上光、模切、穿繩各佔多少。</li>
+        <li data-zh="排放係數的來源與版本，地區基準用的是哪一年、哪一版電網平均。" data-en="The emission factor source and version: which year and which edition of the grid average." data-fr="La source et la version du facteur d'émission : quelle année, quelle édition de la moyenne du réseau." data-es="La fuente y versión del factor de emisión: qué año y qué edición de la media de la red." data-ja="排出係数の出所と版。系統平均のいつの版を使ったか。" data-ko="배출계수 출처와 판본. 계통 평균의 어느 연도, 어느 판을 썼는지.">排放係數的來源與版本，地區基準用的是哪一年、哪一版電網平均。</li>
+        <li data-zh="綠證清單：序號、發電類型、年份、註銷證明，四欄缺一欄就對不上帳。" data-en="The certificate list: serial number, generation type, vintage, cancellation proof — drop one column and it stops reconciling." data-fr="La liste des certificats : numéro de série, type de production, année, preuve d'annulation ; une colonne manquante et le compte ne se réconcilie plus." data-es="La lista de certificados: número de serie, tipo de generación, año, prueba de cancelación; si falta una columna, ya no cuadra." data-ja="証書一覧。シリアル番号、電源種別、発電年、失効証明の四列がそろって初めて突合できます。" data-ko="인증서 목록. 일련번호, 전원 종류, 발전 연도, 상쇄 증명 네 칸이 모두 있어야 맞아떨어집니다.">綠證清單：序號、發電類型、年份、註銷證明，四欄缺一欄就對不上帳。</li>
+        <li data-zh="一份邊界說明：cradle-to-gate 還是 gate-to-gate，有沒有含外發加工與運輸。" data-en="A boundary note: cradle-to-gate or gate-to-gate, and whether outsourced processing and freight are inside." data-fr="Une note de périmètre : du berceau à la porte ou de porte à porte, et si la sous-traitance et le transport sont inclus." data-es="Una nota de límite: de la cuna a la puerta o de puerta a puerta, y si incluye subcontratación y transporte." data-ja="境界の説明。cradle-to-gate か gate-to-gate か、外注加工と輸送を含むか。" data-ko="경계 설명. cradle-to-gate인지 gate-to-gate인지, 외주 가공과 운송을 포함하는지.">一份邊界說明：cradle-to-gate 還是 gate-to-gate，有沒有含外發加工與運輸。</li>
+      </ul>
+      <h2 data-zh="五、三個不要寫，以及各地還要求多印什麼" data-en="5. Three claims to leave out, and the extra printing each market wants" data-fr="5. Trois allégations à écarter, et ce que chaque marché exige en plus" data-es="5. Tres afirmaciones que no hay que escribir, y lo que cada mercado exige además" data-ja="5. 書いてはいけない三つと、各地域が追加で求める表示" data-ko="5. 쓰지 말아야 할 세 가지와 시장별 추가 표시">五、三個不要寫，以及各地還要求多印什麼</h2>
+      <ul>
+        <li data-zh="「碳中和吊牌」——除非有依 ISO 14067 算出的產品碳足跡加上可查的抵換憑證，否則不要印。" data-en="Carbon neutral hang tag — not unless you hold a product carbon footprint to ISO 14067 plus verifiable offset certificates." data-fr="Étiquette neutre en carbone — pas sans une empreinte carbone produit selon ISO 14067 et des certificats de compensation vérifiables." data-es="Etiqueta neutra en carbono: no sin una huella de carbono de producto según ISO 14067 y certificados de compensación verificables." data-ja="カーボンニュートラルな下げ札。ISO 14067 の製品炭素足跡と検証可能なクレジット証書がなければ表示できません。" data-ko="탄소중립 행택. ISO 14067에 따른 제품 탄소발자국과 검증 가능한 상쇄 인증서가 없으면 표시할 수 없습니다.">「碳中和吊牌」——除非有依 ISO 14067 算出的產品碳足跡加上可查的抵換憑證，否則不要印。</li>
+        <li data-zh="「100% 綠電」——用電佔比不到 100% 就是假的，寫「X% 綠電，附憑證序號」。" data-en="100 percent green electricity — false the moment the share is below 100 percent. Write the share and attach the serial numbers." data-fr="100 % d'électricité verte — faux dès que la part est inférieure à 100 %. Écrivez la part et joignez les numéros de série." data-es="100 % electricidad verde: falso en cuanto la cuota baja del 100 %. Escriba la cuota y adjunte los números de serie." data-ja="再エネ 100 % という表現。比率が 100 % 未満なら虚偽になります。比率と証書のシリアル番号を併記します。" data-ko="재생에너지 100%. 비율이 100% 미만이면 거짓이 됩니다. 비율과 인증서 일련번호를 함께 적으십시오.">「100% 綠電」——用電佔比不到 100% 就是假的，寫「X% 綠電，附憑證序號」。</li>
+        <li data-zh="「零碳工廠」——要 Scope 1、2、3 全部算進去才有資格談，只算電不算。" data-en="Zero carbon factory — that needs Scope 1, 2 and 3 all counted; electricity alone does not get there." data-fr="Usine zéro carbone — il faut compter les Scope 1, 2 et 3 ; l'électricité seule ne suffit pas." data-es="Fábrica cero carbono: hay que contar Scope 1, 2 y 3; solo la electricidad no llega." data-ja="ゼロカーボン工場。Scope 1・2・3 をすべて算入して初めて成立し、電力だけでは足りません。" data-ko="제로카본 공장. Scope 1·2·3을 모두 산입해야 성립하며 전력만으로는 부족합니다.">「零碳工廠」——要 Scope 1、2、3 全部算進去才有資格談，只算電不算。</li>
+      </ul>
+      <p data-zh="同一批吊牌要進不同市場，除了碳數據，牌面本身還有各自的標示義務。法國依 Code de la consommation 要求環境聲稱可證實，包裝另受 AGEC 與 décret n° 2022-748 的環境資訊與 Triman 標示約束；西班牙依 Ley 7/2022 與 Real Decreto 1055/2022 管包裝與塑膠稅，碳足跡可登記在 MITECO 的 registro；日本由家庭用品品質表示法管品質表示、景品表示法管環境聲稱；韓國由 표시광고법（표시·광고의 공정화에 관한 법률）與環境部的環境標示·廣告審查指針把關，包裝上另有 분리배출 표시。中國則回到 GB/T 24021（等同採用 ISO 14021）與包裝回收標誌的國標體系。紙張克重一律用 g/m² 標，成品尺寸用 cm 標，六個市場都讀得懂。" data-en="A carbon figure does not travel alone. France requires environmental claims to be substantiated under the Code de la consommation, and packaging carries AGEC obligations plus the environmental information of décret n° 2022-748 and the Triman mark. Spain regulates packaging and the plastic tax through Ley 7/2022 and Real Decreto 1055/2022, with a carbon footprint that can be entered in the MITECO registry. Japan separates product labelling under the Household Goods Quality Labelling Act from environmental claims under the Act against Unjustifiable Premiums and Misleading Representations. Korea applies its fair labelling and advertising act together with the environment ministry guidelines, plus the sorting mark on packaging. China falls back on GB/T 24021, which adopts ISO 14021, and on the national packaging recovery mark. Grammage is always stated in g/m² and finished size in cm, which all six markets read the same way." data-fr="Un chiffre carbone ne voyage jamais seul. En France, le Code de la consommation impose que toute allégation environnementale soit étayée, et l'emballage relève de la loi AGEC, du décret n° 2022-748 et du marquage Triman. En Espagne, la Ley 7/2022 et le Real Decreto 1055/2022 encadrent l'emballage et la taxe plastique, avec une empreinte carbone inscriptible au registre du MITECO. Au Japon, la loi sur l'étiquetage qualité des articles ménagers et la loi sur les primes injustifiables et les représentations trompeuses se répartissent le travail. En Corée, la loi sur la publicité et l'étiquetage s'ajoute aux lignes directrices du ministère de l'Environnement, avec le marquage de tri sur l'emballage. La Chine s'appuie sur la GB/T 24021, qui reprend l'ISO 14021. Le grammage s'écrit toujours en g/m² et la dimension finie en cm, ce que les six marchés lisent de la même façon." data-es="Una cifra de carbono no viaja sola. En Francia, el Code de la consommation exige que toda afirmación ambiental esté respaldada, y el envase queda sujeto a la loi AGEC, al décret n° 2022-748 y al marcado Triman. En España, la Ley 7/2022 y el Real Decreto 1055/2022 regulan el envase y el impuesto al plástico, con una huella de carbono inscribible en el registro del MITECO. Japón separa el etiquetado de calidad de los artículos de uso doméstico de las afirmaciones ambientales. Corea aplica su ley de etiquetado y publicidad junto con las directrices del ministerio de Medio Ambiente, más el marcado de separación en el envase. China se apoya en la GB/T 24021, que adopta la ISO 14021. La gramatura se escribe siempre en g/m² y la medida final en cm, y los seis mercados lo leen igual." data-ja="炭素の数値は単独では通用しません。フランスでは Code de la consommation により環境表示に裏付けが求められ、包装は AGEC 法、décret n° 2022-748、Triman 表示の対象になります。スペインは Ley 7/2022 と Real Decreto 1055/2022 が包装とプラスチック税を定め、炭素足跡は MITECO の登録簿に記録できます。日本は家庭用品品質表示法が品質表示を、景品表示法が環境表示を担当します。韓国は 표시광고법 と環境部の環境表示・広告審査指針に加え、包装に 분리배출 표시 が付きます。中国は GB/T 24021（ISO 14021 の採択規格）に戻ります。坪量は必ず g/m²、仕上がり寸法は cm で書き、六つの市場が同じ意味で読みます。" data-ko="탄소 수치는 혼자 통용되지 않습니다. 프랑스는 Code de la consommation에 따라 환경 표시에 근거를 요구하고, 포장은 AGEC법과 décret n° 2022-748, Triman 표시의 적용을 받습니다. 스페인은 Ley 7/2022와 Real Decreto 1055/2022로 포장과 플라스틱세를 규율하며 탄소발자국은 MITECO 등록부에 기재할 수 있습니다. 일본은家庭用品品質表示法이 품질 표시를, 景品表示法이 환경 표시를 맡습니다. 한국은 표시광고법과 환경부의 환경표시·광고 심사지침에 더해 포장에 분리배출 표시가 붙습니다. 중국은 GB/T 24021(ISO 14021 채택 규격)로 돌아갑니다. 평량은 항상 g/m², 완성 치수는 cm로 적으며 여섯 시장이 같은 뜻으로 읽습니다.">同一批吊牌要進不同市場，除了碳數據，牌面本身還有各自的標示義務。法國依 Code de la consommation 要求環境聲稱可證實，包裝另受 AGEC 與 décret n° 2022-748 的環境資訊與 Triman 標示約束；西班牙依 Ley 7/2022 與 Real Decreto 1055/2022 管包裝與塑膠稅，碳足跡可登記在 MITECO 的 registro；日本由家庭用品品質表示法管品質表示、景品表示法管環境聲稱；韓國由 표시광고법（표시·광고의 공정화에 관한 법률）與環境部的環境標示·廣告審查指針把關，包裝上另有 분리배출 표시。中國則回到 GB/T 24021（等同採用 ISO 14021）與包裝回收標誌的國標體系。紙張克重一律用 g/m² 標，成品尺寸用 cm 標，六個市場都讀得懂。</p>
+      <h2 data-zh="相關文章" data-en="Related reading" data-fr="Articles liés" data-es="Artículos relacionados" data-ja="関連記事" data-ko="관련 글">相關文章</h2>
+      <ul>
+        <li data-zh="<a href='trims-carbon-footprint-guide.html'>輔料的碳足跡：一個吊牌怎麼算</a>" data-en="<a href='trims-carbon-footprint-guide.html'>Carbon footprint of garment trims: how one hang tag is counted</a>" data-fr="<a href='trims-carbon-footprint-guide.html'>Empreinte carbone des accessoires : comment se compte une étiquette</a>" data-es="<a href='trims-carbon-footprint-guide.html'>Huella de carbono de accesorios: cómo se cuenta una etiqueta</a>" data-ja="<a href='trims-carbon-footprint-guide.html'>副資材の炭素足跡：下げ札一枚をどう数えるか</a>" data-ko="<a href='trims-carbon-footprint-guide.html'>부자재 탄소발자국: 행택 한 장을 어떻게 계산하는가</a>"><a href='trims-carbon-footprint-guide.html'>輔料的碳足跡：一個吊牌怎麼算</a></li>
+        <li data-zh="<a href='trim-freight-carbon-iso-14083-guide.html'>輔料走空運還是海運：ISO 14083 的碳帳</a>" data-en="<a href='trim-freight-carbon-iso-14083-guide.html'>Air or sea freight: the carbon account under ISO 14083</a>" data-fr="<a href='trim-freight-carbon-iso-14083-guide.html'>Fret aérien ou maritime : le compte carbone selon ISO 14083</a>" data-es="<a href='trim-freight-carbon-iso-14083-guide.html'>Aéreo o marítimo: la cuenta de carbono según ISO 14083</a>" data-ja="<a href='trim-freight-carbon-iso-14083-guide.html'>航空か海上か：ISO 14083 の炭素計算</a>" data-ko="<a href='trim-freight-carbon-iso-14083-guide.html'>항공인가 해상인가: ISO 14083 탄소 계산</a>"><a href='trim-freight-carbon-iso-14083-guide.html'>輔料走空運還是海運：ISO 14083 的碳帳</a></li>
+        <li data-zh="<a href='trims-supplier-esg-data-request-guide.html'>客戶的 ESG 問卷怎麼填才不會被抓</a>" data-en="<a href='trims-supplier-esg-data-request-guide.html'>Filling a buyer ESG questionnaire without over-claiming</a>" data-fr="<a href='trims-supplier-esg-data-request-guide.html'>Remplir un questionnaire ESG sans surdéclarer</a>" data-es="<a href='trims-supplier-esg-data-request-guide.html'>Rellenar un cuestionario ESG sin exagerar</a>" data-ja="<a href='trims-supplier-esg-data-request-guide.html'>ESG 質問票を過大申告せずに埋める</a>" data-ko="<a href='trims-supplier-esg-data-request-guide.html'>ESG 설문지를 과장 없이 채우는 법</a>"><a href='trims-supplier-esg-data-request-guide.html'>客戶的 ESG 問卷怎麼填才不會被抓</a></li>
+      </ul>
+      <div class="cta-box">
+        <p data-zh="把客戶寄來的碳問卷與最近三個月的電費單發給我們，我們回一份對得上帳期的用電表：工序拆分、kWh/千張、排放係數來源，以及綠證覆蓋比例。" data-en="Send the questionnaire you were given and three months of electricity invoices; we return a usage sheet that reconciles to the billing periods — process split, kWh per 1,000 tags, factor source and certificate coverage." data-fr="Envoyez le questionnaire reçu et trois mois de factures d'électricité : nous renvoyons une fiche de consommation réconciliable — ventilation par opération, kWh pour 1 000 étiquettes, source du facteur et part couverte par certificats." data-es="Envíe el cuestionario recibido y tres meses de facturas eléctricas: devolvemos una ficha que cuadra con los periodos — desglose por operación, kWh por 1.000 etiquetas, fuente del factor y cobertura de certificados." data-ja="届いた質問票と直近三か月の電気料金請求書をお送りください。請求期間に合う使用電力表（工程別内訳、1,000 枚あたり kWh、排出係数の出所、証書のカバー率）を返します。" data-ko="받으신 설문지와 최근 세 달 전기요금 청구서를 보내주시면 청구 기간에 맞는 전력표를 회신합니다. 공정별 내역, 1,000장당 kWh, 배출계수 출처, 인증서 커버율입니다.">把客戶寄來的碳問卷與最近三個月的電費單發給我們，我們回一份對得上帳期的用電表：工序拆分、kWh/千張、排放係數來源，以及綠證覆蓋比例。</p>
+        <a class="cta-btn" href="../contact.html" data-zh="索取碳數據表" data-en="Request the data sheet" data-fr="Demander la fiche" data-es="Pedir la ficha" data-ja="データ表を依頼" data-ko="데이터표 요청">索取碳數據表</a>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4 data-zh="泰閣包裝" data-fr="TAGE Emballages" data-es="TAGE Embalajes" data-en="TAGE Packaging" data-ja="泰閣包装" data-ko="TAGE 패키징">泰閣包裝</h4>
+        <p data-zh="專業服裝輔料與包裝印刷製造商，位於中國東莞。" data-fr="Fabricant professionnel d'accessoires vestimentaires, d'emballages et d'impression, situé à Dongguan, en Chine." data-es="Fabricante profesional de accesorios de vestir, embalajes e impresión, ubicado en Dongguan, China." data-en="Professional garment trims, packaging &amp; printing manufacturer in Dongguan, China." data-ja="中国東莞にある衣料副資材・包装・印刷の専門メーカーです。" data-ko="중국 둥관에 위치한 의류 부자재 및 포장 인쇄 전문 제조업체입니다.">專業服裝輔料與包裝印刷製造商，位於中國東莞。</p>
+      </div>
+      <div>
+        <h4 data-zh="產品" data-fr="Produits" data-es="Productos" data-en="Products" data-ja="製品" data-ko="제품">產品</h4>
+        <ul>
+          <li><a href="../products.html#hangtags" data-zh="服裝吊牌" data-fr="Étiquettes suspendues" data-es="Etiquetas colgantes" data-en="Hang Tags" data-ja="衣料用タグ" data-ko="의류 행택">服裝吊牌</a></li>
+          <li><a href="../products.html#wovenlabels" data-zh="織嘜 / 主嘜" data-fr="Labels tissés / Principaux" data-es="Etiquetas tejidas / Principales" data-en="Woven Labels" data-ja="織りラベル / メインラベル" data-ko="직조 라벨 / 메인 라벨">織嘜 / 主嘜</a></li>
+          <li><a href="../products.html#carelabels" data-zh="洗水標" data-fr="Étiquettes d'entretien" data-es="Etiquetas de cuidado" data-en="Care Labels" data-ja="洗濯表示ラベル" data-ko="세탁 표시 라벨">洗水標</a></li>
+          <li><a href="../products.html#bags" data-zh="包裝袋" data-fr="Sacs d'emballage" data-es="Bolsas de embalaje" data-en="Packaging Bags" data-ja="包装袋" data-ko="포장백">包裝袋</a></li>
+          <li><a href="../products.html#paperbags" data-zh="環保紙袋" data-fr="Sacs en papier écologiques" data-es="Bolsas de papel ecológicas" data-en="Eco Paper Bags" data-ja="エコ紙袋" data-ko="친환경 종이백">環保紙袋</a></li>
+          <li><a href="../products.html#brochures" data-zh="宣傳手冊" data-fr="Brochures" data-es="Folletos" data-en="Brochures" data-ja="パンフレット" data-ko="브로슈어">宣傳手冊</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-zh="快捷鏈接" data-fr="Liens rapides" data-es="Enlaces rápidos" data-en="Quick Links" data-ja="クイックリンク" data-ko="바로가기">快捷鏈接</h4>
+        <ul>
+          <li><a href="../about.html" data-zh="關於我們" data-fr="À propos" data-es="Nosotros" data-en="About Us" data-ja="会社概要" data-ko="회사 소개">關於我們</a></li>
+          <li><a href="../contact.html" data-zh="聯繫我們" data-fr="Contact" data-es="Contacto" data-en="Contact" data-ja="お問い合わせ" data-ko="문의하기">聯繫我們</a></li>
+          <li><a href="../contact.html" data-zh="獲取報價" data-fr="Demander un devis" data-es="Solicitar presupuesto" data-en="Get a Quote" data-ja="お見積り依頼" data-ko="견적 요청">獲取報價</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-zh="聯繫我們" data-fr="Contact" data-es="Contacto" data-en="Contact" data-ja="お問い合わせ" data-ko="문의하기">聯繫我們</h4>
+        <p class="cl"><span class="ico">📧</span><a href="mailto:sales@taigetag.com">sales@taigetag.com</a></p>
+        <p class="cl"><span class="ico">💚</span><span>WhatsApp:<br><a href="https://wa.me/8613128118931" target="_blank" rel="noopener">chat with us →</a></span></p>
+        <p class="cl"><span class="ico">📍</span><span data-zh="廣東省東莞市虎門鎮" data-fr="Humen, Dongguan, Guangdong, Chine" data-es="Humen, Dongguan, Guangdong, China" data-en="Humen Town, Dongguan, Guangdong, China" data-ja="中国広東省東莞市虎門鎮" data-ko="중국 광둥성 둥관시 후먼진">廣東省東莞市虎門鎮</span></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-zh="© 2026 東莞市泰閣包装製品有限公司" data-fr="© 2026 Dongguan Tage Packaging Products Co., Ltd." data-es="© 2026 Dongguan Tage Packaging Products Co., Ltd." data-en="© 2026 Dongguan Tage Packaging Products Co., Ltd." data-ja="© 2026 東莞市泰閣包装製品有限公司" data-ko="© 2026 둥관 TAGE 패키징 유한공사">© 2026 東莞市泰閣包装製品有限公司</span>
+    </div>
+  </div>
+</footer>
+
+<!-- TAGE Assist 悬浮提问窗口 -->
+<button class="assist-fab" id="assistFab" type="button" aria-label="提問">💬<span class="assist-badge"></span></button>
+<div class="assist-panel" id="assistPanel">
+  <div class="assist-head">TAGE Assist <span class="assist-dot"></span><span class="st" id="assistStatus">在線</span><button class="assist-close" id="assistClose" type="button" aria-label="Close">✕</button></div>
+  <div class="assist-body" id="assistBody"></div>
+  <div class="assist-quick" id="assistQuick"></div>
+  <div class="assist-foot">
+    <input id="assistInput" type="text" autocomplete="off">
+    <button id="assistSend" type="button">發送</button>
+  </div>
+</div>
+
+<script src="../js/main.js?v=67"></script>
+<script src="../js/assist.js?v=52"></script>
+</body>
+</html>
