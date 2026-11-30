@@ -653,3 +653,7 @@ ul { list-style: none; }
   .page-hero.banner-about    { background-image: url("../images/banner-about-900.webp"); }
   .page-hero.banner-contact  { background-image: url("../images/banner-contact-900.webp"); }
 }
+
+/* random-bg 页的头部背景由 JS 按需注入：CSS 不要再声明 banner-products，
+   否则浏览器会多下载一张用不上的图（实测 ja 博客页多出 46KB）。 */
+.page-hero.random-bg { background: var(--ink); }
