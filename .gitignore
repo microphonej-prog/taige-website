@@ -4,3 +4,8 @@ _live_sitemap.xml
 _indexnow_*.json
 blog/_body_*.html
 blog/_*.html
+
+# 2026-12-01 凭据文件，禁止入库（GitHub push protection 会拦）
+tools/service_account.json
+*.service_account.json
+tools/*credentials*.json
