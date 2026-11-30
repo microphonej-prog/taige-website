@@ -150,7 +150,7 @@ def build(art):
     out.append('<title %s>%s</title>' % (attrs(art["title"]), esc(art["title"]["zh"])))
     out.append('<meta name="description" %s content="%s">' % (attrs(art["desc"]), esc(art["desc"]["zh"])))
     out.append('<link rel="icon" href="data:image/svg+xml,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'><rect width=\'100\' height=\'100\' rx=\'20\' fill=\'%23d99a2b\'/><text x=\'50\' y=\'68\' font-size=\'52\' text-anchor=\'middle\' fill=\'%2316222e\' font-family=\'Arial\' font-weight=\'800\'>T</text></svg>">')
-    out.append('<link rel="stylesheet" href="../css/style.css?v=12">')
+    out.append('<link rel="stylesheet" href="../css/style.css?v=13">')
     out.append(hreflang_block(slug))
     out.append(style)
     out.append(jsonld(slug, art))

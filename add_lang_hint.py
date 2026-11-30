@@ -176,7 +176,7 @@ if __name__ == '__main__':
     for p in glob.glob('**/*.html', recursive=True):
         t0 = t = open(p, encoding='utf-8').read()
         t = re.sub(r'js/main\.js\?v=[0-9.]+', 'js/main.js?v=64', t)
-        t = re.sub(r'css/style\.css\?v=[0-9.]+', 'css/style.css?v=12', t)
+        t = re.sub(r'css/style\.css\?v=[0-9.]+', 'css/style.css?v=13', t)
         if t != t0:
             if not DRY:
                 open(p, 'w', encoding='utf-8', newline='').write(t)
