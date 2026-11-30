@@ -337,9 +337,27 @@
   var list = bg.split(",").map(function (s) { return s.trim(); });
   if (!list.length) return;
   var pick = list[Math.floor(Math.random() * list.length)];
-  h.style.backgroundImage = "url('" + pick + "')";
-  h.style.backgroundSize = "cover";
-  h.style.backgroundPosition = "center";
+  function apply(src) {
+    h.style.backgroundImage = "url('" + src + "')";
+    h.style.backgroundSize = "cover";
+    h.style.backgroundPosition = "center";
+  }
+  /* 2026-11-30 性能：优先用 WebP（同目录同名 .webp / 移动端 -900.webp），体积约 JPG 的 1/5；
+     不支持 WebP 或该 webp 不存在时，回落到 data-bg 里的 JPG（只下载一张，不会双发）。 */
+  var webpOK = false;
+  try {
+    webpOK = document.createElement("canvas").toDataURL("image/webp").indexOf("image/webp") > -1;
+  } catch (e) {}
+  if (webpOK && /\.jpe?g$/i.test(pick)) {
+    var small = window.matchMedia("(max-width: 768px)").matches;
+    var cand = pick.replace(/\.jpe?g$/i, (small ? "-900" : "") + ".webp");
+    var probe = new Image();
+    probe.onload = function () { apply(cand); };
+    probe.onerror = function () { apply(pick); };
+    probe.src = cand;
+    return;
+  }
+  apply(pick);
 })();
 
 /* Cloudflare Web Analytics — 由 main.js 统一注入，避免逐个改 HTML（2148 个页面自动生效） */

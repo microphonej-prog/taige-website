@@ -643,3 +643,13 @@ ul { list-style: none; }
       url("../images/hero-bg-900.webp") 60% center / cover no-repeat;
   }
 }
+
+/* ---------- 内页 banner 背景 WebP（2026-11-30；旧的 JPG 声明在前，老浏览器自动回落） ---------- */
+.page-hero.banner-products { background: url("../images/banner-products.webp") center 40% / cover no-repeat; }
+.page-hero.banner-about    { background: url("../images/banner-about.webp") center 35% / cover no-repeat; }
+.page-hero.banner-contact  { background: url("../images/banner-contact.webp") center 35% / cover no-repeat; }
+@media (max-width: 768px) {
+  .page-hero.banner-products { background-image: url("../images/banner-products-900.webp"); }
+  .page-hero.banner-about    { background-image: url("../images/banner-about-900.webp"); }
+  .page-hero.banner-contact  { background-image: url("../images/banner-contact-900.webp"); }
+}
