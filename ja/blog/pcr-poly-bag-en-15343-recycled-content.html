@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>再生ポリ袋の再生含有率をどう証明するか：EN 15343 の追跡｜TAGE</title>
+<meta name="description" content="「30% 再生」の意味は証書の連鎖にあります。PCR と PIR は別物で、マスバランスと物理分離も別。再生材を入れると厚さ・引張・落錘が変わります。EN 15343 で何を確認し、発注書に何を書くかを整理します。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23d99a2b'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%2316222e' font-family='Arial' font-weight='800'>T</text></svg>">
+<link rel="stylesheet" href="../../css/style.css?v=13">
+<link rel="canonical" href="https://taigetag.com/ja/blog/pcr-poly-bag-en-15343-recycled-content.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://taigetag.com/blog/pcr-poly-bag-en-15343-recycled-content.html">
+<link rel="alternate" hreflang="en" href="https://taigetag.com/en/blog/pcr-poly-bag-en-15343-recycled-content.html">
+<link rel="alternate" hreflang="ja" href="https://taigetag.com/ja/blog/pcr-poly-bag-en-15343-recycled-content.html">
+<link rel="alternate" hreflang="ko" href="https://taigetag.com/ko/blog/pcr-poly-bag-en-15343-recycled-content.html">
+<link rel="alternate" hreflang="fr" href="https://taigetag.com/fr/blog/pcr-poly-bag-en-15343-recycled-content.html">
+<link rel="alternate" hreflang="es" href="https://taigetag.com/es/blog/pcr-poly-bag-en-15343-recycled-content.html">
+<link rel="alternate" hreflang="x-default" href="https://taigetag.com/blog/pcr-poly-bag-en-15343-recycled-content.html">
+
+
+
+
+
+
+<style>
+/* 文章排版（跟随全站设计系统：墨蓝+琥珀金+纸白） */
+.article-body{padding:56px 0 72px}
+.article-body .post-head{margin-bottom:36px}
+.article-body .post-head .post-meta{font-size:13px;color:var(--text-muted);letter-spacing:.5px;margin-bottom:18px}
+.article-body h2{color:var(--ink);font-size:clamp(20px,2.4vw,26px);margin:40px 0 14px;padding-left:12px;border-left:4px solid var(--amber)}
+.article-body h3{color:var(--ink-2);font-size:17px;margin:24px 0 10px}
+.article-body p{font-size:15.5px;color:var(--text);margin-bottom:12px}
+.article-body ul,.article-body ol{padding-left:22px;margin-bottom:18px}
+.article-body li{font-size:15px;color:var(--text);margin-bottom:8px;list-style:disc}
+.article-body ol li{list-style:decimal}
+.article-body table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px;background:var(--white);border-radius:8px;overflow:hidden;box-shadow:var(--shadow)}
+.article-body th,.article-body td{border:1px solid var(--line);padding:10px 12px;text-align:left}
+.article-body th{background:var(--ink);color:#fff;font-weight:600}
+.article-body .callout{background:var(--amber-soft);border-left:4px solid var(--amber);padding:16px 18px;margin:22px 0;border-radius:0 8px 8px 0;font-size:15px;color:var(--text)}
+.article-body .cta-box{margin-top:36px;padding:28px;background:var(--ink);border-radius:var(--radius);text-align:center}
+.article-body .cta-box p{color:#c9d2db;margin-bottom:18px}
+.article-body .cta-btn{display:inline-block;padding:13px 32px;background:var(--amber);color:var(--ink);border-radius:999px;font-weight:600;font-size:15px;transition:.25s}
+.article-body .cta-btn:hover{background:#c78a1f;transform:translateY(-2px);box-shadow:0 8px 20px rgba(217,154,43,.35)}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@id": "https://taigetag.com/#organization",
+   "@type": "Organization",
+   "name": "東莞市泰閣包装製品有限公司 (Dongguan Tage Packaging Products Co., Ltd.)",
+   "alternateName": "TAGE Packaging",
+   "url": "https://taigetag.com/",
+   "logo": "https://taigetag.com/images/hero-bg.jpg",
+   "email": "sales@taigetag.com",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "虎門鎮連升路143號連升廣場2棟1042室",
+    "addressLocality": "東莞市",
+    "addressRegion": "廣東省",
+    "addressCountry": "CN"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://taigetag.com/"},
+    {"@type": "ListItem", "position": 2, "name": "輔料 FAQ", "item": "https://taigetag.com/blog/index.html"},
+    {"@type": "ListItem", "position": 3, "name": "再生膠袋的再生含量怎麼證明：EN 15343 追溯與 PCR 聲明", "item": "https://taigetag.com/blog/pcr-poly-bag-en-15343-recycled-content.html"}
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "再生膠袋的再生含量怎麼證明：EN 15343 追溯與 PCR 聲明",
+   "url": "https://taigetag.com/blog/pcr-poly-bag-en-15343-recycled-content.html",
+   "inLanguage": ["zh-Hant", "en", "fr", "es", "ja", "ko"],
+   "publisher": {"@id": "https://taigetag.com/#organization"},
+   "author": {"@id": "https://taigetag.com/#organization"},
+   "mainEntityOfPage": "https://taigetag.com/blog/pcr-poly-bag-en-15343-recycled-content.html"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">T</span>
+      <span class="brand-name">
+        <strong>泰閣包装</strong>
+        <small>DONGGUAN TAGE PACKAGING</small>
+      </span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="../index.html">ホーム</a>
+      <a href="../products.html">製品紹介</a>
+      <a href="../about.html">会社概要</a>
+      <a href="index.html">副資材 FAQ</a>
+      <a href="../contact.html">お問い合わせ</a>
+      <div class="lang-switch" id="langSwitch">
+        <button class="lang-flag" data-lang="zh" title="繁體中文" type="button"><svg viewBox="0 0 30 20" width="20" height="14" aria-hidden="true"><rect width="30" height="20" fill="#DE2910"/><polygon points="5,1.8 5.76,3.95 8.04,4.01 6.24,5.4 6.88,7.59 5,6.3 3.12,7.59 3.76,5.4 1.96,4.01 4.24,3.95" fill="#FFDE00"/><polygon points="11.2,2 11.6,3.2 12.9,3.2 11.85,4 12.2,5.2 11.2,4.5 10.2,5.2 10.55,4 9.5,3.2 10.8,3.2" fill="#FFDE00"/><polygon points="13.2,5.4 13.55,6.5 14.7,6.55 13.8,7.3 14.1,8.4 13.2,7.75 12.3,8.4 12.6,7.3 11.7,6.55 12.85,6.5" fill="#FFDE00"/><polygon points="10.6,7.6 11,8.7 12.15,8.75 11.25,9.5 11.55,10.6 10.6,9.95 9.65,10.6 9.95,9.5 9.05,8.75 10.2,8.7" fill="#FFDE00"/><polygon points="7.6,8.4 7.95,9.5 9.1,9.55 8.2,10.3 8.5,11.4 7.6,10.75 6.7,11.4 7,10.3 6.1,9.55 7.25,9.5" fill="#FFDE00"/></svg></button>
+        <button class="lang-flag" data-lang="en" title="English" type="button"><svg viewBox="0 0 30 20" width="20" height="14" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0,0 L30,20 M30,0 L0,20" stroke="#FFFFFF" stroke-width="6"/><path d="M0,0 L30,20 M30,0 L0,20" stroke="#C8102E" stroke-width="2.5"/><path d="M15,0 V20 M0,10 H30" stroke="#FFFFFF" stroke-width="6"/><path d="M15,0 V20 M0,10 H30" stroke="#C8102E" stroke-width="2.5"/></svg></button><button class="lang-flag active" data-lang="ja" title="日本語" type="button"><svg viewBox="0 0 30 20" width="20" height="14" aria-hidden="true"><rect width="30" height="20" fill="#FFFFFF"/><circle cx="15" cy="10" r="5.6" fill="#BC002D"/><rect x="0.5" y="0.5" width="29" height="19" fill="none" stroke="rgba(0,0,0,.18)"/></svg></button><button class="lang-flag" data-lang="ko" title="한국어" type="button"><svg viewBox="0 0 30 20" width="20" height="14" aria-hidden="true"><rect width="30" height="20" fill="#FFFFFF"/><circle cx="15" cy="10" r="4" fill="#0047A0"/><path d="M11 10a4 4 0 0 1 8 0 2 2 0 0 1-4 0 2 2 0 0 0-4 0z" fill="#CD2E3A"/><g stroke="#111" stroke-width="1.1" stroke-linecap="round"><path d="M5.6 4.4 8.3 2.8"/><path d="M6.3 5.6 9 4"/><path d="M21 15.6 23.7 17.2"/><path d="M21.7 16.8 24.4 18.4"/><path d="M21 2.8 23.7 4.4"/><path d="M20.3 4 23 5.6"/><path d="M5.6 15.6 8.3 17.2"/><path d="M6.3 14.4 9 16"/></g><rect x="0.5" y="0.5" width="29" height="19" fill="none" stroke="rgba(0,0,0,.18)"/></svg></button>
+        <button class="lang-flag" data-lang="fr" title="Français" type="button"><svg viewBox="0 0 30 20" width="20" height="14" aria-hidden="true"><rect width="10" height="20" fill="#0055A4"/><rect x="10" width="10" height="20" fill="#FFFFFF"/><rect x="20" width="10" height="20" fill="#EF4135"/></svg></button>
+        <button class="lang-flag" data-lang="es" title="Español" type="button"><svg viewBox="0 0 30 20" width="20" height="14" aria-hidden="true"><rect width="30" height="20" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/></svg></button>
+      </div>
+    </nav>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero banner-products random-bg" data-bg="../../images/hero-bg-user1.jpg,../../images/hero-bg-user2.jpg,../../images/hero-bg-user3.jpg,../../images/hero-bg-user4.jpg,../../images/hero-bg-user5.jpg,../../images/hero-bg-user6.jpg,../../images/banner-products.jpg">
+    <div class="container">
+      <div class="crumb"><a href="../index.html">ホーム</a> / <a href="index.html">副資材 FAQ</a> / <span>環境素材と加工</span></div>
+      <h1>ポリ袋の「30% 再生」に実際何が必要か</h1>
+      <p>泰閣包装 · 2026年12月1日更新</p>
+    </div>
+  </section>
+
+  <section class="article-body">
+    <div class="container">
+
+      <p>十年前の質問は「環境に配慮した袋はあるか」でした。今は「この袋に再生材がどれだけ入り、誰が検証し、証明書番号は何か」です。再生含有率が加点要素から報告数値に変わったからです。EU の包装規則は算定対象とし、スペインのプラスチック税は非再生プラスチック重量に課税し、ブランドは炭素報告や EPR 申告で必要とします。副資材側の成果物は百分比ではなく、再資源化事業者から完成袋までの証明書の連鎖です。</p>
+      <h2>1. 三つの「再生」：PCR・PIR・マスバランス</h2>
+      <p>PCR（ポストコンシューマー再生）は家庭や事業系の廃棄物、たとえば回収フィルムや買い物袋由来です。PIR（ポストインダストリアル再生）は工場端材で組成が既知、技術的にはバージン樹脂に近いものの循環の説明力は弱くなります。第三がマスバランスで、再生材とバージン材を同時に投入し帳簿上で製品に配分する方式です。監査可能な帳簿がなければ、それは物理的事実ではなく換算です。同じ「30% 再生」の一語の下に、まったく別の約束と価格があります。</p>
+      <table>
+        <thead>
+          <tr>
+            <th>区分</th>
+            <th>何を証明するか</th>
+            <th>誰が発行できるか</th>
+            <th>よくある誤用</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>PCR（ポストコンシューマー）</td>
+            <td>再生材が消費後廃棄物由来で、ロットまで追えること</td>
+            <td>EN 15343 証明書を持つ再資源化事業者＋フィルム加工会社の宣言</td>
+            <td>PIR のロットを PCR として販売</td>
+          </tr>
+          <tr>
+            <td>PIR（ポストインダストリアル）</td>
+            <td>再生材が生産工程の端材で、組成が管理されていること</td>
+            <td>フィルム会社またはペレット会社の社内ロット記録</td>
+            <td>「使用後回収」と表記する</td>
+          </tr>
+          <tr>
+            <td>マスバランス</td>
+            <td>帳簿上の投入量と配分が監査可能であること</td>
+            <td>第三者監査済みのシステム証明書（拠点と製品範囲の明記）</td>
+            <td>「この袋に 30% の回収プラが入っている」という物理的事実として語る</td>
+          </tr>
+        </tbody>
+      </table>
+      <h2>2. EN 15343 と EuCertPlast：証明書の連鎖とは</h2>
+      <p>繊維は GRS／RCS、プラスチックフィルムは別の体系です。EN 15343 は再生プラスチックの追跡性と再生含有率の評価方法を定める欧州規格で、EuCertPlast はそれを土台にした認証制度であり、認定機関が再資源化事業者を現地監査します。使える書類一式はこうなります。再資源化事業者の EuCertPlast（または同等）証明書の写し、フィルム加工会社が当社に発行する再生含有率宣言（ロット、比率、材質、対応する再資源化事業者を明記）。三つのうち一つ欠ければ「30% 再生」は根拠を持ちません。</p>
+      <p>証明書では四点を見ます。認証範囲に材質（例：ポストコンシューマー LDPE フィルム）が明記されているか、有効期限、発行・監査機関、そして宣言のロット番号が今回納品のロール番号と一致するか。「再生含有率 30%」とだけ書かれた紙一枚では足りません。誰でも作れるからです。</p>
+      <h2>3. 再生材を入れると物性が変わる：三つの試験と一度の試作</h2>
+      <p>再生材は名前を変えたバージン樹脂ではありません。由来と洗浄の程度で ISO 1133 のメルトフローレートがずれ、引張強さ（ISO 527-3）と落錘衝撃（ISO 7765-1）は下がるのが普通です。実務では 30 cm × 40 cm、40 µm の平袋で PCR 25〜30% にすると落錘強度が一〜三割落ちることがあり、客先の合格基準を守るには 42〜45 µm へ厚くする必要が出ます。重量と体積が増え、減プラの説明の一部が帳消しになり、プラ税や EPR 申告の重量基数も変わります。だから初回は必ず試作で測り、配合表だけで約束しないことです。</p>
+      <p>見落としやすいのが厚さの均一性とインク密着です。再生フィルムは微細な異物を含みやすく、厚さ公差が広がります（厚さは ISO 4593 で測定）。印刷前にコロナ処理値とインク適合を確認しないと、外観不良が「材質が不安定」と誤解され、実際は工程条件が追随していないだけということが起こります。</p>
+      <h2>4. 規制と税：袋一つの再生含有率が四つの台帳につながる</h2>
+      <p>EU の包装・包装廃棄物規則 (EU) 2025/40 はプラスチック包装に再生含有率の要件を設け、算定の細目は実施法案に委ねています。ブランドが申告するのは具体的な数値、つまり「この包装に再生プラスチックがどれだけ入っているか」であり、供給側の宣言は重量に落ちる必要があります。スペインは Ley 7/2022 により非再利用プラスチック包装に課税し、非再生プラスチック重量を課税標準として 0,45 €/kg を適用します。再生含有率が税額を直接動かします。フランスの AGEC 法は分別表示（Triman）と再生含有率の政策を求め、表示を誤れば型の作り直しです。</p>
+      <p>アジアにも台帳があります。日本のプラスチック資源循環法は特定プラスチック使用製品に排出抑制と材質表示を求め、袋は容器包装リサイクル法の表示も対象です。再生含有率の表示は景品表示法の不実証広告規制の対象で、求められれば根拠を示せなければなりません。韓国は資源の節約と再活用促進に関する法律による EPR で、包装材質と構造を生産者責任機構へ申告します。中国の再生プラスチックは GB/T 40006 シリーズに従い、再生含有率の主張は広告法と GB/T 24021 の制約下にあり、印刷した以上は根拠が必要です。</p>
+      <h2>5. 発注書に書く六項目</h2>
+      <ul>
+        <li>区分：PCR か PIR か、マスバランスを許容するかを明記。曖昧だと意図と違うものが届きます。</li>
+        <li>比率と分母：袋全体の重量か、フィルムのみか。接着剤やインクは算入するか。</li>
+        <li>証明書：再資源化事業者の証明書写し、認証機関、有効期限を求め、納品時にロット対応表を付けます。</li>
+        <li>物性の合格基準：ISO 527-3 引張、ISO 7765-1 落錘、ISO 4593 厚さの値を明記し、「前回サンプルと同じ」で済ませない。</li>
+        <li>申告データ：1,000 枚あたりの重量と再生プラスチック重量を納品時に提出。ブランドが EPR と税務の申告に使えます。</li>
+        <li>表示：Triman や現地のリサイクル表示と言語を確認し、最終稿の承認者を決めます。表示の刷り直しはフィルム本体より高くつくのが普通です。</li>
+      </ul>
+      <div class="callout">「100% 再生です」と言われたら三つ尋ねます。PCR か PIR か、どの証明書を誰が監査したか、このロットのロール番号と合うか。三つ聞いた後に返ってくる数字のほうが、たいてい正直で役に立ちます。</div>
+      <h2>関連記事</h2>
+      <ul>
+        <li><a href="poly-bag-eco-options.html">環境配慮の衣料袋：分解性・再生 PE・PLA の比較</a></li>
+        <li><a href="recycled-content-mass-balance-poly-bags.html">再生含有率のマスバランス：帳簿の突合方法</a></li>
+        <li><a href="recycled-content-claims-trims-grs-rcs.html">再生素材の主張：GRS・RCS・ISO 14021</a></li>
+        <li><a href="plastic-packaging-tax-poly-bags-europe.html">欧州のプラ包装税と衣料袋：重量の算定</a></li>
+      </ul>
+      <div class="cta-box">
+        <p>袋形状、寸法、厚さ、目標とする再生含有率をお送りください。どの区分か、必要な書類、物性の犠牲がどの程度か、申告重量の算定方法を実行案として返します。</p>
+        <a class="cta-btn" href="../contact.html">再生方案を依頼</a>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>泰閣包装</h4>
+        <p>中国東莞にある衣料副資材・包装・印刷の専門メーカーです。</p>
+      </div>
+      <div>
+        <h4>製品</h4>
+        <ul>
+          <li><a href="../products.html#hangtags">衣料用タグ</a></li>
+          <li><a href="../products.html#wovenlabels">織りラベル / メインラベル</a></li>
+          <li><a href="../products.html#carelabels">洗濯表示ラベル</a></li>
+          <li><a href="../products.html#bags">包装袋</a></li>
+          <li><a href="../products.html#paperbags">エコ紙袋</a></li>
+          <li><a href="../products.html#brochures">パンフレット</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>クイックリンク</h4>
+        <ul>
+          <li><a href="../about.html">会社概要</a></li>
+          <li><a href="../contact.html">お問い合わせ</a></li>
+          <li><a href="../contact.html">お見積り依頼</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>お問い合わせ</h4>
+        <p class="cl"><span class="ico">📧</span><a href="mailto:sales@taigetag.com">sales@taigetag.com</a></p>
+        <p class="cl"><span class="ico">💚</span><span>WhatsApp:<br><a href="https://wa.me/8613128118931" target="_blank" rel="noopener">chat with us →</a></span></p>
+        <p class="cl"><span class="ico">📍</span><span>中国広東省東莞市虎門鎮</span></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 東莞市泰閣包装製品有限公司</span>
+    </div>
+  </div>
+</footer>
+
+<!-- TAGE Assist 悬浮提问窗口 -->
+<button class="assist-fab" id="assistFab" type="button" aria-label="提問">💬<span class="assist-badge"></span></button>
+<div class="assist-panel" id="assistPanel">
+  <div class="assist-head">TAGE Assist <span class="assist-dot"></span><span class="st" id="assistStatus">在線</span><button class="assist-close" id="assistClose" type="button" aria-label="Close">✕</button></div>
+  <div class="assist-body" id="assistBody"></div>
+  <div class="assist-quick" id="assistQuick"></div>
+  <div class="assist-foot">
+    <input id="assistInput" type="text" autocomplete="off">
+    <button id="assistSend" type="button">發送</button>
+  </div>
+</div>
+
+<script src="../../js/main.js?v=68"></script>
+<script src="../../js/assist.js?v=52"></script>
+</body>
+</html>
