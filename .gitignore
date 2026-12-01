@@ -9,3 +9,4 @@ blog/_*.html
 tools/service_account.json
 *.service_account.json
 tools/*credentials*.json
+tools/service_account.json*
