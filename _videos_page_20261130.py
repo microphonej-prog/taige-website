@@ -13,7 +13,7 @@ import subprocess
 
 ROOT = r"C:\Users\micro\taige-website"
 SITE = "https://taigetag.com"
-UPLOAD_DATE = "2026-11-30"
+UPLOAD_DATE = "2026-11-30T09:00:00+08:00"   # 含时区，GSC 建议项
 
 # 视频：文件名 -> (英文名, 各语种卡标题/正文)
 VIDEOS = [
