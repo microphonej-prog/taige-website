@@ -202,8 +202,10 @@ def build(lang):
             '        </figure>' % (
                 "../" if prefix else "", fname, "../" if prefix else "", poster,
                 ("%02d" % (i + 1)), title, body))
+        vid_id = "%s/videos/%s#video" % (SITE, fname)
         schema_videos.append({
             "@type": "VideoObject",
+            "@id": vid_id,
             "name": re.sub("<[^>]+>", "", title),
             "description": re.sub("<[^>]+>", "", body)[:280],
             "thumbnailUrl": "%s/videos/%s" % (SITE, poster),
@@ -231,7 +233,7 @@ def build(lang):
                 "@type": "ItemList",
                 "name": "Factory production videos",
                 "itemListElement": [
-                    {"@type": "ListItem", "position": i + 1, "item": {"@type": "VideoObject", "url": v["contentUrl"]}}
+                    {"@type": "ListItem", "position": i + 1, "item": {"@id": v["@id"]}}
                     for i, v in enumerate(schema_videos)
                 ],
             },
