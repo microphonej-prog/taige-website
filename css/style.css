@@ -502,7 +502,7 @@ ul { list-style: none; }
 @media (max-width: 560px) {
   .nav-wrap { height: 68px; }
   .nav-links { top: 68px; }
-  .brand-name small { display: none; }
+  .brand-name small { display: block; font-size: 10px; letter-spacing: .8px; }
   .hero { min-height: 590px; background-position: 60% center; }
   .hero-inner { padding-top: 76px; padding-bottom: 76px; }
   .hero h1 { font-size: 39px; }
