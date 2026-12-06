@@ -1,0 +1,118 @@
+# -*- coding: utf-8 -*-
+"""CTR 优化 2026-12-06：先测量候选 title/description 长度，不写盘。"""
+import re
+
+NEW = {
+ 'blog/clothing-tagging-gun-swift-tack-guide.html': {
+  'title': {
+   'zh': '吊牌槍與膠針選購：針長、針型與禁用面料 | TAGE',
+   'en': 'Tagging Gun Guide: Pin Sizes, Gauges & 5 Fabrics to Avoid',
+   'fr': "Pistolet à étiquettes : longueurs, calibres et tissus à éviter",
+   'es': 'Pistola etiquetadora: longitudes, calibres y tejidos a evitar',
+   'ja': 'タグガン選び方：ピンの長さ・太さと使えない生地',
+   'ko': '태깅 건 구매 가이드: 핀 길이·굵기와 피해야 할 원단',
+  },
+  'desc': {
+   'zh': '吊牌槍與膠針怎麼選：針長、針徑與針型對應哪類吊牌，哪五類面料不能打孔，斷針登記與檢針記錄怎麼做，附按千支計的採購成本與上線前檢查清單，一次講清。',
+   'en': 'Pin lengths, needle gauges and pin types by hang tag, five fabrics that must never be pierced, needle-break logs and inspection records, plus cost per 1,000 pins.',
+   'fr': "Longueurs, calibres et types d'attaches selon le hangtag, cinq tissus à ne jamais percer, registre des aiguilles cassées et coût pour 1 000 attaches.",
+   'es': 'Longitudes, calibres y tipos de grapa según la etiqueta, cinco tejidos que no deben perforarse, registro de agujas rotas y coste por 1.000 grapas.',
+   'ja': 'タグ別のピン長・針径・形状、穴を開けてはいけない五つの生地、折れ針の記録と検針、1,000本あたりのコストまで実務目線で整理します。',
+   'ko': '행택별 핀 길이·바늘 굵기·형태, 구멍을 내면 안 되는 다섯 가지 원단, 파손 핀 기록과 검침, 1,000개당 비용까지 실무 기준으로 정리했습니다.',
+  },
+ },
+ 'blog/garment-label-sewing-defect-troubleshooting.html': {
+  'title': {
+   'zh': '標籤車縫缺陷：起皺、歪斜、起拱 6 種對策 | TAGE',
+   'en': 'Label Sewing Defects: 6 Fixes for Wrinkling, Skew & Curl',
+   'fr': "Défauts de couture : 6 solutions aux plis, décalages et gondolements",
+   'es': 'Defectos de costura: 6 soluciones a arrugas, desvíos y abombamientos',
+   'ja': 'ラベル縫製不良：しわ・傾き・反りの6つの処方',
+   'ko': '라벨 봉제 불량: 주름·기울어짐·뜸 6가지 해결법',
+  },
+  'desc': {
+   'zh': '標籤起皺、歪斜、洗後起拱，多是標籤規格與車縫工藝沒對上。一張表列六種高頻缺陷的成因與對策，講清縮水率匹配、折法與縫份、驗收標準與技術包怎麼寫。',
+   'en': 'Wrinkled, skewed or curled labels are usually a spec-versus-sewing mismatch. One table covers six common defects, shrink matching, fold allowances and acceptance limits.',
+   'fr': "Des étiquettes plissées, décalées ou gondolées sont souvent un décalage entre spécification et couture. Tableau des 6 défauts, retrait et critères de réception.",
+   'es': 'Etiquetas arrugadas, torcidas o abombadas suelen ser un desajuste entre especificación y costura. Tabla de 6 defectos, encogimiento y criterios de recepción.',
+   'ja': 'しわ・傾き・洗濯後の反りは、仕様と縫製工程のミスマッチが原因のことが大半。6つの不良を一表にまとめ、収縮率、折り代、受入基準まで解説します。',
+   'ko': '주름·기울어짐·세탁 후 뜸은 대부분 사양과 봉제 공정의 불일치입니다. 여섯 가지 불량을 한 표로 정리하고 수축률, 접힘 시접, 합격 기준까지 설명합니다.',
+  },
+ },
+ 'blog/clothing-label-compliance-australia.html': {
+  'title': {
+   'zh': '澳新服裝標籤合規：AS/NZS 1957 與 ACCC 要求 | TAGE',
+   'en': 'Australia Clothing Labels: AS/NZS 1957 & ACCC Rules',
+   'fr': 'Étiquetage vêtement Australie : AS/NZS 1957 et règles ACCC',
+   'es': 'Etiquetado de ropa en Australia: AS/NZS 1957 y reglas ACCC',
+   'ja': '豪州の衣料ラベル：AS/NZS 1957 と ACCC の要件',
+   'ko': '호주 의류 라벨: AS/NZS 1957 과 ACCC 요건',
+  },
+  'desc': {
+   'zh': '出口澳新的服裝標籤要求與美歐不同：護理標籤屬強制信息標準，纖維成分參照 AS/NZS 2622，原產地聲明受《競爭與消費者法》約束，兒童睡衣另有阻燃警告要求。',
+   'en': "Australia and New Zealand label rules: mandatory care labelling, AS/NZS 1957 symbols, AS/NZS 2622 fibre content, origin claims and children's nightwear warnings.",
+   'fr': "Règles d'étiquetage en Australie et Nouvelle-Zélande : entretien obligatoire, symboles AS/NZS 1957, composition AS/NZS 2622, origine et vêtements de nuit enfants.",
+   'es': 'Reglas de etiquetado en Australia y Nueva Zelanda: cuidado obligatorio, símbolos AS/NZS 1957, composición AS/NZS 2622, origen y ropa de dormir infantil.',
+   'ja': '豪州・NZの衣料ラベル要件：取扱い表示の義務、AS/NZS 1957 の記号、AS/NZS 2622 の繊維組成、原産地表示、子供用ナイトウェアの警告表示を整理します。',
+   'ko': '호주·뉴질랜드 라벨 요건: 의무 세탁 표시, AS/NZS 1957 기호, AS/NZS 2622 섬유 조성, 원산지 표시, 아동 나이트웨어 경고 표시를 정리했습니다.',
+  },
+ },
+ 'blog/leather-patch-labels.html': {
+  'title': {
+   'zh': '皮牌是什麼？真皮、PU 與超纖皮標對比 | TAGE',
+   'en': 'Leather Patch Labels: Real vs PU Leather, MOQ & Cost',
+   'fr': 'Patches en cuir : véritable, PU et microfibre, MOQ et coût',
+   'es': 'Parches de cuero: genuino, PU y microfibra, MOQ y coste',
+   'ja': 'レザーパッチとは：本革・PU・マイクロファイバー比較',
+   'ko': '가죽 패치란: 천연가죽·PU·극세사 비교',
+  },
+  'desc': {
+   'zh': '皮牌是牛仔、皮衣與箱包常用的高端輔料。真皮、二層皮、PU 與超纖皮牌的材質差異、壓印燙金工藝、設計規格、起訂量與打樣驗收，一篇講清該怎麼選。',
+   'en': 'Leather patch labels for denim, jackets and bags: real versus split leather, PU and microfiber, embossing and foil stamping, design specs, MOQ and sample checks.',
+   'fr': "Patches en cuir pour denim, vestes et sacs : cuir pleine fleur ou croûte, PU et microfibre, gaufrage, dorure, spécifications, MOQ et contrôle des échantillons.",
+   'es': 'Parches de cuero para denim, chaquetas y bolsos: cuero flor o flor partida, PU y microfibra, grabado, estampado, especificaciones, MOQ y control de muestras.',
+   'ja': 'デニム・レザーウェア・バッグの高級副資材、レザーパッチ。本革と二層革、PU、マイクロファイバーの違い、型押し・箔押し、仕様、最小ロット、サンプル検収を解説します。',
+   'ko': '데님·가죽 재킷·가방에 쓰는 고급 부자재, 가죽 패치. 천연가죽과 이층 가죽, PU, 극세사의 차이, 각인·금박, 사양, 최소 주문량, 샘플 검수를 설명합니다.',
+  },
+ },
+ 'blog/underwear-label-guide.html': {
+  'title': {
+   'zh': '內衣標籤怎麼選：緞面織嘜 vs 無感印標 | TAGE',
+   'en': 'Underwear Labels: Satin Woven vs Tagless Print',
+   'fr': 'Étiquettes lingerie : satin tissé ou impression sans étiquette',
+   'es': 'Etiquetas de ropa interior: satén tejido o impresión sin etiqueta',
+   'ja': '下着ラベル：サテン織りと無感印字の選び方',
+   'ko': '속옷 라벨: 새틴 직조와 무감 인쇄 선택',
+  },
+  'desc': {
+   'zh': '洗水標扎人、主嘜發硬發癢是貼身衣物退貨主因。對比緞面織嘜、平紋織嘜與無感印標的舒適度與成本，講清洗護標註、特殊尺碼體系與皮膚接觸類安全要求。',
+   'en': 'Itchy care labels and stiff main labels drive returns in intimate apparel. Compare satin woven, plain woven and tagless prints, with care marking and skin-contact rules.',
+   'fr': "Des étiquettes qui grattent font retourner la lingerie. Comparaison satin tissé, tissé plat et impression sans étiquette, marquage d'entretien et contact cutané.",
+   'es': 'Las etiquetas que pican disparan las devoluciones en ropa interior. Comparamos satén tejido, tejido plano e impresión sin etiqueta, marcado y contacto con la piel.',
+   'ja': 'チクチクする洗濯表示や硬い主ラベルは下着の返品要因。サテン織り、平織り、無感印字を快適性とコストで比較し、ケア表示、特殊サイズ、皮膚接触の安全要件を解説します。',
+   'ko': '따가운 세탁 라벨과 뻣뻣한 메인 라벨은 속옷 반품의 주원인입니다. 새틴 직조, 평직, 무감 인쇄를 착용감과 비용으로 비교하고 케어 표기, 특수 사이즈, 피부 접촉 안전 요건을 정리했습니다.',
+  },
+ },
+}
+
+def cjk(s):
+    return len(re.findall(r'[\u3400-\u9fff\u3040-\u30ff\uac00-\ud7a3]', s))
+
+for f, d in NEW.items():
+    print('=' * 90)
+    print(f)
+    for lang, t in d['title'].items():
+        flag = 'OK'
+        if lang in ('en',):
+            flag = 'OK' if len(t) <= 60 else 'TOO LONG %d' % len(t)
+        if lang == 'zh':
+            flag = 'OK cjk=%d total=%d' % (cjk(t), len(t))
+        print('  T[%s] %3d  %s   %s' % (lang, len(t), flag, t))
+    for lang, s in d['desc'].items():
+        n = len(s)
+        flag = 'OK'
+        if lang == 'en' and not (150 <= n <= 160):
+            flag = 'EN LEN %d' % n
+        if lang == 'zh':
+            flag = 'zh cjk=%d total=%d' % (cjk(s), n)
+        print('  D[%s] %3d  %s' % (lang, n, flag))

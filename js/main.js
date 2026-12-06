@@ -190,8 +190,24 @@
       en: "✓ Copied & email draft opened. You can also send it via WhatsApp: chat with us →.",
       fr: "✓ Copié et brouillon d'e-mail ouvert. Vous pouvez aussi l'envoyer via WhatsApp : chat with us →.",
       es: "✓ Copiado y borrador de correo abierto. También puede enviarlo por WhatsApp: chat with us →."
+    },
+    sending: {
+      zh: "正在发送…", en: "Sending…", fr: "Envoi en cours…", es: "Enviando…"
+    },
+    ok: {
+      zh: "✓ 已收到您的詢盤，我們會在一個工作日內回覆。",
+      en: "✓ Inquiry received. We reply within one business day.",
+      fr: "✓ Demande reçue. Nous répondons sous un jour ouvré.",
+      es: "✓ Consulta recibida. Respondemos en un día hábil."
+    },
+    fail: {
+      zh: "發送失敗，已改為打開郵箱草稿。",
+      en: "Sending failed — an email draft has been opened instead.",
+      fr: "Échec de l'envoi — un brouillon d'e-mail a été ouvert.",
+      es: "No se pudo enviar — se ha abierto un borrador de correo."
     }
   };
+  function msg(key) { return (MSG[key] && (MSG[key][current] || MSG[key].en)) || ""; }
 
   var form = document.getElementById("inquiryForm");
   if (form) {
@@ -236,17 +252,69 @@
           document.body.removeChild(ta);
         }
       }
-      copyText(plain);
-
-      if (mail) {
-        window.location.href = "mailto:" + mail + "?subject=" + encodeURIComponent(MSG.subject[current]) + "&body=" + text;
-      }
 
       var note = document.getElementById("formNote");
-      if (note) {
-        note.style.color = "#2e7d4f";
-        note.textContent = MSG.note[current];
+
+      function fallbackToMail() {
+        copyText(plain);
+        if (mail) {
+          window.location.href = "mailto:" + mail + "?subject=" + encodeURIComponent(MSG.subject[current]) + "&body=" + text;
+        }
+        if (note) { note.style.color = "#c2410c"; note.textContent = msg("fail"); }
       }
+
+      /* 真正的后端提交：endpoint + access key 由 data 属性配置（web3forms / 任意接收 JSON 的服务） */
+      var endpoint = (form.getAttribute("data-endpoint") || "").trim();
+      var accessKey = (form.getAttribute("data-key") || "").trim();
+      var btn = form.querySelector("button[type=submit]");
+
+      if (!endpoint || !accessKey) {           /* 未配置后端时，保持旧行为 */
+        fallbackToMail();
+        return;
+      }
+
+      var payload = {
+        access_key: accessKey,
+        subject: msg("subject") + " · taigetag.com",
+        from_name: "taigetag.com",
+        replyto: data.email,
+        name: data.name,
+        company: data.company,
+        email: data.email,
+        phone: data.phone,
+        country: data.country,
+        product: data.product,
+        message: data.message,
+        page: location.href,
+        botcheck: ""
+      };
+      var honey = form.querySelector("[name=_honey]");
+      if (honey && honey.value) { return; }   /* 蜜罐字段被填 = 机器人，静默丢弃 */
+
+      if (note) { note.style.color = "#6b7280"; note.textContent = msg("sending"); }
+      if (btn) { btn.disabled = true; btn.style.opacity = ".7"; }
+
+      fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(payload)
+      })
+        .then(function (r) { return r.json().catch(function () { return { success: r.ok }; }); })
+        .then(function (res) {
+          if (res && (res.success === true || res.success === "true")) {
+            if (note) { note.style.color = "#2e7d4f"; note.textContent = msg("ok"); }
+            form.reset();
+            if (typeof window.gtag === "function") {
+              try { window.gtag("event", "generate_lead", { form: "contact" }); } catch (e) {}
+            }
+          } else {
+            fallbackToMail();
+          }
+        })
+        .catch(function () { fallbackToMail(); })
+        .then(function () {
+          if (btn) { btn.disabled = false; btn.style.opacity = ""; }
+        });
     });
   }
 
