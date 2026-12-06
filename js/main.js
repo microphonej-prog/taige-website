@@ -252,7 +252,6 @@
 
   /* ---------- 語言建議條（A+）：不強制跳轉，只提示 + 記住訪客選擇 ---------- */
   var HINT = {
-    zh: { text: "本站提供繁體中文版", btn: "看中文版" },
     en: { text: "This site is available in English", btn: "View in English" },
     ja: { text: "日本語版をご用意しています", btn: "日本語で見る" },
     ko: { text: "한국어 버전을 제공하고 있습니다", btn: "한국어로 보기" },
@@ -300,7 +299,8 @@
     /* 靜默期內關掉過 → 不再提示；超過 HINT_SNOOZE_DAYS 天則重新提示 */
     var offAt = hintOffAt(target);
     if (offAt && (Date.now() - offAt) < HINT_SNOOZE_DAYS * 86400000) return;
-    var t = HINT[target] || HINT.en;
+    var t = HINT[target];
+    if (!t) return;                       /* 該語言未配置提示（中文版提示已停用）→ 不顯示 */
     var bar = document.createElement("div");
     bar.className = "lang-hint";
     bar.setAttribute("role", "region");
