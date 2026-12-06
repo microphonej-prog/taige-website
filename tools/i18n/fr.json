@@ -1,0 +1,1278 @@
+{
+  "lang": "fr",
+  "label": "Français",
+  "pages": {
+    "hang-tags": {
+      "img": "custom-garment-hang-tags-silk-screen.webp",
+      "title": "Étiquettes volantes personnalisées — dorure et découpe | TAGE",
+      "desc": "Étiquettes volantes pour marques de mode: papier 250 à 400 g/m², dorure, gaufrage, découpe à la forme. Minimum 1 000 pièces, échantillon 7 à 10 jours ouvrés.",
+      "crumb": [
+        "Accueil",
+        "Produits",
+        "Étiquettes volantes"
+      ],
+      "h1": "Étiquettes volantes pour marques de mode",
+      "intro": "C'est le premier élément que le client prend en main. Une fois le papier et les finitions fixés, le prix unitaire et le rendu ne bougent plus.",
+      "cta": "Demander un devis étiquette volante",
+      "cta2": "Voir spécifications et conditions",
+      "types": {
+        "kicker": "Ce que nous fabriquons",
+        "h2": "Six types d'étiquettes volantes, un seul fournisseur",
+        "lead": "La plupart des marques en commandent deux ou trois ensemble. Elles partagent le papier, les plaques et une seule expédition: une commande mixte coûte moins cher que trois commandes séparées.",
+        "items": [
+          [
+            "Impression standard",
+            "Papier couché ou carte 250 à 400 g/m², CMJN ou Pantone, recto ou recto-verso, complexage mat ou brillant"
+          ],
+          [
+            "Finitions haut de gamme",
+            "Dorure à chaud, gaufrage à l'aveugle ou en creux, vernis sélectif, blanc sérigraphié sur papier noir, peinture des tranches"
+          ],
+          [
+            "Découpe à la forme",
+            "Angles arrondis, forme étiquette, contour libre. La forme de découpe et les lignes de pliage sont tracées d'après votre fichier et validées avant la découpe"
+          ],
+          [
+            "Papiers écologiques et spéciaux",
+            "Carton FSC, carton recyclé, kraft, bagasse, papier coton à bords frangés, vélin et papiers translucides"
+          ],
+          [
+            "Plastique et étiquettes rigides",
+            "Cartes PVC/PP de 0,3 à 1,0 mm, acrylique, étiquettes réutilisables avec épingle ou passant"
+          ],
+          [
+            "Données variables",
+            "QR codes, inlays NFC ou RFID, numéros de série imprimés en un seul passage: le code et le numéro lisible restent toujours concordants"
+          ]
+        ]
+      },
+      "matrix": {
+        "kicker": "Papier et finitions",
+        "h2": "La matière décide de la façon dont l'étiquette vieillit",
+        "lead": "Une étiquette qui blanchit dans la cabine d'essayage ou qui gondole à l'humidité fait paraître le vêtement bon marché, même quand il ne l'est pas. Papier et finition se choisissent pour le point de vente, pas seulement pour le bon à tirer.",
+        "headers": [
+          "Élément",
+          "Options disponibles",
+          "Notes de production"
+        ],
+        "rows": [
+          [
+            "Papier",
+            "Papier couché, carte, kraft, carton recyclé, bagasse, papier coton, vélin",
+            "Le couché tient le texte fin; le kraft et le coton décalent les Pantone"
+          ],
+          [
+            "Grammage",
+            "250 à 400 g/m² en standard; 300 à 600 g/m² pour les papiers coton",
+            "Sous 250 g/m², l'étiquette se courbe au niveau du trou; au-delà de 400 g/m², le pli casse"
+          ],
+          [
+            "Impression",
+            "Offset, numérique, sérigraphie, héliogravure pour les gros tirages",
+            "Numérique pour les petites séries et les données variables, offset au-delà d'environ 5 000 pièces"
+          ],
+          [
+            "Finitions",
+            "Dorure à chaud, gaufrage à l'aveugle ou en creux, vernis sélectif, complexage mat ou brillant, peinture des tranches",
+            "Une dorure posée sur un complexage exige une zone d'accroche: à prévoir dès le fichier"
+          ],
+          [
+            "Attache",
+            "Ficelle, élastique, épingle à tête, attache plastique, épingle de sûreté, perçage",
+            "La position du trou pèse plus que le format sur l'équilibre de l'étiquette"
+          ]
+        ],
+        "note": "※ La disponibilité des papiers varie selon le volume et la saison. Nous confirmons le lot de papier avant le devis, pour que l'échantillon et la série soient tirés sur la même référence."
+      },
+      "specs": {
+        "kicker": "Spécifications et conditions",
+        "h2": "Spécifications et conditions de commande",
+        "headers": [
+          "Poste",
+          "Plage standard"
+        ],
+        "rows": [
+          [
+            "Format",
+            "40 × 60 mm à 120 × 200 mm (formats et formes libres)"
+          ],
+          [
+            "Épaisseur",
+            "Papier 250 à 400 g/m² / PVC 0,3 à 1,0 mm"
+          ],
+          [
+            "Couleurs",
+            "CMJN, Pantone en couleur d'accompagnement, ou les deux — ΔE ≤2 sur l'échantillon validé"
+          ],
+          [
+            "Fichiers",
+            "Vectoriel AI / EPS / PDF, fond perdu 3 mm, polices vectorisées, calque Pantone séparé"
+          ],
+          [
+            "Conditionnement",
+            "Carton en vrac, ou paquets comptés par format et par magasin"
+          ],
+          [
+            "Quantité minimum",
+            "1 000 pièces par modèle — montant minimum de commande USD 100"
+          ]
+        ],
+        "note": "※ Quantité minimum, montant minimum, délais et frais d'échantillon sont des valeurs indicatives. Le prix ferme dépend des données produit transmises; conditions finales selon devis officiel."
+      },
+      "process": {
+        "kicker": "Déroulé d'une commande",
+        "h2": "Du fichier au carton, en six étapes",
+        "steps": [
+          [
+            "1. Devis",
+            "Format, papier, quantité et finitions suffisent. Vous recevez un prix ligne par ligne, frais de calage indiqués séparément"
+          ],
+          [
+            "2. Contrôle prépresse",
+            "Nous vérifions le fond perdu, la résolution, la séparation des Pantone et la position du trou, puis renvoyons le fichier annoté avant toute fabrication de plaque"
+          ],
+          [
+            "3. Échantillon",
+            "Échantillon physique sur le papier réel, 7 à 10 jours ouvrés. La couleur se valide sur cet échantillon, pas sur un écran"
+          ],
+          [
+            "4. Validation",
+            "Vous signez l'échantillon ou envoyez vos corrections par écrit. L'échantillon signé devient la référence de toute la série"
+          ],
+          [
+            "5. Série",
+            "15 à 25 jours ouvrés après validation. La première feuille de presse est comparée à l'échantillon signé au démarrage"
+          ],
+          [
+            "6. Contrôle et expédition",
+            "Contrôle avant expédition selon AQL 2.5, avec enregistrement écrit, photos des cartons et documents de transport"
+          ]
+        ]
+      },
+      "faq_head": {
+        "kicker": "Avant de commander",
+        "h2": "Les questions que posent réellement les acheteurs"
+      },
+      "faq": [
+        [
+          "Qu'est-ce qui détermine le prix d'une étiquette volante ?",
+          "Quatre facteurs, dans cet ordre: la quantité, le papier, le nombre de passages sur presse et les finitions. Ajouter un Pantone et une dorure coûte généralement plus que de passer de 300 à 350 g/m². Un verso limité à une taille ou à un code-barres reste peu coûteux: il part dans le même passage que le recto."
+        ],
+        [
+          "Comment maîtriser le coût sans faire bas de gamme ?",
+          "Un seul papier pour toutes vos étiquettes, recto et verso en un passage, et du gaufrage à l'aveugle plutôt que de la dorure là où le budget est serré: le gaufrage ne demande ni film ni primaire, et sur un papier texturé le rendu reste haut de gamme."
+        ],
+        [
+          "Pouvez-vous imprimer des données variables, QR codes ou numéros de série ?",
+          "Oui. En numérique, les données variables partent en un seul passage: le QR code et le numéro imprimé viennent du même enregistrement et ne peuvent pas diverger. Nous scannons la première et la dernière pièce de la série avant emballage."
+        ],
+        [
+          "Et pour un programme de conformité retail aux États-Unis ou dans l'UE ?",
+          "La responsabilité légale des mentions d'entretien et de composition vous revient; nous imprimons ce que vous validez et conservons le fichier approuvé. Si un distributeur exige une mention de contenu recyclé ou FSC sur l'étiquette, dites-le avant la commande: le certificat que nous détenons doit correspondre à la mention imprimée."
+        ],
+        [
+          "Expédiez-vous hors d'Asie ?",
+          "Oui: aérien et maritime vers les États-Unis, l'UE, le Royaume-Uni, le Japon, la Corée et l'Australie, chiffrés selon votre adresse de livraison et l'Incoterm. Le coursier est la norme pour les échantillons; la série part en aérien ou en maritime selon l'échéance."
+        ]
+      ],
+      "faq_more": [
+        [
+          "Peut-on commander plusieurs marques ou plusieurs formats en une fois ?",
+          "Oui. Les lignes de devis sont séparées, mais la quantité minimum de 1 000 pièces se compte par modèle, pas par commande. Papier et plaques partagés suppriment les frais de calage en double."
+        ],
+        [
+          "Quel fichier faut-il fournir ?",
+          "Un vectoriel au format fini (AI, EPS ou PDF), fond perdu de 3 mm sur les quatre côtés, CMJN ou nom des Pantone, polices vectorisées, et dorure, gaufrage et blanc sur des calques séparés."
+        ],
+        [
+          "Gérez-vous le FSC et les papiers recyclés ?",
+          "Oui: carton FSC, carton recyclé, bagasse et papier coton. Nous vérifions avant la commande que le certificat disponible correspond à la mention que vous souhaitez imprimer, et revenons vers vous si ce n'est pas le cas."
+        ]
+      ],
+      "related": {
+        "kicker": "Pour aller plus loin",
+        "h2": "Guides techniques à lire avant de commander",
+        "items": [
+          [
+            "blog/hangtag-string-attachment.html",
+            "Ficelles et attaches: quelle solution pour quel usage"
+          ],
+          [
+            "blog/how-to-choose-hangtags.html",
+            "Choisir une étiquette volante: papier, format, finitions"
+          ],
+          [
+            "blog/acrylic-hang-tag-guide.html",
+            "Étiquettes acrylique: épaisseur et blanc d'impression"
+          ],
+          [
+            "blog/cotton-paper-hang-tags-guide.html",
+            "Papier coton: bords frangés, gaufrage et tenue de la dorure"
+          ],
+          [
+            "blog/fsc-certified-hang-tags.html",
+            "Étiquettes FSC: ce que la mention exige réellement"
+          ],
+          [
+            "blog/hang-tag-foil-stamping-guide.html",
+            "Dorure à chaud: choisir le papier et le primaire"
+          ]
+        ]
+      },
+      "cta_block": {
+        "h2": "Votre cahier des charges est prêt ? Nous chiffrons ligne par ligne",
+        "p": "Format, papier, quantité et finitions suffisent pour démarrer. Les frais d'échantillon sont déduits de la commande."
+      }
+    },
+    "woven-labels": {
+      "img": "custom-woven-main-labels-satin-finish.webp",
+      "title": "Labels tissés personnalisés — damassé et satin | TAGE",
+      "desc": "Labels tissés pour marques de mode: damassé, satin, taffetas, jusqu'à 12 couleurs, pli central. Minimum 1 000 pièces, échantillon 7 à 10 jours ouvrés, AQL 2.5.",
+      "crumb": [
+        "Accueil",
+        "Produits",
+        "Labels tissés"
+      ],
+      "h1": "Labels tissés pour marques de vêtement",
+      "intro": "Tissé, pas imprimé. La marque est constituée de fils: elle ne s'efface pas au lavage.",
+      "cta": "Demander un devis label tissé",
+      "cta2": "Voir spécifications et conditions",
+      "types": {
+        "kicker": "Ce que nous tissons",
+        "h2": "Cinq types de labels, un seul montage de métier",
+        "lead": "Ce qui distingue un label haut de gamme d'un label imprimé, c'est presque toujours l'armure, pas le fichier du logo.",
+        "items": [
+          [
+            "Damassé (métier à plat)",
+            "Texte et logo tissés en fils, surface mate, meilleure lisibilité en petit corps: le label de col standard"
+          ],
+          [
+            "Satin",
+            "Fond brillant en relief et main plus douce, pour un label de col qui porte la matière de la marque plutôt que de l'information"
+          ],
+          [
+            "Taffetas et dobby",
+            "Armure fine et légère pour coutures latérales, tailles et compositions, là où l'épaisseur dans la couture compte"
+          ],
+          [
+            "Double couche et labels pliés",
+            "Pli central, pli d'extrémité, pli d'onglet ou pli livre: le label reste à plat après couture au lieu de se redresser"
+          ],
+          [
+            "Sécurité",
+            "Fil de sécurité caché, armure anticontrefaçon ou inlay RFID pour les marques exposées aux importations parallèles"
+          ]
+        ]
+      },
+      "matrix": {
+        "kicker": "Trois choix qui changent le résultat",
+        "h2": "Armure, bord et pli",
+        "lead": "Armure, bord et pli décident du comportement du label au porter. Ils se fixent avant le fichier: les reprendre ensuite impose un nouveau montage de métier.",
+        "headers": [
+          "Choix",
+          "Options",
+          "Effet au porter"
+        ],
+        "rows": [
+          [
+            "Armure",
+            "Damassé, satin, taffetas, dobby, double couche",
+            "Le damassé reste mat et tient le texte fin; le satin, plus brillant et plus doux, ferme les détails sous 1,5 mm"
+          ],
+          [
+            "Bord",
+            "Coupe à chaud, coupe ultrasons, bord tissé, bord plié et point d'arrêt",
+            "La coupe à chaud scelle le bord et arrête l'effilochage; l'ultrasons est plus plat sur la peau; le bord plié résiste à l'arrachement"
+          ],
+          [
+            "Pli",
+            "Coupe droite, pli central, pli d'extrémité, pli d'onglet, pli livre",
+            "Détermine si le label cousu reste à plat ou se redresse dans la couture du col"
+          ],
+          [
+            "Couleurs",
+            "Jusqu'à 12 couleurs, fils teints en fil",
+            "Chaque couleur est un fil de chaîne ou de trame: en ajouter change le montage du métier, pas seulement le fichier"
+          ]
+        ],
+        "note": "※ La couleur est ajustée sur le métier avec des lots de fils: la teinte peut varier légèrement d'une réédition à l'autre. Conservez l'échantillon validé si la continuité de couleur entre saisons est critique."
+      },
+      "specs": {
+        "kicker": "Spécifications et conditions",
+        "h2": "Spécifications et conditions de commande",
+        "headers": [
+          "Poste",
+          "Plage standard"
+        ],
+        "rows": [
+          [
+            "Largeur",
+            "10 à 100 mm"
+          ],
+          [
+            "Longueur",
+            "20 à 120 mm avant pliage"
+          ],
+          [
+            "Couleurs",
+            "Jusqu'à 12 couleurs de tissage, teintes ajustées sur fil — ΔE ≤2 sur l'échantillon validé"
+          ],
+          [
+            "Hauteur de texte",
+            "Environ 2 mm en damassé / 2,5 mm en satin (limite d'armure)"
+          ],
+          [
+            "Fichiers",
+            "Vectoriel AI / EPS / PDF, un calque par couleur, polices vectorisées"
+          ],
+          [
+            "Quantité minimum",
+            "1 000 pièces par modèle — montant minimum de commande USD 100"
+          ]
+        ],
+        "note": "※ Quantité minimum, montant minimum, délais et frais d'échantillon sont des valeurs indicatives. Le prix ferme dépend des données produit transmises; conditions finales selon devis officiel."
+      },
+      "process": {
+        "kicker": "Déroulé d'une commande",
+        "h2": "Du fichier au métier",
+        "steps": [
+          [
+            "1. Analyse du fichier",
+            "Nous vérifions la largeur de trait par rapport à l'armure, convertissons le logo en calques de tissage et signalons ce qui va se boucher"
+          ],
+          [
+            "2. Échantillon tissé",
+            "Échantillon tissé sur le fil réel, 7 à 10 jours ouvrés. C'est là que la couleur et la lisibilité se décident"
+          ],
+          [
+            "3. Validation",
+            "Vous signez l'échantillon ou envoyez vos corrections écrites; l'échantillon signé sert de référence pour le lot"
+          ],
+          [
+            "4. Tissage et finition",
+            "15 à 25 jours ouvrés, puis coupe, pliage et point d'arrêt selon le pli validé"
+          ],
+          [
+            "5. Contrôle et emballage",
+            "Contrôle avant expédition selon AQL 2.5, quantités par taille rapprochées du bon de commande, puis photos des cartons"
+          ]
+        ]
+      },
+      "faq_head": {
+        "kicker": "Avant de commander",
+        "h2": "Les questions que posent réellement les acheteurs"
+      },
+      "faq": [
+        [
+          "Pourquoi un label tissé coûte-t-il plus cher qu'un label imprimé ?",
+          "Parce qu'il est fabriqué deux fois: un montage de métier sur la chaîne, puis la série. Ce montage est un coût fixe, d'où la baisse forte du prix unitaire entre 1 000 et 10 000 pièces et le mauvais prix d'une commande de 500 pièces. Un label imprimé n'a pas de montage, mais il s'use au pli."
+        ],
+        [
+          "Peut-on réunir label de marque et étiquette d'entretien sur une seule pièce ?",
+          "Oui: un label plié peut porter la marque en face et la composition avec les symboles à l'intérieur du pli. Cela économise une couture et un point d'attache. En contrepartie, un changement de composition ou une nouvelle exigence de marché impose de retisser tout le label, pas de réimprimer une partie."
+        ],
+        [
+          "Que devient mon label dans un lavage industriel à 60 °C ?",
+          "Fil, teinture et finition des bords comptent autant les uns que les autres. Sur un taffetas souple, une coupe à chaud peut s'effilocher après des cycles répétés à haute température, et certains rouges et bleus marins migrent sur les fonds clairs. Indiquez-nous le programme de lavage et le marché avant la commande: l'échantillon est validé pour ce programme, pas pour une promesse générique."
+        ],
+        [
+          "Fabriquez-vous aussi les étiquettes de taille et de composition ?",
+          "Oui. Tailles, origine et composition se font généralement en taffetas ou dobby et partent dans la même commande que le label principal, ce qui garde les teintes de fils cohérentes sur l'ensemble."
+        ],
+        [
+          "Comment envoyer un fichier de label tissé ?",
+          "Uniquement du vectoriel — AI, EPS ou PDF, polices vectorisées, un calque par couleur. Une image pixel peut être interprétée, mais l'atelier de tissage la redessine, et c'est ce redessin qui sera validé sur l'échantillon. Envoyer du vectoriel évite de payer deux fois le même travail."
+        ]
+      ],
+      "faq_more": [
+        [
+          "Quelle est la hauteur de texte minimale ?",
+          "Environ 2 mm en damassé et 2,5 mm en satin. La limite vient de la résolution du tissage, pas du fichier: nous vérifions la largeur de trait à la validation."
+        ],
+        [
+          "Coupe à chaud ou ultrasons: quelle différence ?",
+          "La coupe à chaud fond le bord et arrête l'effilochage: c'est le standard du label. L'ultrasons donne un bord plus fin et plus lisse, plus agréable sur la peau, pour un coût légèrement supérieur."
+        ],
+        [
+          "Satin ou damassé pour un col ?",
+          "Le damassé privilégie la lisibilité et un rendu mat; le satin privilégie le brillant et la main. Sur une pièce fluide, le satin se remarque davantage; sur du denim ou du jersey épais, le damassé tient mieux dans le temps."
+        ]
+      ],
+      "related": {
+        "kicker": "Pour aller plus loin",
+        "h2": "Guides techniques à lire avant de commander",
+        "items": [
+          [
+            "blog/woven-label-artwork-guide.html",
+            "Fichier de label tissé: largeur de trait et calques"
+          ],
+          [
+            "blog/woven-label-color-matching.html",
+            "Lots de fils et ajustement de teinte sur le métier"
+          ],
+          [
+            "blog/woven-label-colorfastness-guide.html",
+            "Solidité des couleurs au lavage"
+          ],
+          [
+            "blog/woven-label-care-label-combo.html",
+            "Réunir marque et entretien sur un seul label"
+          ],
+          [
+            "blog/self-adhesive-woven-labels.html",
+            "Labels tissés auto-adhésifs"
+          ],
+          [
+            "blog/woven-label-cutting-methods.html",
+            "Coupe à chaud, ultrasons ou bord tissé"
+          ]
+        ]
+      },
+      "cta_block": {
+        "h2": "Votre cahier des charges est prêt ? Nous chiffrons ligne par ligne",
+        "p": "Largeur, armure, pli, nombre de couleurs et quantité suffisent pour démarrer. Les frais d'échantillon sont déduits de la commande."
+      }
+    },
+    "care-labels": {
+      "img": "custom-care-labels-wash-symbols-russian.webp",
+      "title": "Étiquettes d'entretien et de composition | TAGE",
+      "desc": "Étiquettes d'entretien et de composition: taffetas nylon, polyester enduit, ruban tissé. Jusqu'à 6 langues, 30 à 60 lavages, minimum 1 000 pièces.",
+      "crumb": [
+        "Accueil",
+        "Produits",
+        "Étiquettes d'entretien"
+      ],
+      "h1": "Étiquettes d'entretien et de composition",
+      "intro": "Les mentions légales, imprimées petit et une seule fois: jusqu'à six langues sur un seul ruban, lisibles après 30 à 60 lavages.",
+      "cta": "Demander un devis étiquette d'entretien",
+      "cta2": "Voir spécifications et conditions",
+      "types": {
+        "kicker": "Deux natures de contenu",
+        "h2": "Ce que la loi exige et ce que la marque ajoute",
+        "lead": "Une étiquette d'entretien est lue deux fois: par le service conformité ou la douane, puis par le client qui se demande s'il peut laver la pièce en machine. Les deux lectures doivent tenir avec un corps de 1 mm.",
+        "items": [
+          [
+            "Mentions légales",
+            "Composition des fibres avec tolérances, instructions d'entretien, pays d'origine et jeu de langues exigé par le marché. Les textes sont validés par votre service conformité; nous imprimons et archivons le fichier approuvé"
+          ],
+          [
+            "Mentions de marque",
+            "Nom de marque, taille, référence, courte description de la matière. Facultatif, mais c'est ce qui empêche l'étiquette de ressembler à une vignette réglementaire"
+          ],
+          [
+            "Symboles",
+            "Les symboles d'entretien ISO 3758 sont reconnus sur la plupart des marchés et libèrent la place qu'occuperaient plusieurs langues"
+          ],
+          [
+            "Traçabilité",
+            "QR code ou numéro de série si vous exploitez un passeport numérique produit ou un programme de revente: il part sur le même ruban, dans le même passage"
+          ],
+          [
+            "Étiquettes livret",
+            "Pour les marchés qui exigent beaucoup de texte: plusieurs volets cousus, composition sur l'un, langues supplémentaires sur les autres"
+          ]
+        ]
+      },
+      "matrix": {
+        "kicker": "Choix de la matière",
+        "h2": "Le support décide de la durée de vie",
+        "lead": "Une étiquette d'entretien ne lâche pas en entrepôt, elle lâche au lavage. Support, encre et finition des bords se choisissent selon le programme de lavage, pas selon le prix au mètre.",
+        "headers": [
+          "Support",
+          "Pour quoi",
+          "Points de vigilance"
+        ],
+        "rows": [
+          [
+            "Ruban taffetas nylon",
+            "Étiquettes d'entretien courantes aspect tissé, multilingue, coût faible",
+            "Un bord mal coupé s'effiloche; la coupe à chaud ou au couteau chaud est la norme"
+          ],
+          [
+            "Ruban polyester enduit",
+            "Contraste élevé, texte fin, lavage industriel",
+            "Le couchage raidit la main: visible sur les mailles légères"
+          ],
+          [
+            "Papier ou film imprimé",
+            "Produit à durée de vie courte, cartes d'entretien suspendues, pièces étiquette et entretien combinées",
+            "Pas de tenue au lavage: à réserver aux cas où l'information ne doit pas rester sur le vêtement"
+          ],
+          [
+            "Ruban tissé",
+            "Rendu haut de gamme dans la couture intérieure, aucune usure d'impression",
+            "Texte limité à environ 2 mm; les blocs multilingues longs ne sont pas réalisables"
+          ]
+        ],
+        "note": "※ La tenue au lavage dépend du support, de l'encre et du programme de lavage ensemble. Nous validons l'échantillon pour le programme que vous indiquez et inscrivons ce programme au dossier de commande."
+      },
+      "specs": {
+        "kicker": "Spécifications et conditions",
+        "h2": "Spécifications et conditions de commande",
+        "headers": [
+          "Poste",
+          "Plage standard"
+        ],
+        "rows": [
+          [
+            "Largeur",
+            "15 à 60 mm"
+          ],
+          [
+            "Longueur",
+            "30 à 150 mm avant pliage"
+          ],
+          [
+            "Pli",
+            "Coupe droite, pli en boucle, pli d'extrémité, pli d'onglet, pli livre"
+          ],
+          [
+            "Impression",
+            "Sérigraphie rotative, transfert thermique, ruban résine"
+          ],
+          [
+            "Tenue au lavage",
+            "30 à 60 lavages domestiques selon le procédé"
+          ],
+          [
+            "Quantité minimum",
+            "1 000 pièces par modèle — montant minimum de commande USD 100"
+          ]
+        ],
+        "note": "※ Quantité minimum, montant minimum, délais et frais d'échantillon sont des valeurs indicatives. Le prix ferme dépend des données produit transmises; conditions finales selon devis officiel."
+      },
+      "process": {
+        "kicker": "Déroulé d'une commande",
+        "h2": "Le texte d'abord, le ruban ensuite",
+        "steps": [
+          [
+            "1. Gel du texte",
+            "Vous envoyez les textes de composition et d'entretien validés par marché. Rien ne part en fabrication avant que ce texte soit définitif: une modification après gravure impose une réimpression"
+          ],
+          [
+            "2. Contrôle de mise en page",
+            "Nous composons le texte au plus petit corps lisible sur le support retenu et renvoyons un PDF, en signalant tout ce qui passe sous 1 mm"
+          ],
+          [
+            "3. Échantillon",
+            "7 à 10 jours ouvrés sur le ruban réel, avec test de lavage sur demande: la tenue se constate, elle ne se suppose pas"
+          ],
+          [
+            "4. Série",
+            "15 à 25 jours ouvrés après validation, avec contrôle des textes et des positions de symboles en cours de tirage"
+          ],
+          [
+            "5. Contrôle et emballage",
+            "Contrôle avant expédition selon AQL 2.5: texte, alignement des symboles, position du pli et quantités par taille"
+          ]
+        ]
+      },
+      "faq_head": {
+        "kicker": "Avant de commander",
+        "h2": "Les questions que posent réellement les acheteurs"
+      },
+      "faq": [
+        [
+          "Une seule étiquette peut-elle couvrir les États-Unis, l'UE et le Japon ?",
+          "En partie. Les symboles voyagent bien, les textes non. Un seul ruban peut porter les symboles ISO et le jeu de langues exigé par vos distributeurs, mais les dénominations de fibres et les mentions obligatoires diffèrent encore selon le marché. La plupart des marques que nous imprimons font deux variantes — une pour les États-Unis, une pour l'UE — et la différence porte sur le texte, pas sur la matière."
+        ],
+        [
+          "Pourquoi mon étiquette d'entretien est-elle floue après lavage ?",
+          "Le plus souvent, l'encre reste posée sur un support enduit sans y être polymérisée, ou la coupe au couteau chaud a refondu le bord sur la ligne d'impression. Dans les deux cas, le défaut se voit sur l'échantillon s'il est lavé. Tester le lavage avant validation fait apparaître le problème avant la série, pas après."
+        ],
+        [
+          "Comment éviter que l'étiquette gratte à la nuque ?",
+          "Un support plus souple, un bord scellé aux ultrasons ou au couteau chaud plutôt qu'une coupe nette, et un pli qui écarte la marge de couture de la peau. Sur le vêtement enfant, c'est plus important que la qualité d'impression: une étiquette qui gratte, c'est un retour produit."
+        ],
+        [
+          "Une étiquette plus longue coûte-t-elle plus cher ?",
+          "Oui, à peu près proportionnellement à la longueur, car le ruban s'achète au mètre. Six langues sur 150 mm peuvent coûter plus cher que le même contenu sur deux étiquettes de 60 mm en deux langues: le jeu de langues mérite d'être arbitré avant la commande."
+        ],
+        [
+          "Peut-on imprimer l'entretien sur l'étiquette volante ?",
+          "Pour les marchés où l'information doit rester sur le vêtement, l'étiquette volante ne suffit pas: elle se détache. Là où l'exigence est couverte sur le vêtement, l'étiquette volante peut porter la version commerciale du même contenu, ce qui allège le jeu de langues sur le ruban."
+        ]
+      ],
+      "faq_more": [
+        [
+          "Couture ou transfert thermique ?",
+          "Les mentions légales se cousent: c'est la solution qui tient au lavage industriel. Sur les pièces techniques où l'on ne veut rien sentir sur la peau, le transfert thermique s'utilise, éventuellement avec un court ruban cousu en complément."
+        ],
+        [
+          "Que faire si le texte devient trop petit en multilingue ?",
+          "Uniformiser les symboles et ne garder que les langues réellement exigées. Si l'on passe encore sous 1 mm, nous proposons d'augmenter le nombre de plis pour répartir le contenu sur plusieurs faces."
+        ],
+        [
+          "Quels fichiers faut-il fournir ?",
+          "Les textes définitifs par langue, et le vectoriel si un logo est utilisé. Nous ne traduisons pas les mentions: fournissez un texte validé par votre service conformité."
+        ]
+      ],
+      "related": {
+        "kicker": "Pour aller plus loin",
+        "h2": "Guides techniques à lire avant de commander",
+        "items": [
+          [
+            "blog/care-label-printing-requirements.html",
+            "Exigences d'impression et corps de texte"
+          ],
+          [
+            "blog/care-label-materials.html",
+            "Comparatif des supports d'étiquette d'entretien"
+          ],
+          [
+            "blog/care-label-fold-types.html",
+            "Pli et tenue dans la couture"
+          ],
+          [
+            "blog/care-label-multilingual-guide.html",
+            "Multilingue sans réduire le corps de texte"
+          ],
+          [
+            "blog/care-label-wash-durability.html",
+            "Tenue au lavage: ce qui la détermine"
+          ],
+          [
+            "blog/care-label-attachment-guide.html",
+            "Couture ou transfert thermique"
+          ]
+        ]
+      },
+      "cta_block": {
+        "h2": "Vos textes sont arrêtés ? Nous chiffrons ligne par ligne",
+        "p": "Largeur, ruban, jeu de langues et quantité suffisent pour démarrer. Les frais d'échantillon sont déduits de la commande."
+      }
+    },
+    "apparel-packaging-bags": {
+      "img": "packaging.jpg",
+      "title": "Sacs d'emballage pour vêtements — sac poly | TAGE",
+      "desc": "Sacs poly et sacs d'emballage pour l'habillement: PE, CPE, OPP, 0,02 à 0,15 mm, 1 à 8 couleurs, mentions d'étouffement et marquage EPR. Minimum 1 000 pièces.",
+      "crumb": [
+        "Accueil",
+        "Produits",
+        "Sacs d'emballage"
+      ],
+      "h1": "Sacs d'emballage pour l'habillement",
+      "intro": "Le sac qui sort de l'atelier, celui qui traverse le transport et celui qui pend en magasin sont trois produits différents. La plupart des marques ont besoin des trois, chiffrés en une seule commande.",
+      "cta": "Demander un devis sac d'emballage",
+      "cta2": "Voir spécifications et conditions",
+      "types": {
+        "kicker": "Ce que nous fabriquons",
+        "h2": "Trois moments de la vie d'un vêtement, trois sacs",
+        "lead": "Une fois l'usage du sac défini, l'épaisseur et l'impression se déduisent presque d'elles-mêmes.",
+        "items": [
+          [
+            "Production et transport",
+            "PE ou CPE, uni ou une couleur, auto-adhésif ou soudure latérale, avec perforations là où le sac doit respirer"
+          ],
+          [
+            "E-commerce",
+            "Film plus épais, soudure solide, option opaque, marque et consignes de retour imprimées en face"
+          ],
+          [
+            "Sac prêt magasin",
+            "OPP ou CPP sous 0,03 mm pour un rendu net et transparent, avec trou de suspension, en-tête ou euro-slot pour poser le sac sur un présentoir"
+          ],
+          [
+            "Films écologiques",
+            "PE à contenu recyclé, complexes monomatériau PE/PE, options biodégradables. La mention imprimée est alignée sur le certificat que nous pouvons réellement fournir"
+          ],
+          [
+            "Formats spéciaux",
+            "Fermeture zip, curseur, sous-vide, antistatique et sacs de protection pour articles teints en pièce"
+          ]
+        ]
+      },
+      "matrix": {
+        "kicker": "L'épaisseur décide de tout",
+        "h2": "Choisir selon le poids emballé, pas selon l'habitude",
+        "lead": "La plupart des réclamations portent sur l'épaisseur: trop fine, la soudure cède pendant le transport; trop épaisse, le sac coûte plus cher que l'étiquette du vêtement.",
+        "headers": [
+          "Contenu emballé",
+          "Film courant",
+          "Raison"
+        ],
+        "rows": [
+          [
+            "Mailles légères, sous-vêtements, accessoires",
+            "PE / CPE 0,02 à 0,03 mm",
+            "Manipulé une fois, plié à plat: un film plus épais est un coût perdu"
+          ],
+          [
+            "Chemises pliées, pièce unique e-commerce",
+            "PE 0,04 à 0,05 mm",
+            "Résiste aux trieuses et aux manipulations répétées"
+          ],
+          [
+            "Vestes, denim, pièces à accessoires métalliques",
+            "PE / CPE 0,06 à 0,10 mm",
+            "Évite le percement par boutons, rivets et cintres"
+          ],
+          [
+            "Sac réutilisable vendu en magasin",
+            "0,10 à 0,15 mm, zip ou poignée",
+            "Vendu comme partie du produit, il doit tenir une saison"
+          ],
+          [
+            "Présentation transparente en magasin",
+            "OPP / CPP 0,025 à 0,03 mm",
+            "Plus rigide et plus brillant que le PE, il montre mieux le vêtement"
+          ]
+        ],
+        "note": "※ L'épaisseur est nominale et mesurée dans une tolérance; un fournisseur qui annonce 0,05 mm et livre 0,042 mm vend un autre sac. Faites inscrire la valeur mesurée et sa tolérance au bon de commande."
+      },
+      "specs": {
+        "kicker": "Spécifications et conditions",
+        "h2": "Spécifications et conditions de commande",
+        "headers": [
+          "Poste",
+          "Plage standard"
+        ],
+        "rows": [
+          [
+            "Film",
+            "PE, CPE, OPP, CPP, PE recyclé, film biodégradable"
+          ],
+          [
+            "Épaisseur",
+            "0,02 à 0,15 mm"
+          ],
+          [
+            "Format",
+            "Sur mesure (largeur, hauteur, soufflet latéral, soufflet de fond)"
+          ],
+          [
+            "Impression",
+            "1 à 8 couleurs, héliogravure ou flexographie; numérique pour les petites séries"
+          ],
+          [
+            "Fermeture et options",
+            "Ouvert, bande adhésive, zip, curseur, soudure latérale; trou de suspension, euro-slot, en-tête, perforations, mentions d'étouffement, marquage EPR"
+          ],
+          [
+            "Quantité minimum",
+            "1 000 pièces par modèle — montant minimum de commande USD 100"
+          ]
+        ],
+        "note": "※ Quantité minimum, montant minimum, délais et frais d'échantillon sont des valeurs indicatives. Le prix ferme dépend des données produit transmises; conditions finales selon devis officiel."
+      },
+      "process": {
+        "kicker": "Déroulé d'une commande",
+        "h2": "De la fiche technique au carton scellé",
+        "steps": [
+          [
+            "1. Fiche technique",
+            "Film, épaisseur, format, nombre de couleurs, fermeture et marquage sont réunis sur une page, avec la tolérance indiquée, et renvoyés pour validation"
+          ],
+          [
+            "2. Fichier et épreuve",
+            "Nous contrôlons le recouvrement des couleurs, le corps de texte minimal et la zone de soudure, puis tirons une épreuve sur le film réel"
+          ],
+          [
+            "3. Échantillon",
+            "7 à 10 jours ouvrés. Tenue du film, solidité de la soudure et repérage se jugent sur le sac, pas sur un PDF"
+          ],
+          [
+            "4. Série",
+            "15 à 25 jours ouvrés après validation; le nombre de sacs par carton est enregistré avant scellage"
+          ],
+          [
+            "5. Contrôle",
+            "Échantillonnage AQL 2.5 sur la soudure, l'impression, l'épaisseur et les quantités, avec photos et relevé de mesure joints à l'expédition"
+          ]
+        ]
+      },
+      "faq_head": {
+        "kicker": "Avant de commander",
+        "h2": "Les questions que posent réellement les acheteurs"
+      },
+      "faq": [
+        [
+          "Pourquoi le sac annoncé 0,05 mm paraît-il plus fin que le précédent ?",
+          "Parce que l'épaisseur nominale est une cible, pas une mesure. Un film soufflé sort dans une tolérance, et un lot en bas de tolérance donne un sac plus faible au même prix. Inscrivez l'épaisseur mesurée et sa tolérance au bon de commande, et conservez un échantillon mesuré du lot validé."
+        ],
+        [
+          "Peut-on imprimer sur la zone de soudure ?",
+          "Non: l'encre dans la zone de soudure est la première cause de sac qui fuit, car le polymère ne peut pas se lier à travers l'encre. Le fichier doit laisser une bande vierge (10 à 15 mm en général) sur chaque soudure. Un décor conçu jusqu'au bord perd sa marque en production."
+        ],
+        [
+          "Comment rendre un sac moins plastique ?",
+          "Une finition mate plutôt que brillante, une couverture d'encre plus faible, et un élément papier ou carton là où le client touche réellement l'emballage. Le CPE a une main plus souple et plus mate que le PE: il fait plus haut de gamme sans changer la filière de recyclage."
+        ],
+        [
+          "Un sac à contenu recyclé est-il vraiment recyclable ?",
+          "Contenu recyclé et recyclabilité sont deux questions distinctes. Un sac PE monomatériau avec du PCR peut être les deux; un sac PE avec une bande métallisée n'est ni l'un ni l'autre, quel que soit le texte imprimé. Si la mention figure sur le sac, la structure doit la soutenir, et le certificat doit exister."
+        ],
+        [
+          "Fournissez-vous les mentions d'étouffement et le marquage EPR ?",
+          "Votre service conformité ou votre distributeur fournit le texte exact; nous fournissons la position, les langues et l'impression. Une mention réglementaire mal rédigée est pire que pas de mention: nous n'improvisons pas de texte légal."
+        ]
+      ],
+      "faq_more": [
+        [
+          "Peut-on commander plusieurs formats en une fois ?",
+          "Oui. À film et encres identiques, les formats partent dans le même passage et partagent les cylindres. La quantité minimum se compte par format, pas par commande."
+        ],
+        [
+          "Sac poly ou sac papier pour la vente ?",
+          "Le sac poly protège et coûte peu, mais il est restreint dans plusieurs marchés et pénalisé par les taxes. Le sac papier porte l'image et se recycle dans la filière papier. Beaucoup de marques combinent les deux: poly à l'intérieur, papier à la caisse."
+        ],
+        [
+          "Quel délai pour un réassort en cours de saison ?",
+          "Comptez 15 à 25 jours ouvrés de production, plus le transport. Un réassort sur cylindres et fichier existants est plus rapide qu'une première commande: c'est le moment de vérifier le stock film avant de promettre une date."
+        ]
+      ],
+      "related": {
+        "kicker": "Pour aller plus loin",
+        "h2": "Guides techniques à lire avant de commander",
+        "items": [
+          [
+            "blog/poly-bag-cost-guide.html",
+            "Ce qui détermine le prix d'un sac imprimé"
+          ],
+          [
+            "blog/poly-bag-thickness-guide.html",
+            "Choisir l'épaisseur selon le poids emballé"
+          ],
+          [
+            "blog/mono-material-poly-bag-recyclability-design.html",
+            "Monomatériau et mentions de recyclabilité"
+          ],
+          [
+            "blog/pcr-poly-bag-en-15343-recycled-content.html",
+            "Contenu recyclé et traçabilité EN 15343"
+          ],
+          [
+            "blog/plastic-packaging-tax-poly-bags-europe.html",
+            "Taxe plastique et EPR en Europe"
+          ],
+          [
+            "blog/india-epr-plastic-packaging-apparel-poly-bags.html",
+            "EPR indien et emballage textile"
+          ]
+        ]
+      },
+      "cta_block": {
+        "h2": "Votre cahier des charges est prêt ? Nous chiffrons ligne par ligne",
+        "p": "Film, épaisseur, format, impression et quantité suffisent pour démarrer. Les frais d'échantillon sont déduits de la commande."
+      }
+    },
+    "custom-paper-bags": {
+      "img": "custom-printed-paper-shopping-bags.webp",
+      "title": "Sacs papier personnalisés pour la mode | TAGE",
+      "desc": "Sacs papier pour le retail mode: kraft, couché, carton recyclé 80 à 300 g/m², poignées papier ou cordon coton, dorure et gaufrage. Minimum 1 000 pièces.",
+      "crumb": [
+        "Accueil",
+        "Produits",
+        "Sacs papier"
+      ],
+      "h1": "Sacs papier personnalisés pour le retail mode",
+      "intro": "C'est la dernière impression que le client emporte et la publicité qui dure le plus longtemps. Nous ne vendons pas du papier: nous fabriquons un objet imprimé, collé et monté avec sa poignée.",
+      "cta": "Demander un devis sac papier",
+      "cta2": "Voir spécifications et conditions",
+      "types": {
+        "kicker": "Ce que nous fabriquons",
+        "h2": "Cinq formats, une bibliothèque de formes de découpe",
+        "lead": "À format égal, l'écart entre deux devis vient rarement du papier: il vient de l'existence de la forme de découpe et de l'achat des poignées à l'extérieur.",
+        "items": [
+          [
+            "Sac boutique",
+            "Plat ou à soufflet, poignée torsadée papier, cordon coton, ruban ou poignée découpée: le sac de marque standard"
+          ],
+          [
+            "Cadeau et boutique",
+            "Carton plus épais, poignée ruban, dorure à chaud, gaufrage et papier de soie assorti pour les opérations saisonnières"
+          ],
+          [
+            "Sac pour vêtement",
+            "Format haut à tête profilée, dimensionné pour une pièce pliée ou sur cintre"
+          ],
+          [
+            "Sac à fenêtre",
+            "Fenêtre découpée ou film: le produit se voit sans ouvrir le sac"
+          ],
+          [
+            "Sac écologique non couché",
+            "Kraft ou carton recyclé, encres aqueuses uniquement, monomatériau pour rester dans la filière papier"
+          ]
+        ]
+      },
+      "matrix": {
+        "kicker": "Papier, poignée, finition",
+        "h2": "Trois choix qui décident du coût et de la sensation en main",
+        "lead": "Un sac papier se juge en main: le poids du papier, la façon dont la poignée tombe, le rendu de l'encre sous l'éclairage du magasin. Trois choix, et chacun a un prix.",
+        "headers": [
+          "Élément",
+          "Options",
+          "Effet pratique"
+        ],
+        "rows": [
+          [
+            "Papier",
+            "Kraft, kraft blanc, couché, carton recyclé; 80 à 300 g/m²",
+            "Le couché tient les visuels photo; le kraft masque les frottements et porte l'image non blanchie"
+          ],
+          [
+            "Poignée",
+            "Poignée découpée, papier torsadé, papier plat, cordon coton, ruban",
+            "Le papier torsadé garde le sac monomatériau; le cordon porte plus lourd et fait plus haut de gamme"
+          ],
+          [
+            "Impression",
+            "Offset, flexographie, numérique; 1 à 6 couleurs",
+            "Offset pour le détail fin et les dégradés, flexographie pour les grands aplats kraft"
+          ],
+          [
+            "Finitions",
+            "Dorure à chaud, gaufrage à l'aveugle, vernis sélectif, complexage mat ou brillant, vernis aqueux",
+            "Le complexage fait haut de gamme mais sort le sac de la filière papier; le gaufrage non"
+          ]
+        ],
+        "note": "※ Un sac à la fois recyclable et haut de gamme s'obtient normalement avec un papier non couché, du gaufrage et de la dorure, pas avec un complexage film."
+      },
+      "specs": {
+        "kicker": "Spécifications et conditions",
+        "h2": "Spécifications et conditions de commande",
+        "headers": [
+          "Poste",
+          "Plage standard"
+        ],
+        "rows": [
+          [
+            "Grammage",
+            "80 à 300 g/m²"
+          ],
+          [
+            "Format",
+            "Sur mesure (largeur, hauteur, soufflet), découpe à la forme"
+          ],
+          [
+            "Poignées",
+            "Poignée découpée, papier torsadé, papier plat, cordon coton, ruban"
+          ],
+          [
+            "Impression",
+            "Offset, flexographie, numérique; 1 à 6 couleurs"
+          ],
+          [
+            "Finitions",
+            "Dorure à chaud, gaufrage, vernis sélectif, complexage, vernis aqueux"
+          ],
+          [
+            "Quantité minimum",
+            "1 000 pièces par modèle — montant minimum de commande USD 100"
+          ]
+        ],
+        "note": "※ Quantité minimum, montant minimum, délais et frais d'échantillon sont des valeurs indicatives. Le prix ferme dépend des données produit transmises; conditions finales selon devis officiel."
+      },
+      "process": {
+        "kicker": "Déroulé d'une commande",
+        "h2": "De la forme de découpe à la livraison",
+        "steps": [
+          [
+            "1. Format et forme de découpe",
+            "Nous comparons votre format aux formes existantes: réutiliser une forme retire un frais de calage du devis"
+          ],
+          [
+            "2. Papier et finitions",
+            "Papier, poignée et finition se fixent ensemble: une poignée lourde sur du 100 g/m² déchire la tête du sac"
+          ],
+          [
+            "3. Épreuve et échantillon",
+            "7 à 10 jours ouvrés pour un sac monté: poids, géométrie de la poignée et couleur se jugent en main"
+          ],
+          [
+            "4. Série",
+            "15 à 25 jours ouvrés; impression, complexage, découpe, collage et pose des poignées s'enchaînent avec contrôles en ligne"
+          ],
+          [
+            "5. Contrôle",
+            "Échantillonnage AQL 2.5 sur la tenue du collage, la traction de poignée, l'impression et les quantités, puis cartons à plat avec photos avant expédition"
+          ]
+        ]
+      },
+      "faq_head": {
+        "kicker": "Avant de commander",
+        "h2": "Les questions que posent réellement les acheteurs"
+      },
+      "faq": [
+        [
+          "Pourquoi les poignées s'arrachent-elles sur mes sacs actuels ?",
+          "Presque toujours une inadéquation papier-poignée: la tête est renforcée pour une poignée plus légère que celle posée, ou la poignée est collée sur un papier couché dans lequel la colle n'accroche pas. Sur papier couché, la tête a besoin d'une bande de renfort carton, pour une fraction du prix d'une réimpression."
+        ],
+        [
+          "Peut-on avoir un rendu mat sans perdre la recyclabilité ?",
+          "Oui: papier non couché plus gaufrage, ou vernis mat aqueux. Les deux gardent la feuille dans la filière papier, contrairement à un complexage BOPP. La différence visuelle sous lumière de magasin est plus faible qu'on ne l'imagine; la différence sur la mention de recyclage est décisive."
+        ],
+        [
+          "Combien coûte le soufflet ?",
+          "Rien au niveau du papier: le soufflet est plié, pas ajouté. Ce qu'il change, c'est le format à plat et donc le nombre de sacs par feuille: un soufflet plus profond augmente souvent le prix unitaire, même si le sac consomme à peine plus de papier."
+        ],
+        [
+          "Quel fichier faut-il fournir pour un sac papier ?",
+          "Un vectoriel AI, EPS ou PDF au format fini, fond perdu de 3 mm sur les quatre côtés, la forme de découpe sur un calque séparé, polices vectorisées et Pantone nommés. Les photos à 300 dpi au format final. Un fichier construit sur une capture d'écran ne tombera pas juste sur les lignes de pliage."
+        ],
+        [
+          "Une commande peut-elle couvrir plusieurs tailles de magasin ?",
+          "Oui, et c'est généralement moins cher que de séparer: les formats qui partagent papier et encres partent en un passage, et chaque taille peut réutiliser les mêmes plaques si le fichier est mis à l'échelle plutôt que redessiné. La quantité minimum de 1 000 pièces s'applique par format, pas par commande."
+        ]
+      ],
+      "faq_more": [
+        [
+          "Comment choisir la poignée ?",
+          "Sac léger: poignée découpée, la moins chère. Cordon coton: plus de charge et meilleure main. Ruban et papier plat: intermédiaires. Pour concilier coût et monomatériau, le papier torsadé reste le meilleur compromis."
+        ],
+        [
+          "La dorure à chaud impose-t-elle un papier particulier ?",
+          "Oui. Sur kraft ou papier gaufré, les reliefs font sauter la dorure: il faut ajuster le primaire ou le motif. Nous le vérifions sur épreuve avant le tirage."
+        ],
+        [
+          "Le complexage est-il indispensable pour un rendu premium ?",
+          "Non. Sur un sac papier, le gaufrage et la dorure sur non couché donnent un rendu plus crédible qu'un film brillant, et conservent la mention de recyclabilité."
+        ]
+      ],
+      "related": {
+        "kicker": "Pour aller plus loin",
+        "h2": "Guides techniques à lire avant de commander",
+        "items": [
+          [
+            "blog/paper-bag-size-guide.html",
+            "Dimensionner un sac de boutique"
+          ],
+          [
+            "blog/paper-bag-handle-types.html",
+            "Types de poignées et charge admissible"
+          ],
+          [
+            "blog/paper-bag-lamination-finishing.html",
+            "Complexage et finitions de surface"
+          ],
+          [
+            "blog/laminated-paper-bag-adhesive-recyclability.html",
+            "Pourquoi un sac complexé se recycle mal"
+          ],
+          [
+            "blog/paper-bag-cost-guide.html",
+            "Structure de coût d'un sac papier"
+          ],
+          [
+            "blog/paper-bag-types.html",
+            "Structures et montages de sacs papier"
+          ]
+        ]
+      },
+      "cta_block": {
+        "h2": "Votre format est arrêté ? Nous chiffrons ligne par ligne",
+        "p": "Dimensions, papier, poignée, impression et quantité suffisent pour démarrer. Les frais d'échantillon sont déduits de la commande."
+      }
+    },
+    "brochure-printing": {
+      "img": "product-brochure.jpg",
+      "title": "Impression de brochures et catalogues | TAGE",
+      "desc": "Brochures et catalogues: couché 128 à 350 g/m², piqué à cheval ou dos collé, 4 à 100 pages. Minimum 1 000 pièces, échantillon 7 à 10 jours ouvrés.",
+      "crumb": [
+        "Accueil",
+        "Produits",
+        "Brochures et catalogues"
+      ],
+      "h1": "Brochures, catalogues et lookbooks personnalisés",
+      "intro": "Un papier qui ne noie pas la photo, une reliure qui ne casse pas à l'ouverture: un ouvrage qui tient une saison de rendez-vous acheteurs.",
+      "cta": "Demander un devis impression",
+      "cta2": "Voir spécifications et conditions",
+      "types": {
+        "kicker": "Ce que nous imprimons",
+        "h2": "Cinq formats sur la même presse",
+        "lead": "Ce qui décide si un lookbook survit à un rendez-vous, ce n'est pas le design: c'est le grammage du papier et la reliure.",
+        "items": [
+          [
+            "Lookbook piqué à cheval",
+            "8 à 64 pages, ouverture à plat: le format par défaut des lookbooks de saison et des présentations de collection"
+          ],
+          [
+            "Catalogue dos carré collé",
+            "40 à 100 pages et plus, dos plat qui porte la marque et la saison: le format des line sheets complets"
+          ],
+          [
+            "Dépliant",
+            "Trois volets, portefeuille ou accordéon, pour présenter une gamme sur un salon quand une seule feuille doit faire le travail d'un livre"
+          ],
+          [
+            "Pochette et feuillets mobiles",
+            "Pochettes de présentation avec rabats, plus des feuillets de tarifs remplaçables sans réimprimer l'ouvrage"
+          ],
+          [
+            "Carnet et brand book",
+            "Reliure spirale ou dos collé, papier non couché, pour les chartes de marque et les books matière remis aux acheteurs"
+          ]
+        ]
+      },
+      "matrix": {
+        "kicker": "La reliure décide de l'expérience",
+        "h2": "Papier, reliure et épreuve",
+        "lead": "Trois décisions gouvernent le comportement du catalogue entre les mains d'un acheteur. Elles coûtent peu avant la gravure et cher après.",
+        "headers": [
+          "Élément",
+          "Options",
+          "Effet"
+        ],
+        "rows": [
+          [
+            "Papier intérieur",
+            "Couché mat ou brillant 128 à 200 g/m²; non couché 120 à 160 g/m²",
+            "Le mat préserve la matière du vêtement; le brillant relève la couleur mais renvoie la lumière du showroom"
+          ],
+          [
+            "Couverture",
+            "250 à 350 g/m², complexage ou gaufrage en option",
+            "Une couverture fine se bombe au dos après quelques ouvertures"
+          ],
+          [
+            "Reliure",
+            "Piqué à cheval, dos carré collé, spirale, pliage seul",
+            "Le piqué sert la consultation, le dos collé permet d'imprimer sur le dos"
+          ],
+          [
+            "Finitions",
+            "Dorure à chaud, vernis sélectif, gaufrage à l'aveugle, complexage mat",
+            "La dorure sur couverture est le signal haut de gamme le moins cher d'un catalogue imprimé"
+          ]
+        ],
+        "note": "※ Le nombre de pages doit être un multiple de quatre pour le piqué à cheval et le dos carré collé. Un fichier livré à 30 pages ne s'imprime pas en 30 pages."
+      },
+      "specs": {
+        "kicker": "Spécifications et conditions",
+        "h2": "Spécifications et conditions de commande",
+        "headers": [
+          "Poste",
+          "Plage standard"
+        ],
+        "rows": [
+          [
+            "Format",
+            "A4, A5, A6 ou format libre"
+          ],
+          [
+            "Pages",
+            "4 à 100 pages (multiple de quatre)"
+          ],
+          [
+            "Papier intérieur",
+            "128 à 200 g/m², couché ou non couché"
+          ],
+          [
+            "Couverture",
+            "250 à 350 g/m², complexée ou non"
+          ],
+          [
+            "Reliure",
+            "Piqué à cheval, dos carré collé, spirale, pliage"
+          ],
+          [
+            "Quantité minimum",
+            "1 000 pièces par modèle — montant minimum de commande USD 100"
+          ]
+        ],
+        "note": "※ Quantité minimum, montant minimum, délais et frais d'échantillon sont des valeurs indicatives. Les petites séries numériques sont chiffrées à l'exemplaire; conditions finales selon devis officiel."
+      },
+      "process": {
+        "kicker": "Déroulé d'une commande",
+        "h2": "Du plan de pagination à la reliure",
+        "steps": [
+          [
+            "1. Plan de pagination",
+            "Le nombre de pages est fixé à un multiple de quatre, le format arrêté et la largeur de dos fournie en gabarit — avant la conception, pas après"
+          ],
+          [
+            "2. Prépresse",
+            "Chaque page est contrôlée: fond perdu, résolution, couverture d'encre et taux d'encrage total. Les aplats lourds sont signalés car ils reprennent sur papier mat"
+          ],
+          [
+            "3. Épreuve",
+            "Une épreuve imprimée et reliée du livre réel, en 7 à 10 jours ouvrés. La couleur se juge sur l'épreuve, pas à l'écran"
+          ],
+          [
+            "4. Impression et reliure",
+            "15 à 25 jours ouvrés; impression, pliage, assemblage, reliure et rognage s'enchaînent avec contrôle des cahiers manquants"
+          ],
+          [
+            "5. Contrôle",
+            "Échantillonnage AQL 2.5 sur l'ordre des pages, la solidité de la reliure, le repérage et la précision de rognage, puis film ou carton"
+          ]
+        ]
+      },
+      "faq_head": {
+        "kicker": "Avant de commander",
+        "h2": "Les questions que posent réellement les acheteurs"
+      },
+      "faq": [
+        [
+          "Pourquoi mon dernier catalogue paraissait-il terne par rapport à l'écran ?",
+          "Souvent à cause du taux d'encrage: une double page à 300 % de couverture totale sur papier non couché ne peut pas tenir les noirs et les verts de l'écran. Réduire la couverture et passer les pages très illustrées en couché mat rapproche nettement l'épreuve du rendu attendu."
+        ],
+        [
+          "La couverture peut-elle être dans un autre papier que l'intérieur ?",
+          "Oui, et c'est généralement souhaitable: une couverture de 280 à 300 g/m² sur un intérieur de 150 g/m² donne la sensation d'un livre plutôt que d'un dépliant. Mélanger une couverture non couchée et un intérieur couché ne pose pas de problème: les deux sont imprimés séparément."
+        ],
+        [
+          "Comment garder un catalogue à jour sans le réimprimer ?",
+          "Imprimer la partie stable — histoire de la marque, vue d'ensemble des catégories, pièces phares de la saison — en ouvrage relié, et tenir les prix et disponibilités sur des feuillets mobiles dans une pochette. La réédition coûte alors une fraction du tirage initial."
+        ],
+        [
+          "Contrôlez-vous l'ordre des pages avant reliure ?",
+          "Chaque cahier est assemblé et contrôlé face à une maquette annotée avant reliure, puis un exemplaire relié est prélevé et vérifié: ordre des pages, repérage et rognage. Un catalogue aux pages inversées, c'est une réimpression totale: le contrôle est inscrit dans le process."
+        ],
+        [
+          "Quel délai réaliste pour un lookbook avant un salon ?",
+          "En comptant le prépresse, une épreuve reliée, 15 à 25 jours ouvrés de production et le fret, six semaines à partir du fichier définitif constituent un plan sûr. Comprimer ce délai impose l'aérien et une petite série numérique — d'où les kits presse souvent imprimés en numérique pendant que le catalogue principal tourne en offset."
+        ]
+      ],
+      "faq_more": [
+        [
+          "Piqué à cheval ou dos carré collé ?",
+          "Le piqué tient jusqu'à environ 64 pages et s'ouvre à plat: idéal pour feuilleter page à page. Le dos carré collé s'impose au-delà de 40 pages et permet d'imprimer sur le dos, mais s'ouvre moins bien. Sous 32 pages, le piqué est la règle."
+        ],
+        [
+          "Quel papier pour un lookbook ?",
+          "Intérieur couché mat 150 à 200 g/m², couverture 250 à 300 g/m². Les photos ne s'y enfoncent pas, l'encre ne traverse pas même en forte charge, et l'ouvrage a le poids d'un livre."
+        ],
+        [
+          "Peut-on changer le papier entre couverture et intérieur ?",
+          "Oui. C'est même la combinaison qui distingue un catalogue d'un feuillet: couverture 280 à 300 g/m², intérieur 150 g/m². Les deux sont imprimés séparément, donc le choix reste libre."
+        ]
+      ],
+      "related": {
+        "kicker": "Pour aller plus loin",
+        "h2": "Guides et produits associés",
+        "items": [
+          [
+            "blog/brochure-printing-guide.html",
+            "Guide d'impression: papier, reliure et épreuve"
+          ],
+          [
+            "blog/trim-color-tolerance-delta-e-guide.html",
+            "Tolérance couleur ΔE et validation d'épreuve"
+          ],
+          [
+            "blog/paper-bag-lamination-finishing.html",
+            "Complexage et finitions de surface"
+          ],
+          [
+            "blog/garment-packaging-guide.html",
+            "Emballage textile: vue d'ensemble"
+          ],
+          [
+            "blog/hang-tag-vs-woven-label.html",
+            "Étiquette volante ou label tissé"
+          ],
+          [
+            "blog/care-label-printing-requirements.html",
+            "Exigences d'impression des étiquettes d'entretien"
+          ]
+        ]
+      },
+      "cta_block": {
+        "h2": "Nombre de pages et format arrêtés ? Nous chiffrons",
+        "p": "Format fini, pagination, papier, reliure et tirage suffisent pour démarrer. Les frais d'échantillon sont déduits de la commande."
+      }
+    }
+  }
+}

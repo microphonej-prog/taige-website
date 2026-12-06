@@ -1,0 +1,539 @@
+{
+  "lang": "es",
+  "label": "Español",
+  "pages": {
+    "hang-tags": {
+      "img": "custom-garment-hang-tags-silk-screen.webp",
+      "title": "Fabricante de etiquetas colgantes personalizadas | TAGE",
+      "desc": "Etiquetas colgantes para marcas de moda: papel de 250–400 g/m², foil, relieve y troquel. Mínimo 1.000 unidades, muestras en 7–10 días, inspección AQL 2.5.",
+      "crumb": ["Inicio", "Productos", "Etiquetas colgantes"],
+      "h1": "Etiquetas colgantes personalizadas para marcas de moda",
+      "intro": "Es el primer elemento que el cliente toca. Si el papel y el acabado se deciden antes del arte, el precio y el resultado no se mueven después.",
+      "cta": "Solicitar cotización",
+      "cta2": "Ver especificaciones",
+      "types": {
+        "kicker": "Qué fabricamos",
+        "h2": "Seis tipos de etiqueta colgante, un solo proveedor",
+        "lead": "La mayoría de las marcas piden dos o tres a la vez. Comparten papel, planchas y envío, así que un pedido mixto cuesta menos que tres pedidos separados.",
+        "items": [
+          ["Impresión estándar", "Papel estucado o cartulina de 250–400 g/m², CMYK o color directo, una o dos caras, mate o brillo"],
+          ["Acabados premium", "Foil en caliente, relieve o gofrado, UV selectivo, serigrafía blanca sobre negro, canto pintado"],
+          ["Formas troqueladas", "Esquinas redondeadas, forma de etiqueta, contorno libre; troquel y líneas de doblez desde su arte, aprobados antes de cortar"],
+          ["Papel ecológico y especial", "FSC, papel reciclado, kraft, bagazo, papel de algodón con borde deckle, vitela"],
+          ["Etiquetas rígidas", "PVC/PP de 0,3–1,0 mm, acrílico, etiquetas reutilizables con pin o lazo"],
+          ["Datos variables", "Códigos QR, NFC/RFID, numeración seriada impresa en la misma pasada, para que el código y el número visible nunca se desalineen"]
+        ]
+      },
+      "matrix": {
+        "kicker": "Material y acabado",
+        "h2": "El soporte decide cómo envejece la etiqueta",
+        "lead": "Una etiqueta que se roza en el probador o se curva con la humedad hace que la prenda parezca barata aunque no lo sea. El papel y el acabado se eligen por el entorno de venta, no solo por la prueba de color.",
+        "headers": ["Elemento", "Opciones habituales", "Nota de producción"],
+        "rows": [
+          ["Papel", "Estucado, cartulina, kraft, reciclado, bagazo, algodón, vitela", "El estucado aguanta mejor el texto fino; kraft y algodón apagan los colores directos"],
+          ["Gramaje", "250–400 g/m² estándar; 300–600 g/m² en papel de algodón", "Por debajo de 250 g/m² se curva en el ojal; por encima de 400 g/m² se agrieta al doblar"],
+          ["Impresión", "Ófset, digital, serigrafía; huecograbado en tiradas grandes", "Digital para datos variables y tiradas cortas, ófset por encima de unas 5.000 unidades"],
+          ["Acabado", "Foil, relieve/gofrado, UV selectivo, mate o brillo, canto pintado", "El foil sobre laminado necesita una zona de imprimación: hay que preverla en el arte"],
+          ["Sujeción", "Cordón, lazo elástico, pin, grapa plástica, imperdible, ojal", "La posición del ojal cambia el equilibrio de la etiqueta más que su tamaño"]
+        ],
+        "note": "※ El stock varía según volumen y temporada. Confirmamos el lote de papel antes de cotizar para que la muestra y la producción salgan del mismo material."
+      },
+      "specs": {
+        "kicker": "Medidas y condiciones",
+        "h2": "Especificaciones y condiciones de pedido",
+        "headers": ["Especificación", "Rango habitual"],
+        "rows": [
+          ["Tamaño", "40 × 60 mm a 120 × 200 mm (medidas y formas a medida)"],
+          ["Grosor", "250–400 g/m² en papel / PVC de 0,3–1,0 mm"],
+          ["Colores", "CMYK, colores directos Pantone o ambos"],
+          ["Arte", "Vector AI/EPS/PDF, sangrado de 3 mm, fuentes trazadas, capa de color directo separada"],
+          ["Embalaje", "Caja a granel o packs contados por talla o por tienda"]
+        ],
+        "note": "※ MOQ, pedido mínimo, plazos y coste de muestra son valores de referencia. Las condiciones firmes salen de la cotización oficial."
+      },
+      "process": {
+        "kicker": "Cómo funciona el pedido",
+        "h2": "Del arte a la caja en seis pasos",
+        "steps": [
+          ["1. Cotización", "Con tamaño, papel, cantidad y acabado enviamos precio desglosado, con el coste de preparación aparte"],
+          ["2. Revisión previa", "Comprobamos sangrado, resolución, separación de directos y posición del ojal antes de hacer planchas"],
+          ["3. Muestra", "Muestra física sobre el papel real, en 7–10 días laborables. El color se aprueba sobre la muestra, no en pantalla"],
+          ["4. Aprobación", "Firma de la muestra o cambios por escrito. La muestra firmada es la referencia de toda la tirada"],
+          ["5. Producción", "15–25 días laborables tras la aprobación, comparando la primera hoja con la muestra firmada"],
+          ["6. Inspección y envío", "Inspección previa al envío según AQL 2.5, con registro y fotos de cajas antes de despachar"]
+        ]
+      },
+      "faq_head": {"kicker": "Antes de pedir", "h2": "Lo que preguntan los compradores"},
+      "faq": [
+        ["¿Cuál es el mínimo de etiquetas colgantes?", "1.000 unidades por diseño, con un valor mínimo de pedido de USD 100. La preparación de plancha y troquel es coste fijo, por eso hay tanta diferencia de precio entre 1.000 y 10.000 unidades."],
+        ["¿Cómo bajo el coste sin que parezca barata?", "Unificar el papel en todos los diseños, imprimir las dos caras en la misma pasada y usar relieve en lugar de foil donde el presupuesto aprieta. El relieve no necesita foil ni imprimación y en papel texturizado se ve premium."],
+        ["¿Pueden igualar un Pantone?", "Sí. Ajustamos el color directo sobre el papel real y aceptamos ΔE ≤ 2 en la muestra aprobada. El kraft y el algodón sin estucar cambian el color respecto al papel estucado."],
+        ["¿Qué archivo necesitan?", "Vector AI/EPS/PDF a tamaño final, sangrado de 3 mm en los cuatro lados, CMYK o Pantone con nombre, fuentes trazadas y capas separadas para foil, relieve o blanco."],
+        ["¿Trabajan papel FSC o reciclado?", "Sí: FSC, reciclado, bagazo y algodón. Si va a imprimir una declaración, díganoslo antes del pedido y confirmamos qué certificado podemos entregar con la mercancía."]
+      ],
+      "faq_more": [
+        ["¿Puedo combinar varias marcas o tallas en un pedido?", "Sí. Cada línea se cotiza por separado; el mínimo de 1.000 unidades es por diseño, no por pedido, y los papeles o planchas compartidos se agrupan para no multiplicar el coste de preparación."],
+        ["¿Imprimen códigos QR o numeración seriada?", "En digital, los datos variables se imprimen en la misma pasada, así el QR y el número visible salen del mismo registro. Escaneamos la primera y la última pieza antes de embalar."],
+        ["¿Cumplen requisitos de retail en EE. UU. o la UE?", "La responsabilidad legal del contenido es de la marca, pero imprimimos lo que ustedes aprueban y guardamos el arte aprobado. Si el retail exige contenido reciclado o FSC, avísenos antes del pedido."]
+      ],
+      "related": {
+        "kicker": "Lecturas relacionadas",
+        "h2": "Guías técnicas antes de pedir etiquetas",
+        "items": [
+          ["blog/how-to-choose-hangtags.html", "Cómo elegir etiquetas colgantes: papel, tamaño y acabado"],
+          ["blog/acrylic-hang-tag-guide.html", "Etiquetas de acrílico: grosor, blanco y pulido"],
+          ["blog/cotton-paper-hang-tags-guide.html", "Papel de algodón: borde deckle, relieve y foil"],
+          ["blog/eco-friendly-hangtag-materials.html", "Materiales sostenibles para etiquetas"],
+          ["blog/hangtag-string-attachment.html", "Tipos de cordón y sujeción"],
+          ["products.html", "Las seis líneas de producto"]
+        ]
+      },
+      "cta_block": {
+        "h2": "Envíe su especificación y reciba la cotización desglosada",
+        "p": "Con tamaño, papel, cantidad y acabado es suficiente para empezar. El coste de la muestra se descuenta del pedido."
+      }
+    },
+    "woven-labels": {
+      "img": "custom-woven-main-labels-satin-finish.webp",
+      "title": "Fabricante de etiquetas tejidas personalizadas | TAGE",
+      "desc": "Etiquetas tejidas para marcas: damasco, satén y tafetán, hasta 12 colores, borde termosellado o ultrasónico. Mínimo 1.000 unidades, muestras 7–10 días.",
+      "crumb": ["Inicio", "Productos", "Etiquetas tejidas"],
+      "h1": "Etiquetas tejidas personalizadas para marcas de ropa",
+      "intro": "No es impresión: la marca se construye con hilo, así que sobrevive al lavado sin borrarse.",
+      "cta": "Solicitar cotización",
+      "cta2": "Ver especificaciones",
+      "types": {
+        "kicker": "Qué tejemos",
+        "h2": "Cuatro tipos con un solo montaje de telar",
+        "lead": "Lo que separa una etiqueta premium de una que parece impresa es la estructura del tejido, no el archivo del logo.",
+        "items": [
+          ["Damasco (broadloom)", "Texto y logo tejidos con hilo, superficie mate, la mejor legibilidad en tamaños pequeños: el cuello estándar"],
+          ["Satén", "Fondo brillante elevado y tacto suave; se usa cuando la etiqueta del cuello transmite la marca más que información"],
+          ["Tafetán y dobby", "Tejido ligero y delgado para costado, talla y composición, donde el bulto en la costura importa"],
+          ["Doble capa y plegadas", "Doblez central, en extremo, en inglete o en libro, para que la etiqueta quede plana tras coser"],
+          ["Opciones de seguridad", "Hilo de seguridad oculto, tejido antifalsificación o RFID para marcas con problemas de importación paralela"]
+        ]
+      },
+      "matrix": {
+        "kicker": "Decisiones que cambian el resultado",
+        "h2": "Tejido, borde y doblez",
+        "lead": "Tres decisiones definen el comportamiento en uso. Conviene fijarlas antes del arte: cambiarlas después implica un nuevo montaje de telar.",
+        "headers": ["Decisión", "Opciones", "Efecto en uso"],
+        "rows": [
+          ["Tejido", "Damasco, satén, tafetán, dobby, doble capa", "El damasco lee mate y aguanta texto fino; el satén es más brillante y suave pero cierra detalles por debajo de 1,5 mm"],
+          ["Borde", "Termosellado, ultrasónico, borde tejido, plegado con remate", "El calor sella y evita deshilachado; el ultrasónico queda más plano en la piel; el plegado resiste el tirón"],
+          ["Doblez", "Corte recto, central, en extremo, inglete, libro", "Determina si la etiqueta cosida queda plana o se levanta en la costura del cuello"],
+          ["Color", "Hasta 12 colores de hilo teñido", "Cada color es un hilo de urdimbre o trama: añadir uno cambia el montaje, no solo el archivo"]
+        ],
+        "note": "※ El color se ajusta con lotes de hilo, así que puede variar ligeramente entre pedidos repetidos. Guarde la muestra aprobada si la continuidad de color entre temporadas es crítica."
+      },
+      "specs": {
+        "kicker": "Medidas y condiciones",
+        "h2": "Especificaciones y condiciones de pedido",
+        "headers": ["Especificación", "Rango habitual"],
+        "rows": [
+          ["Ancho", "10 mm – 100 mm"],
+          ["Largo", "20 mm – 120 mm antes de plegar"],
+          ["Colores", "Hasta 12 colores de tejido"],
+          ["Altura mínima de texto", "≈2 mm en damasco / ≈2,5 mm en satén"],
+          ["Arte", "Vector AI/EPS/PDF, una capa por color, fuentes trazadas"]
+        ],
+        "note": "※ MOQ, pedido mínimo, plazos y coste de muestra son valores de referencia. Las condiciones firmes salen de la cotización oficial."
+      },
+      "process": {
+        "kicker": "Cómo funciona el pedido",
+        "h2": "Del arte al telar",
+        "steps": [
+          ["1. Revisión de arte", "Comprobamos el grosor de línea contra el tejido, convertimos el logo en capas de tejido y señalizamos lo que se cerrará"],
+          ["2. Muestra tejida", "Muestra en el hilo real, en 7–10 días laborables. Aquí se decide color y legibilidad"],
+          ["3. Aprobación", "Firma de la muestra o cambios por escrito; la muestra firmada es la referencia del lote"],
+          ["4. Tejido y acabado", "15–25 días laborables, después corte, plegado y remate según el doblez aprobado"],
+          ["5. Inspección y embalaje", "AQL 2.5 antes del envío, recuento por talla contra el pedido y fotos de cajas"]
+        ]
+      },
+      "faq_head": {"kicker": "Antes de pedir", "h2": "Lo que preguntan los compradores"},
+      "faq": [
+        ["¿Mínimo de etiquetas tejidas?", "1.000 unidades por diseño con un valor mínimo de pedido de USD 100. Hay que montar la urdimbre en el telar, por eso el mínimo es por diseño; varios diseños con los mismos colores de urdimbre pueden compartir montaje."],
+        ["¿Por qué cuesta más que una impresa?", "Porque se fabrica dos veces: el montaje y la tirada. El montaje es coste fijo, así que el precio por unidad baja mucho entre 1.000 y 10.000. La impresa no necesita montaje, pero se desgasta en el doblez."],
+        ["¿Puedo unir marca y etiqueta de cuidado en una pieza?", "Sí: una etiqueta plegada puede llevar la marca en la cara y composición y cuidado dentro. Ahorra costura y un punto de sujeción, pero cambiar la composición obliga a tejer toda la etiqueta de nuevo."],
+        ["¿Resiste un lavado industrial a 60 °C?", "Depende de hilo, tinte y borde. Un tafetán suave con corte térmico puede deshilacharse tras ciclos altos, y ciertos rojos y azules migran sobre fondos claros. Díganos el programa de lavado antes del pedido."],
+        ["¿Hacen también etiquetas de talla y composición?", "Sí. Las pestañas de talla, origen y composición suelen ser tafetán o dobby y se lanzan en el mismo pedido que la etiqueta principal, lo que mantiene el tono del hilo."]
+      ],
+      "faq_more": [
+        ["¿Cuál es el tamaño mínimo de letra?", "Unos 2 mm en damasco y 2,5 mm en satén: el límite lo pone la resolución del tejido, no el archivo. Por eso comprobamos el grosor de trazo en la aprobación."],
+        ["¿Corte térmico o ultrasónico?", "El térmico sella el borde y evita deshilachado: es lo normal en el cuello. El ultrasónico da un borde más fino y plano sobre la piel, con un coste algo mayor."],
+        ["¿Qué arte necesitan?", "Solo vector (AI, EPS o PDF) con fuentes trazadas y una capa por color. Una imagen de mapa de bits obliga a redibujar, y ese redibujo se cobra." ]
+      ],
+      "related": {
+        "kicker": "Lecturas relacionadas",
+        "h2": "Guías técnicas antes de pedir etiquetas tejidas",
+        "items": [
+          ["blog/woven-label-artwork-guide.html", "Guía de arte para etiquetas tejidas"],
+          ["blog/woven-label-color-matching.html", "Igualación de color con lotes de hilo"],
+          ["blog/woven-label-colorfastness-guide.html", "Solidez al lavado"],
+          ["blog/woven-label-care-label-combo.html", "Marca y cuidado en una sola etiqueta"],
+          ["blog/self-adhesive-woven-labels.html", "Etiquetas tejidas autoadhesivas"],
+          ["hang-tags.html", "Etiquetas colgantes del mismo programa"]
+        ]
+      },
+      "cta_block": {
+        "h2": "Envíe su especificación y reciba la cotización desglosada",
+        "p": "Con ancho, tejido, doblez, colores y cantidad es suficiente. El coste de la muestra se descuenta del pedido."
+      }
+    },
+    "care-labels": {
+      "img": "custom-care-labels-wash-symbols-russian.webp",
+      "title": "Fabricante de etiquetas de cuidado y composición | TAGE",
+      "desc": "Etiquetas de cuidado y composición: cinta de tafetán de nailon, poliéster recubierto y papel. Multilingüe, 30–60 lavados. Mínimo 1.000 unidades.",
+      "crumb": ["Inicio", "Productos", "Etiquetas de cuidado"],
+      "h1": "Etiquetas de cuidado y composición a medida",
+      "intro": "El contenido legal, impreso a 1 mm y a la primera. Hasta seis idiomas en una cinta y legible tras 30–60 lavados.",
+      "cta": "Solicitar cotización",
+      "cta2": "Ver especificaciones",
+      "types": {
+        "kicker": "Dos tipos de contenido",
+        "h2": "Lo que exige la ley y lo que añade la marca",
+        "lead": "Una etiqueta de cuidado se lee dos veces: una el inspector de aduanas o cumplimiento, otra el cliente que decide si puede lavarla. Ambas lecturas tienen que funcionar con letra de 1 mm.",
+        "items": [
+          ["Contenido legal", "Composición con tolerancias, instrucciones de cuidado, país de origen y el idioma que exija el mercado. El texto lo aprueba su equipo de cumplimiento; nosotros imprimimos y archivamos el arte aprobado"],
+          ["Contenido de marca", "Nombre, talla, referencia y una nota breve de tejido. Opcional, pero es lo que evita que la etiqueta parezca un sello administrativo"],
+          ["Símbolos", "Los símbolos ISO 3758 se reconocen en la mayoría de mercados y ahorran el espacio de varios idiomas"],
+          ["Trazabilidad", "QR o número de serie si lleva pasaporte digital de producto o programa de reventa; se imprime en la misma cinta y pasada"]
+        ]
+      },
+      "matrix": {
+        "kicker": "Elección de material",
+        "h2": "El soporte decide la vida de la etiqueta",
+        "lead": "Las etiquetas de cuidado fallan en el lavado, no en el almacén. El material, la tinta y el borde se eligen contra el programa de lavado, no contra el precio por metro.",
+        "headers": ["Material", "Adecuado para", "Atención"],
+        "rows": [
+          ["Cinta de tafetán de nailon", "Etiquetas de uso diario, varios idiomas, coste bajo", "El borde se deshilacha si el corte es romo: termosellado o cuchilla caliente"],
+          ["Poliéster recubierto", "Alto contraste, letra pequeña, lavado industrial", "El recubrimiento endurece el tacto; se nota en punto ligero"],
+          ["Papel o film impreso", "Producto de vida corta, tarjetas de cuidado colgadas", "No resiste lavado; no sirve si el contenido debe quedar en la prenda"],
+          ["Cinta tejida", "Sensación premium en la costura interior, sin desgaste de tinta", "Texto limitado a unos 2 mm; bloques largos multilingües no son viables"]
+        ],
+        "note": "※ La resistencia al lavado depende de material, tinta y programa. Aprobamos la muestra contra el programa que indiquen y lo dejamos registrado en el pedido."
+      },
+      "specs": {
+        "kicker": "Medidas y condiciones",
+        "h2": "Especificaciones y condiciones de pedido",
+        "headers": ["Especificación", "Rango habitual"],
+        "rows": [
+          ["Ancho", "15 mm – 60 mm"],
+          ["Largo", "30 mm – 150 mm antes de plegar"],
+          ["Doblez", "Recto, lazo, en extremo, inglete, libro"],
+          ["Impresión", "Serigrafía rotativa, transferencia térmica, cinta de resina"],
+          ["Resistencia", "30–60 lavados domésticos como referencia"],
+          ["Sujeción", "Cosida en costura, lazo cosido, transferencia térmica"]
+        ],
+        "note": "※ MOQ, pedido mínimo, plazos y coste de muestra son valores de referencia. Las condiciones firmes salen de la cotización oficial."
+      },
+      "process": {
+        "kicker": "Cómo funciona el pedido",
+        "h2": "Primero el texto, después la cinta",
+        "steps": [
+          ["1. Cierre de texto", "Recibimos el texto aprobado por mercado. Sin él no se hacen planchas: un cambio posterior es reimpresión"],
+          ["2. Comprobación de maqueta", "Componemos al tamaño mínimo legible para el material elegido y devolvemos un PDF señalando lo que quede bajo 1 mm"],
+          ["3. Muestra", "7–10 días laborables sobre la cinta real, con prueba de lavado si se solicita"],
+          ["4. Producción e inspección", "15–25 días laborables y AQL 2.5 comprobando texto, símbolos, plegado y recuento por talla"]
+        ]
+      },
+      "faq_head": {"kicker": "Antes de pedir", "h2": "Lo que preguntan los compradores"},
+      "faq": [
+        ["¿Una etiqueta sirve para EE. UU., UE y Japón?", "En parte. Los símbolos viajan bien; el texto no. Una cinta puede llevar símbolos ISO y los idiomas que exija su retail, pero las denominaciones de fibra y las menciones obligatorias cambian por mercado."],
+        ["¿Por qué se borra el texto tras lavar?", "Normalmente la tinta queda sobre el recubrimiento sin curar, o la cuchilla caliente vuelve a fundir el borde sobre la zona impresa. Ambas cosas se ven si la muestra se lava antes de aprobar."],
+        ["¿Cómo evito que rasque en el cuello?", "Material más suave, borde ultrasónico o termosellado en lugar de corte romo, y un doblez que aleje el margen de la piel. En infantil esto importa más que la calidad de impresión."],
+        ["¿Una etiqueta más larga cuesta más?", "Sí, casi en proporción al largo, porque la cinta se compra por metro. Seis idiomas en 150 mm puede costar más que dos cintas de 60 mm en dos idiomas."],
+        ["¿Puedo poner el cuidado en la etiqueta colgante?", "En mercados que exigen que la información permanezca con la prenda, no: la colgante se retira. Donde el requisito se cumple dentro, la colgante lleva la versión comercial."]
+      ],
+      "faq_more": [
+        ["¿Cosida o transferencia térmica?", "El contenido legal se cose: es permanente y aguanta lavado industrial. La transferencia se usa donde no debe notarse, como prendas sin costuras, y puede levantarse con secado a alta temperatura."],
+        ["¿Qué pasa si el texto no cabe?", "Se priorizan símbolos y se recorta el juego de idiomas al mínimo que exige el mercado, o se añade un doblez para repartir el texto en más caras."]
+      ],
+      "related": {
+        "kicker": "Lecturas relacionadas",
+        "h2": "Guías técnicas antes de pedir etiquetas de cuidado",
+        "items": [
+          ["blog/care-label-printing-requirements.html", "Requisitos de impresión y tamaños de letra"],
+          ["blog/care-label-materials.html", "Comparativa de materiales"],
+          ["blog/care-label-fold-types.html", "Doblez y ajuste en la costura"],
+          ["blog/care-label-multilingual-guide.html", "Multilingüe sin reducir la letra"],
+          ["blog/care-label-attachment-guide.html", "Cosido frente a transferencia térmica"],
+          ["woven-labels.html", "Etiquetas tejidas de marca"]
+        ]
+      },
+      "cta_block": {
+        "h2": "Envíe su texto y reciba la cotización desglosada",
+        "p": "Con ancho, cinta, juego de idiomas y cantidad es suficiente. El coste de la muestra se descuenta del pedido."
+      }
+    },
+    "apparel-packaging-bags": {
+      "img": "packaging.jpg",
+      "title": "Fabricante de bolsas de embalaje para prendas | TAGE",
+      "desc": "Bolsas de polietileno para prendas: PE, CPE y OPP de 0,02–0,15 mm, impresión de 1–8 colores, aviso de asfixia y marcado EPR. Mínimo 1.000 unidades.",
+      "crumb": ["Inicio", "Productos", "Bolsas de embalaje"],
+      "h1": "Bolsas de embalaje personalizadas para prendas",
+      "intro": "La bolsa que sale de la fábrica, la que sobrevive al transporte y la que cuelga en tienda son tres productos distintos. La mayoría de marcas necesita las tres y se cotizan como un solo pedido.",
+      "cta": "Solicitar cotización",
+      "cta2": "Ver especificaciones",
+      "types": {
+        "kicker": "Qué fabricamos",
+        "h2": "Bolsas para los tres recorridos de una prenda",
+        "lead": "Decidir dónde se usa la bolsa fija automáticamente grosor, cierre e impresión.",
+        "items": [
+          ["Producción y tránsito", "PE o CPE, lisa o a un color, autoadhesiva o sellado lateral, con perforaciones si debe respirar"],
+          ["E-commerce", "Film más grueso, sellado fuerte, opción opaca, marca e instrucciones de devolución impresas"],
+          ["Lista para tienda", "OPP o CPP por debajo de 0,03 mm para un aspecto limpio y transparente, con ojal, cabecera o ranura euro"],
+          ["Film ecológico", "PE con contenido reciclado, laminados monomaterial PE/PE y opciones biodegradables; la declaración impresa se ajusta al certificado real"],
+          ["Formatos especiales", "Cremallera, slider, vacío, antiestático y protección para prendas teñidas"]
+        ]
+      },
+      "matrix": {
+        "kicker": "El grosor lo decide todo",
+        "h2": "Elija por peso envasado, no por costumbre",
+        "lead": "La mayoría de las reclamaciones son de grosor: demasiado fino y el sellado se rompe en el transporte; demasiado grueso y la bolsa cuesta más que la etiqueta de la prenda.",
+        "headers": ["Contenido envasado", "Film habitual", "Motivo"],
+        "rows": [
+          ["Punto ligero, ropa interior, accesorios", "PE / CPE 0,02–0,03 mm", "Se manipula una vez; un film más grueso es coste perdido"],
+          ["Camisas dobladas, pedido individual online", "PE 0,04–0,05 mm", "Resiste la clasificación automática y la manipulación repetida"],
+          ["Abrigo, denim, herrajes", "PE / CPE 0,06–0,10 mm", "Evita perforaciones de botones, remaches y perchas"],
+          ["Bolsa reutilizable de tienda", "0,10–0,15 mm con cremallera o asa", "Se vende con el producto y debe durar una temporada"],
+          ["Presentación transparente", "OPP / CPP 0,025–0,03 mm", "Más rígido y brillante que el PE, la prenda se ve mejor"]
+        ],
+        "note": "※ El grosor es nominal y tiene tolerancia: un proveedor que dice 0,05 mm y entrega 0,042 mm está entregando otra bolsa. Pida la tolerancia por escrito."
+      },
+      "specs": {
+        "kicker": "Medidas y condiciones",
+        "h2": "Especificaciones y condiciones de pedido",
+        "headers": ["Especificación", "Rango habitual"],
+        "rows": [
+          ["Film", "PE, CPE, OPP, CPP, PE reciclado, film biodegradable"],
+          ["Grosor", "0,02 mm – 0,15 mm"],
+          ["Tamaño", "A medida (ancho, largo, fuelle lateral e inferior)"],
+          ["Impresión", "1–8 colores, huecograbado o flexografía; digital en tiradas cortas"],
+          ["Cierre", "Abierto, cinta autoadhesiva, cremallera, slider, sellado lateral"],
+          ["Extras", "Ojal, ranura euro, cabecera, perforación, aviso de asfixia, marcado EPR"]
+        ],
+        "note": "※ MOQ, pedido mínimo, plazos y coste de muestra son valores de referencia. Las condiciones firmes salen de la cotización oficial."
+      },
+      "process": {
+        "kicker": "Cómo funciona el pedido",
+        "h2": "De la ficha técnica a la caja sellada",
+        "steps": [
+          ["1. Ficha técnica", "Film, grosor, tamaño, colores, cierre y marcado en una página, con la tolerancia indicada"],
+          ["2. Arte y prueba", "Comprobamos trapping, cuerpo mínimo y zona de sellado, y hacemos prueba impresa sobre el film real"],
+          ["3. Muestra", "7–10 días laborables: el tacto del film, la fuerza del sellado y el registro se juzgan en la muestra"],
+          ["4. Producción", "15–25 días laborables tras aprobar, con recuento por caja antes de sellar"],
+          ["5. Inspección", "AQL 2.5 para sellado, impresión, grosor y recuento, con fotos y registro de mediciones"]
+        ]
+      },
+      "faq_head": {"kicker": "Antes de pedir", "h2": "Lo que preguntan los compradores"},
+      "faq": [
+        ["¿Cómo elijo el grosor?", "Por peso envasado y manipulación: 0,02–0,03 mm para punto ligero, 0,04–0,05 mm para e-commerce doblado y 0,06–0,15 mm para abrigo o piezas con herrajes."],
+        ["¿Cuál es reciclable: PE, CPE u OPP?", "PE y CPE son polietileno y entran en la recogida de plástico blando; el OPP es otro polímero, así que una ventana de OPP sobre cuerpo PE rompe el monomaterial. Para declararlo, mantenga un solo polímero."],
+        ["¿El aviso de asfixia es obligatorio?", "En EE. UU. las bolsas de retail por encima de cierto tamaño deben llevarlo, y varios grandes minoristas imponen su propio texto y posición. Imprimimos el texto que apruebe su cumplimiento o su retail."],
+        ["¿Se puede imprimir en la zona de sellado?", "No: la tinta es la primera causa de fuga, porque el polímero no sella a través de ella. El arte debe dejar una banda limpia de 10–15 mm en cada sellado."],
+        ["¿Quién aporta el marcado EPR?", "El registro y la declaración son del productor que pone el envase en el mercado, pero la bolsa debe llevar la marca que exige el sistema, y varía por país. Díganos los mercados antes del arte."]
+      ],
+      "faq_more": [
+        ["¿Una bolsa con material reciclado es reciclable?", "Son dos preguntas distintas. Un monomaterial PE con PCR puede ser ambas; una bolsa con lámina metalizada no es ninguna, diga lo que diga la tinta."],
+        ["¿Cómo hago que la bolsa no parezca plástico?", "Acabado mate en lugar de brillo, menos cobertura de tinta y un elemento de papel donde el cliente toca. El CPE tiene tacto más suave y mate que el PE sin cambiar la vía de reciclaje."],
+        ["¿Puedo pedir varias medidas a la vez?", "Sí. Compartiendo film y tinta se imprimen en la misma pasada y las planchas se reutilizan; el mínimo se cuenta por medida."]
+      ],
+      "related": {
+        "kicker": "Lecturas relacionadas",
+        "h2": "Guías técnicas antes de pedir bolsas",
+        "items": [
+          ["blog/poly-bag-cost-guide.html", "Qué determina el coste de una bolsa impresa"],
+          ["blog/mono-material-poly-bag-recyclability-design.html", "Diseño monomaterial y declaración de reciclabilidad"],
+          ["blog/pcr-poly-bag-en-15343-recycled-content.html", "Contenido reciclado y trazabilidad EN 15343"],
+          ["blog/plastic-packaging-tax-poly-bags-europe.html", "Impuesto al plástico y EPR en Europa"],
+          ["blog/india-epr-plastic-packaging-apparel-poly-bags.html", "EPR en India y envase de prendas"],
+          ["custom-paper-bags.html", "Bolsas de papel del mismo programa"]
+        ]
+      },
+      "cta_block": {
+        "h2": "Envíe su ficha y reciba la cotización desglosada",
+        "p": "Con film, grosor, tamaño, impresión y cantidad es suficiente. El coste de la muestra se descuenta del pedido."
+      }
+    },
+    "custom-paper-bags": {
+      "img": "custom-printed-paper-shopping-bags.webp",
+      "title": "Fabricante de bolsas de papel personalizadas | TAGE",
+      "desc": "Bolsas de papel para moda: kraft, cartulina y estucado de 80–300 g/m², asas de papel, cordón o cinta, foil y relieve. Mínimo 1.000 unidades.",
+      "crumb": ["Inicio", "Productos", "Bolsas de papel"],
+      "h1": "Bolsas de papel impresas para retail de moda",
+      "intro": "La bolsa que el cliente se lleva es la última impresión y el anuncio que más dura: se fabrica como una pieza, no como una compra de papel.",
+      "cta": "Solicitar cotización",
+      "cta2": "Ver especificaciones",
+      "types": {
+        "kicker": "Qué fabricamos",
+        "h2": "Cinco formatos con una biblioteca de troqueles",
+        "lead": "La mayor parte de la diferencia entre dos cotizaciones del mismo tamaño no es el papel: es si el troquel ya existe y si las asas se compran o se montan en línea.",
+        "items": [
+          ["Bolsa de tienda", "Plana o con fuelle, asa de papel retorcido, cordón de algodón, cinta o troquelada; la bolsa de marca estándar"],
+          ["Regalo y boutique", "Cartón más grueso, asa de cinta, foil, relieve e inserción de papel de seda"],
+          ["Bolsa para prenda", "Formato alto con boca troquelada, dimensionada para prenda doblada o colgada"],
+          ["Bolsa con ventana", "Ventana troquelada o de film para ver el producto sin abrir"],
+          ["Ecológica sin estucar", "Kraft o cartón reciclado con tinta al agua, un solo material para que entre en el flujo del papel"]
+        ]
+      },
+      "matrix": {
+        "kicker": "Papel, asa y acabado",
+        "h2": "Tres decisiones que fijan coste y tacto",
+        "lead": "Una bolsa de papel se juzga en la mano: el peso del papel, cómo cae el asa y cómo se ve la tinta con la luz de la tienda. Todo son decisiones, y todas tienen precio.",
+        "headers": ["Elemento", "Opciones", "Efecto práctico"],
+        "rows": [
+          ["Papel", "Kraft, kraft blanco, estucado, cartón reciclado; 80–300 g/m²", "El estucado reproduce foto; el kraft disimula roces y vende lo no blanqueado"],
+          ["Asa", "Troquelada, papel retorcido, papel plano, cordón de algodón, cinta", "El papel retorcido mantiene un solo material; el cordón aguanta más peso y se siente mejor"],
+          ["Impresión", "Ófset, flexografía, digital; 1–6 colores", "Ófset para detalle y degradados, flexografía en grandes tiradas de kraft"],
+          ["Acabado", "Foil, relieve, UV selectivo, laminado mate o brillo, recubrimiento al agua", "El laminado se ve premium pero rompe la reciclabilidad; el relieve no"]
+        ],
+        "note": "※ Una bolsa premium y reciclable a la vez se consigue con papel sin estucar + relieve + foil, no con laminado de film."
+      },
+      "specs": {
+        "kicker": "Medidas y condiciones",
+        "h2": "Especificaciones y condiciones de pedido",
+        "headers": ["Especificación", "Rango habitual"],
+        "rows": [
+          ["Gramaje", "80 g/m² – 300 g/m²"],
+          ["Tamaño", "A medida (ancho, alto, fuelle), troquelado al tamaño"],
+          ["Asas", "Troquelada, papel retorcido, papel plano, cordón de algodón, cinta"],
+          ["Impresión", "Ófset, flexografía, digital, 1–6 colores"],
+          ["Acabado", "Foil, relieve, UV selectivo, laminado, recubrimiento al agua"],
+          ["Arte", "Vector AI/EPS/PDF, sangrado 3 mm, troquel respetado, fuentes trazadas"]
+        ],
+        "note": "※ MOQ, pedido mínimo, plazos y coste de muestra son valores de referencia. Las condiciones firmes salen de la cotización oficial."
+      },
+      "process": {
+        "kicker": "Cómo funciona el pedido",
+        "h2": "Del troquel a la caja entregada",
+        "steps": [
+          ["1. Tamaño y troquel", "Comprobamos si su medida entra en un troquel existente: eso elimina un coste de preparación"],
+          ["2. Papel y acabado", "Se fijan juntos, porque un asa pesada sobre 100 g/m² rompe la boca de la bolsa"],
+          ["3. Prueba y muestra", "7–10 días laborables para una muestra montada: peso, asa y color se juzgan en la mano"],
+          ["4. Producción", "15–25 días laborables: impresión, laminado, troquel, pegado, montaje de asas y controles en línea"],
+          ["5. Inspección", "AQL 2.5 para fuerza de encolado, tirón de asa, impresión y recuento; entrega plegada con fotos"]
+        ]
+      },
+      "faq_head": {"kicker": "Antes de pedir", "h2": "Lo que preguntan los compradores"},
+      "faq": [
+        ["¿Mínimo de bolsas de papel?", "1.000 unidades por diseño con un pedido mínimo de USD 100. Planchas y troquel son coste fijo, así que 1.000 y 500 unidades no se parecen en precio."],
+        ["¿Por qué se salen las asas?", "Casi siempre por desajuste entre papel y asa, o por cola que no agarra en superficie estucada. En papel estucado hay que reforzar la boca con cartón; cuesta una fracción de una reimpresión."],
+        ["¿Puedo tener acabado mate y seguir siendo reciclable?", "Sí: papel sin estucar con relieve, o recubrimiento mate al agua. Ambos mantienen la hoja en el flujo del papel, a diferencia de un laminado BOPP."],
+        ["¿El fuelle encarece la bolsa?", "En papel no: el fuelle se dobla. Lo que cambia es el tamaño del pliego y cuántas bolsas entran por hoja, así que un fuelle más profundo puede subir el unitario."],
+        ["¿Puedo combinar varias medidas en un pedido?", "Sí, y suele salir más barato que separarlas: comparten papel y tinta, y las planchas se reutilizan si el arte se escala."
+        ]
+      ],
+      "faq_more": [
+        ["¿Qué arte necesitan para una bolsa?", "Vector a tamaño final con sangrado de 3 mm, troquel en capa aparte, fuentes trazadas y colores directos nombrados. Las fotos a 300 dpi al tamaño final."],
+        ["¿Qué asa elijo?", "Troquelada es la más económica y sirve en bolsas ligeras; el cordón de algodón aguanta más y se siente mejor; cinta y papel plano quedan en medio. Para coste y monomaterial, el papel retorcido es el mejor equilibrio."],
+        ["¿El foil funciona en cualquier papel?", "No. En kraft o papeles texturizados el foil se rompe por el relieve y exige imprimación o ajuste del cliché. Se comprueba en la muestra, no en la cotización."]
+      ],
+      "related": {
+        "kicker": "Lecturas relacionadas",
+        "h2": "Guías técnicas antes de pedir bolsas de papel",
+        "items": [
+          ["blog/paper-bag-size-guide.html", "Cómo dimensionar una bolsa de tienda"],
+          ["blog/paper-bag-handle-types.html", "Tipos de asa y límites de carga"],
+          ["blog/paper-bag-lamination-finishing.html", "Laminado y acabados superficiales"],
+          ["blog/laminated-paper-bag-adhesive-recyclability.html", "Por qué el laminado complica el reciclaje"],
+          ["blog/paper-bag-cost-guide.html", "Estructura de coste de una bolsa de papel"],
+          ["apparel-packaging-bags.html", "Bolsas de embalaje del mismo programa"]
+        ]
+      },
+      "cta_block": {
+        "h2": "Envíe su medida y reciba la cotización desglosada",
+        "p": "Con dimensiones, papel, asa, impresión y cantidad es suficiente. El coste de la muestra se descuenta del pedido."
+      }
+    },
+    "brochure-printing": {
+      "img": "product-brochure.jpg",
+      "title": "Impresión de folletos y catálogos de moda | TAGE",
+      "desc": "Folletos, catálogos y lookbooks: estucado de 128–350 g/m², grapa o encolado, de 4 a 100 páginas. Mínimo 1.000 unidades, muestras en 7–10 días.",
+      "crumb": ["Inicio", "Productos", "Folletos y catálogos"],
+      "h1": "Folletos, catálogos y lookbooks personalizados",
+      "intro": "Papel que no apaga la fotografía y encuadernación que aguanta abrirse cien veces en una reunión de compra.",
+      "cta": "Solicitar cotización",
+      "cta2": "Ver especificaciones",
+      "types": {
+        "kicker": "Qué imprimimos",
+        "h2": "Cuatro formatos en la misma hoja de máquina",
+        "lead": "Lo que decide si un lookbook sobrevive a la reunión no es el diseño, sino el gramaje y la encuadernación.",
+        "items": [
+          ["Lookbook con grapa", "De 8 a 64 páginas, abre plano: el formato estándar de la colección de temporada"],
+          ["Catálogo encolado", "De 40 páginas en adelante, con lomo que lleva marca y temporada; el formato de la línea completa"],
+          ["Folleto plegado", "Tríptico, ventana o acordeón para presentar una gama en feria con una sola hoja"],
+          ["Carpetas y hojas sueltas", "Carpeta con bolsillos y fichas que se actualizan sin reimprimir el libro"]
+        ]
+      },
+      "matrix": {
+        "kicker": "La encuadernación define la experiencia",
+        "h2": "Papel, encuadernación y prueba",
+        "lead": "Tres decisiones gobiernan cómo se comporta el catálogo en manos del comprador: baratas antes de hacer planchas, caras después.",
+        "headers": ["Elemento", "Opciones", "Efecto"],
+        "rows": [
+          ["Papel de tripa", "Estucado mate o brillo de 128–200 g/m²; sin estucar de 120–160 g/m²", "El mate conserva la textura de la prenda; el brillo sube el color pero refleja la luz de la sala"],
+          ["Cubierta", "250–350 g/m², opcionalmente laminada o con relieve", "Una cubierta fina se ondula en el lomo tras varias aperturas"],
+          ["Encuadernación", "Grapa, encolado, espiral, solo plegado", "Grapa para hojear, encolado para un lomo que lleve texto"],
+          ["Acabado", "Foil, UV selectivo, relieve, laminado mate", "El foil en cubierta es la señal premium más barata del catálogo"]
+        ],
+        "note": "※ El número de páginas debe ser múltiplo de cuatro para grapa y encolado: un arte de 30 páginas no se imprime como 30 páginas."
+      },
+      "specs": {
+        "kicker": "Medidas y condiciones",
+        "h2": "Especificaciones y condiciones de pedido",
+        "headers": ["Especificación", "Rango habitual"],
+        "rows": [
+          ["Tamaño", "A4, A5, A6 o medida a corte"],
+          ["Páginas", "4 a 100 (múltiplo de cuatro)"],
+          ["Papel de tripa", "128–200 g/m² estucado o sin estucar"],
+          ["Cubierta", "250–350 g/m², laminada o sin estucar"],
+          ["Encuadernación", "Grapa, encolado, espiral, plegado"],
+          ["Arte", "PDF/X, sangrado 3 mm, CMYK, 300 dpi, fuentes incrustadas"]
+        ],
+        "note": "※ MOQ, pedido mínimo, plazos y coste de muestra son valores de referencia. Las tiradas cortas digitales se cotizan por ejemplar."
+      },
+      "process": {
+        "kicker": "Cómo funciona el pedido",
+        "h2": "Del plan de páginas al libro encuadernado",
+        "steps": [
+          ["1. Plan de páginas", "Se fija el número en múltiplo de cuatro y se emite la plantilla con el ancho de lomo antes de diseñar"],
+          ["2. Preimpresión", "Revisamos sangrado, resolución, cobertura y carga total de tinta; avisamos de los grandes fondos en mate"],
+          ["3. Prueba", "Prueba impresa y encuadernada en 7–10 días laborables: el color se juzga en la prueba"],
+          ["4. Impresión y encuadernación", "15–25 días laborables, con comprobación de alzado antes de encuadernar"],
+          ["5. Inspección", "AQL 2.5 para orden de páginas, fuerza de encuadernación, registro y corte; retractilado o cajas"]
+        ]
+      },
+      "faq_head": {"kicker": "Antes de pedir", "h2": "Lo que preguntan los compradores"},
+      "faq": [
+        ["¿Grapa o encolado?", "La grapa llega a unas 64 páginas y abre plano, ideal para hojear un lookbook página a página. El encolado va de 40 páginas en adelante y permite lomo con texto, pero cierra el libro. Hasta 32 páginas, la grapa es la respuesta."],
+        ["¿Qué papel para un lookbook de moda?", "Tripa estucada mate de 150–200 g/m² y cubierta de 250–300 g/m²: la fotografía mantiene profundidad, no hay transparencias con mucha tinta y el libro tiene cuerpo."],
+        ["¿Cómo preparo el arte?", "PDF/X a tamaño final, sangrado 3 mm, CMYK, imágenes a 300 dpi al tamaño final, fuentes incrustadas y capa aparte para foil o directos. El lomo se toma de la plantilla, no se calcula."],
+        ["¿Se pueden hacer tiradas cortas?", "Sí: digital de 50 a 300 ejemplares es económico, con menos variedad de papel y unitario más alto. Por encima de 1.000 el ófset gana."],
+        ["¿Cuánto tiempo necesito para una feria?", "Con preimpresión, prueba encuadernada, 15–25 días laborables de producción y flete, seis semanas desde el arte final es el plan seguro. Comprimir implica avión y tirada digital."]
+      ],
+      "faq_more": [
+        ["¿Por qué el catálogo sale más apagado que la pantalla?", "Casi siempre por carga total de tinta: un fondo al 300% sobre papel sin estucar no reproduce los negros y verdes de pantalla. Bajar cobertura y usar mate en páginas de foto acerca la prueba."],
+        ["¿Cubierta y tripa pueden ser papeles distintos?", "Sí, y normalmente deben serlo: cubierta de 280–300 g/m² con tripa de 150 g/m² da sensación de libro, no de folleto."],
+        ["¿Se comprueba el orden de páginas?", "Cada pliego se alza y compara con el dummy antes de encuadernar, y se saca un ejemplar para revisar orden, registro y corte. Un orden erróneo es una reimpresión completa."]
+      ],
+      "related": {
+        "kicker": "Lecturas relacionadas",
+        "h2": "Guías y productos relacionados",
+        "items": [
+          ["blog/brochure-printing-guide.html", "Guía de impresión: papel, encuadernación y prueba"],
+          ["hang-tags.html", "Etiquetas colgantes con el mismo arte"],
+          ["custom-paper-bags.html", "Bolsas de papel con el mismo acabado"],
+          ["apparel-packaging-bags.html", "Bolsas de embalaje para el envío"],
+          ["products.html", "Las seis líneas de producto"],
+          ["index.html", "Quiénes somos y capacidad de producción"]
+        ]
+      },
+      "cta_block": {
+        "h2": "Con páginas y tamaño, le enviamos la cotización",
+        "p": "Con tamaño final, número de páginas, papel, encuadernación y cantidad es suficiente. El coste de la muestra se descuenta del pedido."
+      }
+    }
+  }
+}
