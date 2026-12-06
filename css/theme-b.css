@@ -33,21 +33,28 @@ body.theme-b .lang-switch:hover { border-color: #f39800; color: #111114; }
 body.theme-b .lang-flag { opacity: .8; }
 body.theme-b .nav-toggle { color: #111114; }
 
-/* ---------- Hero：白底，左文右图 ---------- */
+/* ---------- Hero：保留站内原有背景图，改成浅色洗白处理 ---------- */
 body.theme-b .hero {
-  background: #fff;
+  background:
+    linear-gradient(90deg,
+      #ffffff 0%,
+      rgba(255, 255, 255, .97) 30%,
+      rgba(255, 255, 255, .86) 46%,
+      rgba(255, 255, 255, .42) 68%,
+      rgba(255, 255, 255, .06) 100%),
+    url("../images/hero-bg.webp") center / cover no-repeat;
   color: #1c1c1e;
-  min-height: auto;
-  padding: 84px 0 76px;
-  overflow: visible;
-}
-body.theme-b .hero-inner {
-  display: grid;
-  grid-template-columns: 1.04fr .96fr;
-  gap: 60px;
+  min-height: 660px;
+  display: flex;
   align-items: center;
-  max-width: 1160px;          /* 站点 .hero-inner 原本锁 780px（单栏深色 hero 用），两栏需要放开 */
-  padding: 84px 24px 76px;
+  padding: 0;
+  overflow: hidden;
+}
+body.theme-b .hero::before { display: none; }   /* 关掉深色版网格纹理 */
+body.theme-b .hero-inner {
+  display: block;
+  max-width: 1160px;
+  padding: 88px 24px 92px;
 }
 body.theme-b .hero-kicker {
   color: #a85c00;
@@ -60,39 +67,25 @@ body.theme-b .hero-kicker {
 }
 body.theme-b .hero h1 {
   color: #111114;
-  font-size: clamp(32px, 4.4vw, 52px);
-  line-height: 1.12;
-  letter-spacing: -1.2px;
+  font-size: clamp(32px, 4.4vw, 56px);
+  line-height: 1.1;
+  letter-spacing: -1.4px;
   margin-bottom: 20px;
+  max-width: 640px;
 }
 body.theme-b .hero h1 em { color: #f39800; font-style: normal; }
 body.theme-b .hero p {
-  color: #515154;
+  color: #3f3f42;
   font-size: 17.5px;
   line-height: 1.65;
-  max-width: 540px;
+  max-width: 560px;
 }
 body.theme-b .hero-meta {
-  border-top: 1px solid #e5e5e7;
-  color: #6e6e73;
+  border-top: 1px solid rgba(17, 17, 20, .12);
+  color: #5a5a5f;
   margin-top: 40px;
   padding-top: 22px;
-}
-body.theme-b .hero-visual { position: relative; }
-body.theme-b .hero-visual img {
-  width: 100%;
-  height: auto;
-  display: block;
-  border-radius: 20px;
-  background: #f5f5f7;
-  box-shadow: 0 24px 60px rgba(17, 17, 20, .10);
-}
-body.theme-b .hero-visual::after {
-  content: "";
-  position: absolute; inset: -18px -18px auto auto;
-  width: 120px; height: 120px; border-radius: 50%;
-  background: radial-gradient(circle, rgba(243,152,0,.22), transparent 68%);
-  pointer-events: none;
+  max-width: 620px;
 }
 
 /* ---------- 按钮 ---------- */
@@ -175,7 +168,13 @@ body.theme-b main li[style*="border:1px solid rgba(22,34,46"] {
 }
 
 /* ---------- CTA 与页脚 ---------- */
-body.theme-b .cta { background: #111114; color: #f5f5f7; }
+/* ---------- CTA：保留原有 cta-bg 背景图（深色处理） ---------- */
+body.theme-b .cta {
+  background:
+    linear-gradient(rgba(10, 10, 12, .84), rgba(10, 10, 12, .92)),
+    url("../images/cta-bg.webp") center 30% / cover no-repeat;
+  color: #f5f5f7;
+}
 body.theme-b .cta h2 { color: #fff; letter-spacing: -.5px; }
 body.theme-b .cta p { color: #a1a1a6; }
 body.theme-b .cta::after { background: radial-gradient(700px 300px at 50% 0%, rgba(243,152,0,.18), transparent 65%); }
@@ -196,10 +195,17 @@ body.theme-b .footer-bottom { border-top: 1px solid rgba(255,255,255,.10); color
 .pv-badge b { color: #f39800; }
 
 /* ---------- 响应式 ---------- */
-@media (max-width: 900px) {
-  body.theme-b .hero-inner { grid-template-columns: 1fr; gap: 34px; }
-  body.theme-b .hero { padding: 56px 0 48px; }
-  body.theme-b .hero-visual { order: -1; }
-  body.theme-b .hero-visual img { border-radius: 16px; }
-  body.theme-b .hero h1 { letter-spacing: -.8px; }
+@media (max-width: 768px) {
+  body.theme-b .hero {
+    background:
+      linear-gradient(180deg,
+        #ffffff 0%,
+        rgba(255, 255, 255, .96) 36%,
+        rgba(255, 255, 255, .74) 60%,
+        rgba(255, 255, 255, .18) 100%),
+      url("../images/hero-bg-900.webp") 60% center / cover no-repeat;
+    min-height: 620px;
+  }
+  body.theme-b .hero-inner { padding: 56px 24px 76px; }
+  body.theme-b .hero h1 { letter-spacing: -.9px; }
 }
