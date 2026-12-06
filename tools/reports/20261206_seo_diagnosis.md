@@ -262,3 +262,47 @@
 提交：`600f2f42e`
 
 **过程记录**：4 个子代理并行翻译，韩/法/繁中三份交付合格（结构与 `ja.json` 键集完全一致），西班牙语那个返回 idle 未执行 —— 已由我自己补齐 `es.json`。教训：fan-out 后必须逐份校验落盘产物，不能只看批量状态。
+
+---
+
+## 十四、12-06 事故与修复：多语产品页"无法加载"
+
+**现象**：用户反馈其他语种产品页打不开；实际上 HTTP 全是 200，但页面**没有样式**（浏览器里呈现无格式裸文本），且 HTML 头被破坏。
+
+**根因（我的脚本 bug）**：收尾脚本里写了
+
+```python
+for old, new in OLD_LABEL.items():   # OLD_LABEL = {"ja": "詳細仕様を見る（英語）", "es": "Ver ficha completa (inglés)", ...}
+    s = s.replace(old, new)          # ← 把「语言代码」当成了待替换字符串
+```
+
+结果全页面的 `ja` / `ko` / `fr` / `es` / `zh` 字母串被替换成整句按钮文案：
+
+| 原内容 | 被污染成 |
+|---|---|
+| `<html lang="ja">` | `<html lang="詳細仕様を見る（英語）">` |
+| `rel="stylesheet"` | `styl` + `Ver ficha completa (inglés)` + `heet` |
+| `name="description"` | `d` + `Ver ficha completa (inglés)` + `cription` |
+| `/images/` | `/imag` + `Ver ficha completa (inglés)` + `/` |
+
+影响 10 个文件（五语 × products/index），线上持续约 40 分钟。
+
+**修复**：
+1. `git checkout fd0a8df39 --` 回滚这 10 个文件到污染前版本
+2. 重写 `tools/fix_i18n_links.py`：只用**完整短语**做替换 key，并在写盘前断言 `<html lang>` 合法、`rel="stylesheet"` 仍在
+3. 全站扫描四语按钮文案，确认无残留污染（根页多语 `data-*` 里 24 处「（英文）」标注一并清掉）
+
+**同时按用户要求改按钮颜色**：`View Full Details` 等详情按钮由 `.btn-ghost`（透明+白边，在浅色背景上几乎不可见）改为站内黄色 `.btn-amber`（`var(--amber)`，计算值 `rgb(211,164,72)`，深色文字 `rgb(19,32,45)`），与既有的"Ask for … Quote"深色按钮形成对比。
+
+**回归验证（线上实测）**：
+
+| 检查 | 结果 |
+|---|---|
+| `<html lang>` | ja/ko/fr/es/zh-Hant/en 全部正确 |
+| `rel="stylesheet"` | 每页 1 条，`/css/style.css` 200 |
+| 详情按钮 | 六语 products 页各 6/6 为 `btn-amber` |
+| 浏览器计算样式 | 按钮背景 `rgb(211,164,72)`、文字 `rgb(19,32,45)`、尺寸 159×56，非透明 |
+| 视觉 | 截图确认：样式正常、双按钮（深色报价 + 黄色详情）清晰、无排版错乱 |
+| IndexNow | 11 个 URL，HTTP 200 |
+
+提交：`c865c9cd0`。已把该事故写进 `tage-site-toolkit` 技能（禁止用语言代码做替换 key；改完多语页必做三项回归）。
