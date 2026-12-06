@@ -33,31 +33,30 @@ body.theme-b .lang-switch:hover { border-color: #f39800; color: #111114; }
 body.theme-b .lang-flag { opacity: .8; }
 body.theme-b .nav-toggle { color: #111114; }
 
-/* ---------- Hero：保留站内原有背景图，改成浅色洗白处理 ---------- */
+/* ---------- Hero：深色压图（与现网首页一致），其余保持 B 的白/浅灰体系 ---------- */
 body.theme-b .hero {
   background:
     linear-gradient(90deg,
-      #ffffff 0%,
-      rgba(255, 255, 255, .97) 30%,
-      rgba(255, 255, 255, .86) 46%,
-      rgba(255, 255, 255, .42) 68%,
-      rgba(255, 255, 255, .06) 100%),
+      rgba(8, 8, 10, .95) 0%,
+      rgba(11, 11, 14, .86) 42%,
+      rgba(13, 13, 16, .48) 72%,
+      rgba(13, 13, 16, .22) 100%),
     url("../images/hero-bg.webp") center / cover no-repeat;
-  color: #1c1c1e;
+  color: #f5f5f7;
   min-height: 660px;
   display: flex;
   align-items: center;
   padding: 0;
   overflow: hidden;
 }
-body.theme-b .hero::before { display: none; }   /* 关掉深色版网格纹理 */
+body.theme-b .hero::before { display: none; }   /* 关掉旧版网格纹理 */
 body.theme-b .hero-inner {
   display: block;
   max-width: 1160px;
   padding: 88px 24px 92px;
 }
 body.theme-b .hero-kicker {
-  color: #a85c00;
+  color: #f0b46a;
   border: 0;
   border-left: 2px solid #f39800;
   border-radius: 0;
@@ -66,7 +65,7 @@ body.theme-b .hero-kicker {
   font-weight: 600;
 }
 body.theme-b .hero h1 {
-  color: #111114;
+  color: #ffffff;
   font-size: clamp(32px, 4.4vw, 56px);
   line-height: 1.1;
   letter-spacing: -1.4px;
@@ -75,18 +74,28 @@ body.theme-b .hero h1 {
 }
 body.theme-b .hero h1 em { color: #f39800; font-style: normal; }
 body.theme-b .hero p {
-  color: #3f3f42;
+  color: #c7c7cc;
   font-size: 17.5px;
   line-height: 1.65;
   max-width: 560px;
 }
 body.theme-b .hero-meta {
-  border-top: 1px solid rgba(17, 17, 20, .12);
-  color: #5a5a5f;
+  border-top: 1px solid rgba(255, 255, 255, .16);
+  color: #a1a1a6;
   margin-top: 40px;
   padding-top: 22px;
   max-width: 620px;
 }
+
+/* Hero 内的按钮（深色底上黑按钮会消失，改为白底主按钮） */
+body.theme-b .hero .btn-tesla { background: #ffffff; color: #111114; }
+body.theme-b .hero .btn-tesla:hover { background: #ececf1; box-shadow: 0 10px 24px rgba(0,0,0,.35); }
+body.theme-b .hero .btn-more {
+  background: rgba(255, 255, 255, .10);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, .38);
+}
+body.theme-b .hero .btn-more:hover { background: rgba(255, 255, 255, .20); }
 
 /* ---------- 按钮 ---------- */
 body.theme-b .btn-tesla {
@@ -199,10 +208,10 @@ body.theme-b .footer-bottom { border-top: 1px solid rgba(255,255,255,.10); color
   body.theme-b .hero {
     background:
       linear-gradient(180deg,
-        #ffffff 0%,
-        rgba(255, 255, 255, .96) 36%,
-        rgba(255, 255, 255, .74) 60%,
-        rgba(255, 255, 255, .18) 100%),
+        rgba(8, 8, 10, .95) 0%,
+        rgba(11, 11, 14, .88) 38%,
+        rgba(13, 13, 16, .58) 68%,
+        rgba(13, 13, 16, .34) 100%),
       url("../images/hero-bg-900.webp") 60% center / cover no-repeat;
     min-height: 620px;
   }

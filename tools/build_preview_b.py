@@ -18,7 +18,7 @@ s = re.sub(r'\n<link rel="canonical"[^>]*>', '', s, count=1)
 # 3) 挂主题
 s = s.replace('<link rel="stylesheet" href="../css/style.css?v=16">',
               '<link rel="stylesheet" href="../css/style.css?v=16">\n'
-              '<link rel="stylesheet" href="../css/theme-b.css?v=2">', 1)
+              '<link rel="stylesheet" href="../css/theme-b.css?v=3">', 1)
 
 # 4) body 标记
 s = s.replace("<body>", '<body class="theme-b">', 1)
