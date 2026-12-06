@@ -79,6 +79,13 @@ ul { list-style: none; }
 .btn-ghost:hover { border-color: #fff; background: rgba(255,255,255,.08); }
 .btn-ink { background: var(--ink); color: #fff; }
 .btn-ink:hover { background: var(--ink-2); transform: translateY(-2px); box-shadow: var(--shadow); }
+/* 产品页/品类页底部的「咨询报价 + 查看详情」按钮组：手机上竖排、等宽、有间距 */
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 22px; }
+.cta-row .btn { margin: 0; }
+@media (max-width: 560px) {
+  .cta-row { flex-direction: column; align-items: stretch; gap: 10px; }
+  .cta-row .btn { width: 100%; text-align: center; }
+}
 
 /* ---------- Hero ---------- */
 .hero {
