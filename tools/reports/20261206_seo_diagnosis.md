@@ -200,3 +200,20 @@
 
 ### 一个必须记住的教训
 `git add -A` 会把 `tools/client_secret.json`、`tools/token.json`、`tools/shots/*.png`、`tools/lighthouse/*.json` 一起带上——前两个触发 GitHub push protection 直接拒绝整次推送，后两个让仓库一次多出 40 万行。**以后只 add 具体路径**；`.gitignore` 已补 `tools/client_secret.json`、`tools/token.json`、`tools/*token*.json`。经查，这两个凭据文件从未进入过历史提交。
+
+---
+
+## 十一、12-06 第五批：方案 B「英文权重倾斜」（不迁移 URL 的前提下）
+
+| 动作 | 详情 | 线上验证 |
+|---|---|---|
+| 根页英文入口 | `/` hero 三个按钮改为「获取报价 / 浏览产品 / **English site →**」，指向 `/en/` | 截图确认三按钮间距正常、不换行 |
+| 英文博客反向内链 | 185 篇 `en/blog/*.html` 正文末补「Related product page → 对应品类页」；16 篇原本已有链接跳过 | 抽查 3 篇，链接指向正确品类页 |
+| 映射规则 | care-label/wash-care→care-labels；woven-label→woven-labels；paper-bag→custom-paper-bags；brochure/catalogue→brochure-printing；hang-tag/hangtag→hang-tags；poly-bag/packaging/mailer/sticker→apparel-packaging-bags | — |
+| sitemap 权重 | 英文页 `priority` 0.7 → 0.9（481 条），与日韩持平，不再低于其他语种 | 线上 489 条 en 页为 0.9 |
+| 顺带修掉 | 3 个英文博客页重复 `</main>` 的模板缺陷（内链被插到 main 外） | 186 个改动文件标签闭合 0 错误 |
+| IndexNow | 186 个 URL，HTTP 200 | — |
+
+提交：`99d8a9387`
+
+**需要如实说明的一点**：sitemap 的 `priority` Google 早已公开表示基本忽略，这条属于"补齐信号一致性"，真正起作用的是**反向内链**（把 488 篇英文博客的权重导向 6 个品类页）和**入口位置**。
