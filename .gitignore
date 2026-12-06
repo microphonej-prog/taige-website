@@ -10,3 +10,11 @@ tools/service_account.json
 *.service_account.json
 tools/*credentials*.json
 tools/service_account.json*
+
+# 项目说明给本机编码代理看，含内部红线，不发布到公开仓库
+/AGENTS.md
+
+# 凭据文件永不入库（2026-12-06 吸取教训）
+tools/client_secret.json
+tools/token.json
+tools/*token*.json

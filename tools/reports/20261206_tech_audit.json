@@ -1,0 +1,178 @@
+{
+ "exports": {
+  "date": [
+   32,
+   "C:\\Users\\micro\\taige-website\\tools\\reports\\20261206_baseline_date.csv"
+  ],
+  "query": [
+   1043,
+   "C:\\Users\\micro\\taige-website\\tools\\reports\\20261206_baseline_query.csv"
+  ],
+  "page": [
+   1515,
+   "C:\\Users\\micro\\taige-website\\tools\\reports\\20261206_baseline_page.csv"
+  ],
+  "country": [
+   178,
+   "C:\\Users\\micro\\taige-website\\tools\\reports\\20261206_baseline_country.csv"
+  ]
+ },
+ "tech": {
+  "sitemap_total": 2992,
+  "sitemap_by_prefix": {
+   "(root)": 1,
+   "ko": 512,
+   "ja": 516,
+   "en": 488,
+   "fr": 497,
+   "es": 486,
+   "products.html": 1,
+   "about.html": 1,
+   "contact.html": 1,
+   "blog": 487,
+   "privacy.html": 1,
+   "videos.html": 1
+  },
+  "sample": 60,
+  "non200": [],
+  "canonical_mismatch": [],
+  "noindex_in_sitemap": [],
+  "no_jsonld": 0,
+  "title_over_65": 25,
+  "missing_description": 8,
+  "hreflang_reciprocity": {
+   "zh-Hant": {
+    "declares": 7,
+    "not_pointing_back": []
+   },
+   "en": {
+    "declares": 7,
+    "not_pointing_back": []
+   },
+   "ja": {
+    "declares": 7,
+    "not_pointing_back": []
+   },
+   "ko": {
+    "declares": 7,
+    "not_pointing_back": []
+   },
+   "fr": {
+    "declares": 7,
+    "not_pointing_back": []
+   },
+   "es": {
+    "declares": 7,
+    "not_pointing_back": []
+   }
+  }
+ },
+ "moq_scan": {
+  "pages_with_moq": 39,
+  "distinct_numbers": [
+   "000",
+   "1000",
+   "2000",
+   "3000",
+   "8000",
+   "13432"
+  ],
+  "examples": {
+   "blog/acrylic-hang-tag-guide.html": {
+    "moq_numbers": [
+     "3000"
+    ],
+    "has_mov100": false
+   },
+   "blog/clothing-labels-ecommerce-platform-requirements.html": {
+    "moq_numbers": [
+     "2000"
+    ],
+    "has_mov100": false
+   },
+   "blog/france-agec-textile-epr-care-label-guide.html": {
+    "moq_numbers": [
+     "3000"
+    ],
+    "has_mov100": false
+   },
+   "blog/garment-label-itch-free-guide.html": {
+    "moq_numbers": [
+     "1000"
+    ],
+    "has_mov100": false
+   },
+   "blog/garment-trims-sampling-process.html": {
+    "moq_numbers": [
+     "2000"
+    ],
+    "has_mov100": false
+   },
+   "blog/hang-tag-paper-types.html": {
+    "moq_numbers": [
+     "1000"
+    ],
+    "has_mov100": false
+   },
+   "blog/hang-tag-qr-code-guide.html": {
+    "moq_numbers": [
+     "1000"
+    ],
+    "has_mov100": false
+   },
+   "blog/hang-tag-quantity-planning-guide.html": {
+    "moq_numbers": [
+     "000",
+     "1000"
+    ],
+    "has_mov100": false
+   },
+   "blog/jacquard-elastic-waistband-guide.html": {
+    "moq_numbers": [
+     "000",
+     "3000"
+    ],
+    "has_mov100": false
+   },
+   "blog/linerless-labels-release-liner-waste.html": {
+    "moq_numbers": [
+     "000",
+     "3000"
+    ],
+    "has_mov100": false
+   },
+   "blog/luxury-hang-tag-guide.html": {
+    "moq_numbers": [
+     "2000"
+    ],
+    "has_mov100": false
+   },
+   "blog/molded-pulp-packaging-apparel-guide.html": {
+    "moq_numbers": [
+     "13432"
+    ],
+    "has_mov100": false
+   },
+   "blog/packaging-sticker-guide.html": {
+    "moq_numbers": [
+     "000",
+     "1000"
+    ],
+    "has_mov100": false
+   },
+   "blog/recyclable-hang-tags-deinking-guide.html": {
+    "moq_numbers": [
+     "3000"
+    ],
+    "has_mov100": false
+   },
+   "blog/sustainable-wash-care-labels-guide.html": {
+    "moq_numbers": [
+     "000",
+     "3000"
+    ],
+    "has_mov100": false
+   }
+  }
+ }
+}

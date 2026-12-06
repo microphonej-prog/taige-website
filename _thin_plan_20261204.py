@@ -1,0 +1,86 @@
+# -*- coding: utf-8 -*-
+"""D 层薄页处理映射：每页给出「合并进 X」或「noindex」或「观察」。
+判定依据：同语种 slug 词元相似度 + 该页入链数 + 正文字数。
+"""
+import csv
+import os
+import re
+from collections import Counter, defaultdict
+
+ROOT = r"C:\Users\micro\taige-website"
+CSV_IN = os.path.join(ROOT, "tools", "reports", "pages_tier_20261204.csv")
+LANGS = ("en", "fr", "es", "ja", "ko", "de", "pt")
+
+rows = list(csv.DictReader(open(CSV_IN, encoding="utf-8-sig")))
+
+
+def lang_of(path):
+    seg = path.strip("/").split("/")
+    return seg[0] if seg[0] in LANGS else "zh"
+
+
+def tokens(path):
+    slug = os.path.basename(path).replace(".html", "")
+    parts = [p for p in re.split(r"[-_]", slug.lower()) if p]
+    stop = {"guide", "vs", "the", "and", "for", "how", "what", "is", "a", "to", "in", "of", "index"}
+    return {p for p in parts if p not in stop and len(p) > 2}
+
+
+# 强页面池：有展示 或 入链>=8
+pool = defaultdict(list)
+for r in rows:
+    if int(r["impressions"]) > 0 or int(r["inlinks"]) >= 8:
+        pool[lang_of(r["path"])].append(r)
+
+thin = [r for r in rows if r["tier"] == "D 无展示" and int(r["words"]) < 900]
+out = []
+for r in thin:
+    lg = lang_of(r["path"])
+    tk = tokens(r["path"])
+    best, best_score = None, 0.0
+    for c in pool.get(lg, []):
+        if c["path"] == r["path"]:
+            continue
+        ct = tokens(c["path"])
+        if not tk or not ct:
+            continue
+        inter = len(tk & ct)
+        score = inter / len(tk | ct)
+        # 词元命中权重：共享 2 个以上实词才算候选
+        if inter >= 2 and score > best_score:
+            best, best_score = c, score
+    words = int(r["words"])
+    il = int(r["inlinks"])
+    if best and best_score >= 0.34:
+        decision = "合并进目标页"
+    elif il <= 2 or words < 500:
+        decision = "noindex"
+    else:
+        decision = "观察（暂不动）"
+    out.append(dict(path=r["path"], lang=lg, words=words, inlinks=il,
+                    target=best["path"] if (best and decision == "合并进目标页") else "",
+                    similar=round(best_score, 2) if best else 0,
+                    target_impr=int(best["impressions"]) if best else 0,
+                    decision=decision))
+
+out.sort(key=lambda d: (d["decision"], d["words"]))
+csv_out = os.path.join(ROOT, "tools", "reports", "thin_pages_plan_20261204.csv")
+with open(csv_out, "w", encoding="utf-8-sig", newline="") as f:
+    w = csv.DictWriter(f, fieldnames=list(out[0].keys()))
+    w.writeheader()
+    w.writerows(out)
+
+cnt = Counter(d["decision"] for d in out)
+print("薄页总数:", len(out), dict(cnt))
+print("\n按语种：", dict(Counter(d["lang"] for d in out)))
+
+def show(title, items, n=14):
+    print("\n--- %s ---" % title)
+    for d in items[:n]:
+        tgt = ("→ %s (相似%.2f, 展示%d)" % (d["target"], d["similar"], d["target_impr"])) if d["target"] else ""
+        print("%-52s %4d字 入链%2d  %-9s %s" % (d["path"][:52], d["words"], d["inlinks"], d["decision"], tgt))
+
+show("合并进目标页（前 14）", [d for d in out if d["decision"] == "合并进目标页"])
+show("noindex（前 14）", [d for d in out if d["decision"] == "noindex"])
+show("观察（前 8）", [d for d in out if d["decision"].startswith("观察")], 8)
+print("\nCSV ->", csv_out)
