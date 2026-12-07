@@ -6,14 +6,14 @@
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title data-zh="服裝輔料庫存與補貨管理指南：安全庫存、補貨點與呆滯料控制 | TAGE" data-en="Garment Trims Inventory &amp; Replenishment Guide: Safety Stock, Reorder Points &amp; Dead Stock | TAGE" data-ja="衣料副資材の在庫・補充管理ガイド：安全在庫・発注点・滞留在庫のコントロール | TAGE" data-ko="의류 부자재 재고·보충 관리 가이드: 안전 재고·발주점·사장 재고 관리 | TAGE" data-fr="Guide de gestion des stocks d'accessoires : stock de sécurité, seuil de réapprovisionnement et invendus | TAGE" data-es="Guía de inventario y reposición de accesorios: stock de seguridad, punto de pedido y stock muerto | TAGE">服裝輔料庫存與補貨管理指南：安全庫存、補貨點與呆滯料控制 | TAGE</title>
-<meta name="description" data-zh="服裝輔料庫存管理不當，會同時帶來斷料停線與呆滯料積壓。本文從輔料清單（BOM）出發，講清安全庫存與補貨點怎麼算、批次與色差如何管控、框架訂單與滾動預測怎麼和供應商協同，並給出盤點與尾數處理要點。"
-      data-en="Poor trims inventory management causes both line stoppages and dead stock. Learn how to build a trims BOM, calculate safety stock and reorder points, control batches and shade variation, and plan with suppliers."
-      data-ja="衣料副資材の在庫管理を誤ると、欠品によるライン停止と滞留在庫の山が同時に発生します。本記事では副資材リスト（BOM）を出発点に、安全在庫と発注点の計算方法、ロットと色差の管理、フレームオーダーとローリング予測によるサプライヤーとの連携、そして棚卸しと端数の扱いの要点を解説します。"
-      data-ko="의류 부자재 재고 관리를 잘못하면 자재 결품으로 인한 라인 중단과 사장 재고 적체가 동시에 발생합니다. 이 글에서는 부자재 리스트(BOM)를 출발점으로 안전 재고와 발주점 계산 방법, 로트와 색차 관리, 프레임 오더와 롤링 예측을 통한 공급업체 협업, 그리고 재고 실사와 잔여 수량 처리의 핵심을 설명합니다."
-      data-fr="Une mauvaise gestion des stocks d'accessoires cause arrêts de ligne et invendus. BOM, stock de sécurité, seuil de réapprovisionnement, lots et nuances, planification fournisseur."
-      data-es="Una mala gestión del inventario de accesorios causa paradas de línea y stock muerto. BOM, stock de seguridad, punto de pedido, lotes y tonalidades, planificación con proveedor."
-      content="服裝輔料庫存管理不當，會同時帶來斷料停線與呆滯料積壓。本文從輔料清單（BOM）出發，講清安全庫存與補貨點怎麼算、批次與色差如何管控、框架訂單與滾動預測怎麼和供應商協同，並給出盤點與尾數處理要點。">
+<title data-zh="輔料庫存管理：安全庫存、補貨點公式與呆滯料控制" data-en="Trims Inventory Management: Reorder Point &amp; Safety Stock" data-ja="副資材の在庫管理：安全在庫・発注点の計算と滞留在庫" data-ko="부자재 재고 관리: 안전 재고·발주점 계산과 사장 재고" data-fr="Stocks d&#x27;accessoires : stock de sécurité et point de commande" data-es="Inventario de accesorios: seguridad y punto de pedido">輔料庫存管理：安全庫存、補貨點公式與呆滯料控制</title>
+<meta name="description" data-zh="輔料庫存做不好，不是斷料停線就是呆滯料積壓。本文從 BOM 建庫存基準，講清安全庫存與補貨點公式、批次與色差管理、呆滯料與尾數處理，並附框架訂單、盤點與驗收要點。"
+      data-en="How to set a trims reorder point and safety stock from your BOM, control batches and shade variation, and clear dead stock — with the formulas and audit points."
+      data-ja="副資材の在庫管理を誤ると欠品によるライン停止と滞留在庫が同時に起きます。BOM から安全在庫と発注点を計算し、ロット・色差管理、滞留在庫と端数の処理まで解説します。"
+      data-ko="부자재 재고 관리를 잘못하면 결품 라인 중단과 사장 재고가 동시에 발생합니다. BOM에서 안전 재고와 발주점을 계산하고 로트·색차 관리, 사장 재고 처리까지 정리했습니다."
+      data-fr="Fixer un seuil de réapprovisionnement et un stock de sécurité à partir de la nomenclature, gérer lots et nuances, et éliminer les invendus."
+      data-es="Cómo fijar el punto de pedido y el stock de seguridad desde el BOM, controlar lotes y tonalidades y eliminar el stock muerto."
+      content="輔料庫存做不好，不是斷料停線就是呆滯料積壓。本文從 BOM 建庫存基準，講清安全庫存與補貨點公式、批次與色差管理、呆滯料與尾數處理，並附框架訂單、盤點與驗收要點。">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg?v=2">
 <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.png?v=2">
 <link rel="apple-touch-icon" sizes="180x180" href="../images/apple-touch-icon.png?v=2">
