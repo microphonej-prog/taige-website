@@ -5130,10 +5130,13 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-<url><loc>https://taigetag.com/en/hang-tags.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-<url><loc>https://taigetag.com/en/woven-labels.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-<url><loc>https://taigetag.com/en/care-labels.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 <url><loc>https://taigetag.com/hang-tags.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 <url><loc>https://taigetag.com/woven-labels.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 <url><loc>https://taigetag.com/care-labels.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://taigetag.com/es/hang-tags.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://taigetag.com/zh/hang-tags.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://taigetag.com/es/woven-labels.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://taigetag.com/zh/woven-labels.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://taigetag.com/es/care-labels.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://taigetag.com/zh/care-labels.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 </urlset>
